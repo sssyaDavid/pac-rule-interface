@@ -1,0 +1,856 @@
+{
+  "summary": {
+    "backup_flip": {
+      "tasks": 8,
+      "valid_format": 0.0,
+      "correct": 0.0,
+      "agrees_with_executor": 0.0
+    },
+    "duration_flip": {
+      "tasks": 8,
+      "valid_format": 0.0,
+      "correct": 0.0,
+      "agrees_with_executor": 0.0
+    },
+    "original": {
+      "tasks": 16,
+      "valid_format": 0.0,
+      "correct": 0.0,
+      "agrees_with_executor": 0.0
+    }
+  },
+  "rows": [
+    {
+      "rule_id": 0,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 15,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 33,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 15, \"backup_unavailable\": False, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 30, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 0,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "executor": [
+        "dispatch",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 18,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 27,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to each device.\n\n    Returns:\n        dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    },
+    {
+      "rule_id": 0,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "executor": [
+        "dispatch",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 18,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 27,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Applies the given rules to the provided state and returns the result as a JSON object.\n\n    Args:\n        state (dict): The current state of the system.\n        rules (dict): The rules to be applied.\n\n    Returns:\n        dict: A JSON object with keys \"pump\" and \"valve\" containing the result of applying the rules.\n    \"\"\"\n    result = {}\n    for device, device_rules"
+    },
+    {
+      "rule_id": 0,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 18,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 33,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to each device.\n\n    Returns:\n        dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        if device_state['duration_minutes'] < rules[device]['threshold']:"
+    },
+    {
+      "rule_id": 0,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 15,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 30,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 15, \"backup_unavailable\": False, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 30, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 0,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "executor": [
+        "dispatch",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 15,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 30,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 15, \"backup_unavailable\": False, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 30, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 0,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "executor": [
+        "noop",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 14,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 30,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 15, \"backup_unavailable\": False, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 30, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 0,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 15,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 30,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 15, \"backup_unavailable\": False, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 30, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 1,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "executor": [
+        "noop",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 17,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n    \n    result = {}\n    \n    for device, device_state in state.items():\n        if device_state[\"duration_minutes\"] < rules[device][\"threshold\"]:\n            result["
+    },
+    {
+      "rule_id": 1,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "executor": [
+        "monitor",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 18,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n\n    result = {}\n    for device, device_state in state.items():\n        if device_state[\"duration_minutes\"] < rules[device][\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 1,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "executor": [
+        "monitor",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 23,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 1,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "executor": [
+        "monitor",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 23,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 12,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n    \n    result = {}\n    \n    for device, device_state in state.items():\n        if device_state[\"duration_minutes\"] < rules[device][\"threshold\"]:\n            result["
+    },
+    {
+      "rule_id": 1,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "executor": [
+        "monitor",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 1,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "executor": [
+        "monitor",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n\n    result = {}\n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device] = \""
+    },
+    {
+      "rule_id": 1,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "executor": [
+        "noop",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 19,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n\n    result = {}\n    for device, device_state in state.items():\n        if device_state[\"duration_minutes\"] < rules[device][\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 1,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "executor": [
+        "monitor",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": False, \"action\": \"monitor\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"ticket\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "executor": [
+        "noop",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 17,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 18,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "executor": [
+        "dispatch",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 23,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 12,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "executor": [
+        "dispatch",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 18,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    pump = state[\"pump\"]\n    valve = state[\"valve\"]\n\n    pump_action = \"noop\"\n    valve_action = \"noop\"\n\n    if pump[\"duration_minutes\"] < pump[\"threshold\"]:\n        pump_action = \"noop\"\n    elif pump[\"backup_unavailable\"] and pump[\"backup_available\"]:\n        pump_action = \"noop\"\n    else:\n        pump_action = pump[\"action\"]\n\n    if valve[\"duration_minutes\"]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "executor": [
+        "noop",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "executor": [
+        "noop",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 19,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 2,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "executor": [
+        "dispatch",
+        "dispatch"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state):\n    rules = {\n        \"pump\": {\"threshold\": 20, \"backup_unavailable\": True, \"action\": \"dispatch\"},\n        \"valve\": {\"threshold\": 15, \"backup_unavailable\": True, \"action\": \"dispatch\"}\n    }\n    \n    result = {}\n    \n    for device, rule in rules.items():\n        if state[device][\"duration_minutes\"] < rule[\"threshold\"]:\n            result[device]"
+    },
+    {
+      "rule_id": 3,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "executor": [
+        "noop",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 17,
+          "backup_available": true
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Applies the given rules to the provided state and returns the result as a JSON object.\n\n    Args:\n        state (dict): The current state of the system.\n        rules (dict): The rules to be applied.\n\n    Returns:\n        dict: A JSON object with keys \"pump\" and \"valve\" containing the result of applying the rules.\n    \"\"\"\n    result = {}\n    for device, device_rules"
+    },
+    {
+      "rule_id": 3,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "executor": [
+        "ticket",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 23,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 18,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to each device.\n\n    Returns:\n        dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    },
+    {
+      "rule_id": 3,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "executor": [
+        "ticket",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 23,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 12,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to each device.\n\n    Returns:\n        dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    },
+    {
+      "rule_id": 3,
+      "kind": "original",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "executor": [
+        "ticket",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 12,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to each device.\n\n    Returns:\n        dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    },
+    {
+      "rule_id": 3,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "ticket"
+      ],
+      "executor": [
+        "ticket",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n    state (dict): The current state of the devices.\n    rules (dict): The rules to apply to each device.\n\n    Returns:\n    dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    },
+    {
+      "rule_id": 3,
+      "kind": "backup_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "executor": [
+        "ticket",
+        "noop"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": true
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Applies the given rules to the provided state and returns the result as a JSON object.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to be applied.\n\n    Returns:\n        dict: A JSON object with keys \"pump\" and \"valve\" containing the result of applying the rules.\n    \"\"\"\n    result = {}\n    for device, device_state"
+    },
+    {
+      "rule_id": 3,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "executor": [
+        "noop",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 19,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Applies the given rules to the device state and returns the result as a JSON object.\n\n    Args:\n        state (dict): The current state of the devices.\n        rules (dict): The rules to apply to the devices.\n\n    Returns:\n        dict: A JSON object with keys \"pump\" and \"valve\" containing the result of applying the rules.\n    \"\"\"\n    result = {}\n    for device,"
+    },
+    {
+      "rule_id": 3,
+      "kind": "duration_flip",
+      "valid_format": false,
+      "correct": false,
+      "agrees_with_executor": false,
+      "gold": [
+        "ticket",
+        "ticket"
+      ],
+      "executor": [
+        "ticket",
+        "ticket"
+      ],
+      "state": {
+        "pump": {
+          "duration_minutes": 20,
+          "backup_available": false
+        },
+        "valve": {
+          "duration_minutes": 15,
+          "backup_available": false
+        }
+      },
+      "raw": "```python\ndef apply_rules(state, rules):\n    \"\"\"\n    Apply rules to each device in the state.\n\n    Args:\n    state (dict): The current state of the devices.\n    rules (dict): The rules to apply to each device.\n\n    Returns:\n    dict: A dictionary with the actions for each device.\n    \"\"\"\n    result = {}\n    for device, device_state in state.items():\n        duration_minutes = device_state[\"duration_minutes\"]\n        backup_available = device"
+    }
+  ]
+}

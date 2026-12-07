@@ -1,0 +1,481 @@
+{
+  "seed": 42,
+  "sampled_worlds_per_rule": 128,
+  "draws_per_world": 256,
+  "summary": {
+    "no_noise": {
+      "mean_executor_accuracy": 0.9850446428571429,
+      "mean_world_mi_nats": 0.18520265311084816,
+      "mean_membership_attack": 0.5179036458333334,
+      "worst_rule_max_membership_attack": 0.6328125,
+      "worst_rule_max_membership_mi_nats": 0.05484287343174301,
+      "world_mi_upper_bound_nats": null
+    },
+    "bucket_0.1": {
+      "mean_executor_accuracy": 0.9850446428571429,
+      "mean_world_mi_nats": 0.18520265311084816,
+      "mean_membership_attack": 0.5179036458333334,
+      "worst_rule_max_membership_attack": 0.6328125,
+      "worst_rule_max_membership_mi_nats": 0.05484287343174301,
+      "world_mi_upper_bound_nats": null
+    },
+    "bucket_0.25": {
+      "mean_executor_accuracy": 0.9577008928571429,
+      "mean_world_mi_nats": 0.36855967347089535,
+      "mean_membership_attack": 0.5316162109375001,
+      "worst_rule_max_membership_attack": 0.71875,
+      "worst_rule_max_membership_mi_nats": 0.11025701978890673,
+      "world_mi_upper_bound_nats": null
+    },
+    "bucket_0.5": {
+      "mean_executor_accuracy": 0.859375,
+      "mean_world_mi_nats": 0.7168228599043104,
+      "mean_membership_attack": 0.5541992187500001,
+      "worst_rule_max_membership_attack": 0.703125,
+      "worst_rule_max_membership_mi_nats": 0.10695794582743827,
+      "world_mi_upper_bound_nats": null
+    },
+    "isotropic_pac_0.02": {
+      "mean_executor_accuracy": 0.1761331830705915,
+      "mean_world_mi_nats": 0.6527243054067533,
+      "mean_membership_attack": 0.539487361907959,
+      "worst_rule_max_membership_attack": 0.54730224609375,
+      "worst_rule_max_membership_mi_nats": 0.0076186816134878165,
+      "world_mi_upper_bound_nats": 0.02
+    },
+    "diagonal_pac_0.02": {
+      "mean_executor_accuracy": 0.20869881766183035,
+      "mean_world_mi_nats": 0.5551719552000198,
+      "mean_membership_attack": 0.5363453229268391,
+      "worst_rule_max_membership_attack": 0.546417236328125,
+      "worst_rule_max_membership_mi_nats": 0.00799314757778442,
+      "world_mi_upper_bound_nats": 0.02
+    },
+    "joint_pac_0.02": {
+      "mean_executor_accuracy": 0.549485342843192,
+      "mean_world_mi_nats": 0.02180097588725751,
+      "mean_membership_attack": 0.5116251309712728,
+      "worst_rule_max_membership_attack": 0.528564453125,
+      "worst_rule_max_membership_mi_nats": 0.0023219076862683076,
+      "world_mi_upper_bound_nats": 0.02
+    },
+    "isotropic_pac_0.1": {
+      "mean_executor_accuracy": 0.3151163373674665,
+      "mean_world_mi_nats": 0.5293946560998078,
+      "mean_membership_attack": 0.540025552113851,
+      "worst_rule_max_membership_attack": 0.566680908203125,
+      "worst_rule_max_membership_mi_nats": 0.014739200159450312,
+      "world_mi_upper_bound_nats": 0.1
+    },
+    "diagonal_pac_0.1": {
+      "mean_executor_accuracy": 0.364198739188058,
+      "mean_world_mi_nats": 0.380264739905132,
+      "mean_membership_attack": 0.5356966654459635,
+      "worst_rule_max_membership_attack": 0.565765380859375,
+      "worst_rule_max_membership_mi_nats": 0.014481626917801731,
+      "world_mi_upper_bound_nats": 0.1
+    },
+    "joint_pac_0.1": {
+      "mean_executor_accuracy": 0.7265947614397322,
+      "mean_world_mi_nats": 0.055698871441425574,
+      "mean_membership_attack": 0.5190575917561848,
+      "worst_rule_max_membership_attack": 0.5537109375,
+      "worst_rule_max_membership_mi_nats": 0.00796073228376624,
+      "world_mi_upper_bound_nats": 0.1
+    }
+  },
+  "per_rule": [
+    {
+      "rule_id": 0,
+      "family": "cooling",
+      "world_variance_trace": 0.08854166666666663,
+      "gold_only_membership_attack": 0.5,
+      "methods": {
+        "no_noise": {
+          "world_mi_nats": 0.045688389073983614,
+          "mean_membership_mi_nats": 0.005445970539980204,
+          "max_membership_mi_nats": 0.005445970539980204,
+          "mean_membership_attack": 0.5078125,
+          "max_membership_attack": 0.5078125,
+          "executor_accuracy": 0.9933035714285714,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.1": {
+          "world_mi_nats": 0.045688389073983614,
+          "mean_membership_mi_nats": 0.005445970539980204,
+          "max_membership_mi_nats": 0.005445970539980204,
+          "mean_membership_attack": 0.5078125,
+          "max_membership_attack": 0.5078125,
+          "executor_accuracy": 0.9933035714285714,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.25": {
+          "world_mi_nats": 0.08048483706800678,
+          "mean_membership_mi_nats": 0.006390088740371145,
+          "max_membership_mi_nats": 0.010954437840636249,
+          "mean_membership_attack": 0.5091145833333334,
+          "max_membership_attack": 0.515625,
+          "executor_accuracy": 0.9910714285714286,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.5": {
+          "world_mi_nats": 0.41998917198884345,
+          "mean_membership_mi_nats": 0.008908356464633295,
+          "max_membership_mi_nats": 0.06102945084201537,
+          "mean_membership_attack": 0.5361328125,
+          "max_membership_attack": 0.6171875,
+          "executor_accuracy": 0.9151785714285714,
+          "world_mi_upper_bound_nats": null
+        },
+        "isotropic_pac_0.02": {
+          "world_mi_nats": 0.6587910873960932,
+          "mean_membership_mi_nats": 0.005321968662072356,
+          "max_membership_mi_nats": 0.006867647104784797,
+          "mean_membership_attack": 0.5397777557373047,
+          "max_membership_attack": 0.546722412109375,
+          "executor_accuracy": 0.138153076171875,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "diagonal_pac_0.02": {
+          "world_mi_nats": 0.5622408892860622,
+          "mean_membership_mi_nats": 0.005420291103007235,
+          "max_membership_mi_nats": 0.006813256512407774,
+          "mean_membership_attack": 0.5367266337076823,
+          "max_membership_attack": 0.542266845703125,
+          "executor_accuracy": 0.17551749093191965,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "joint_pac_0.02": {
+          "world_mi_nats": 0.017495357374633192,
+          "mean_membership_mi_nats": 0.0003847700493880049,
+          "max_membership_mi_nats": 0.001444498673475944,
+          "mean_membership_attack": 0.5111541748046875,
+          "max_membership_attack": 0.526031494140625,
+          "executor_accuracy": 0.4501517159598214,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "isotropic_pac_0.1": {
+          "world_mi_nats": 0.5512648901199564,
+          "mean_membership_mi_nats": 0.006757409450343296,
+          "max_membership_mi_nats": 0.011543744687364313,
+          "mean_membership_attack": 0.5402628580729166,
+          "max_membership_attack": 0.558013916015625,
+          "executor_accuracy": 0.24479675292968742,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "diagonal_pac_0.1": {
+          "world_mi_nats": 0.39421768788403944,
+          "mean_membership_mi_nats": 0.006610242594177407,
+          "max_membership_mi_nats": 0.011512409059622666,
+          "mean_membership_attack": 0.5357023874918619,
+          "max_membership_attack": 0.55572509765625,
+          "executor_accuracy": 0.2983638218470981,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "joint_pac_0.1": {
+          "world_mi_nats": 0.05418044025106711,
+          "mean_membership_mi_nats": 0.0015064025710070832,
+          "max_membership_mi_nats": 0.005994133466333304,
+          "mean_membership_attack": 0.5199851989746094,
+          "max_membership_attack": 0.545562744140625,
+          "executor_accuracy": 0.644622802734375,
+          "world_mi_upper_bound_nats": 0.1
+        }
+      }
+    },
+    {
+      "rule_id": 1,
+      "family": "intake",
+      "world_variance_trace": 0.0748697916666666,
+      "gold_only_membership_attack": 0.5,
+      "methods": {
+        "no_noise": {
+          "world_mi_nats": 0.0,
+          "mean_membership_mi_nats": 0.0,
+          "max_membership_mi_nats": 0.0,
+          "mean_membership_attack": 0.5,
+          "max_membership_attack": 0.5,
+          "executor_accuracy": 1.0,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.1": {
+          "world_mi_nats": 0.0,
+          "mean_membership_mi_nats": 0.0,
+          "max_membership_mi_nats": 0.0,
+          "mean_membership_attack": 0.5,
+          "max_membership_attack": 0.5,
+          "executor_accuracy": 1.0,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.25": {
+          "world_mi_nats": 0.0,
+          "mean_membership_mi_nats": 0.0,
+          "max_membership_mi_nats": 0.0,
+          "mean_membership_attack": 0.5,
+          "max_membership_attack": 0.5,
+          "executor_accuracy": 1.0,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.5": {
+          "world_mi_nats": 0.376111702989344,
+          "mean_membership_mi_nats": 0.014260457215651313,
+          "max_membership_mi_nats": 0.0472341318052023,
+          "mean_membership_attack": 0.5315755208333334,
+          "max_membership_attack": 0.578125,
+          "executor_accuracy": 0.9263392857142857,
+          "world_mi_upper_bound_nats": null
+        },
+        "isotropic_pac_0.02": {
+          "world_mi_nats": 0.6292218857716606,
+          "mean_membership_mi_nats": 0.005458550358352532,
+          "max_membership_mi_nats": 0.0076186816134878165,
+          "mean_membership_attack": 0.5390281677246094,
+          "max_membership_attack": 0.54730224609375,
+          "executor_accuracy": 0.20272609165736605,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "diagonal_pac_0.02": {
+          "world_mi_nats": 0.5263719444994751,
+          "mean_membership_mi_nats": 0.005670400104484187,
+          "max_membership_mi_nats": 0.00799314757778442,
+          "mean_membership_attack": 0.5357913970947266,
+          "max_membership_attack": 0.546417236328125,
+          "executor_accuracy": 0.231325422014509,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "joint_pac_0.02": {
+          "world_mi_nats": 0.016021888035206905,
+          "mean_membership_mi_nats": 0.00043215881277074993,
+          "max_membership_mi_nats": 0.0023219076862683076,
+          "mean_membership_attack": 0.5102621714274088,
+          "max_membership_attack": 0.528564453125,
+          "executor_accuracy": 0.6664603097098214,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "isotropic_pac_0.1": {
+          "world_mi_nats": 0.4424485619180779,
+          "mean_membership_mi_nats": 0.00702462676063573,
+          "max_membership_mi_nats": 0.014327545154700708,
+          "mean_membership_attack": 0.5369625091552734,
+          "max_membership_attack": 0.561859130859375,
+          "executor_accuracy": 0.39620535714285715,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "diagonal_pac_0.1": {
+          "world_mi_nats": 0.31344327265365446,
+          "mean_membership_mi_nats": 0.006428296125774357,
+          "max_membership_mi_nats": 0.013722547028523024,
+          "mean_membership_attack": 0.5329469045003256,
+          "max_membership_attack": 0.561798095703125,
+          "executor_accuracy": 0.4443817138671877,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "joint_pac_0.1": {
+          "world_mi_nats": 0.03899679987420927,
+          "mean_membership_mi_nats": 0.001265828960770014,
+          "max_membership_mi_nats": 0.006360751568949618,
+          "mean_membership_attack": 0.5126253763834635,
+          "max_membership_attack": 0.539703369140625,
+          "executor_accuracy": 0.8719395228794643,
+          "world_mi_upper_bound_nats": 0.1
+        }
+      }
+    },
+    {
+      "rule_id": 2,
+      "family": "return",
+      "world_variance_trace": 0.10611979166666666,
+      "gold_only_membership_attack": 0.5,
+      "methods": {
+        "no_noise": {
+          "world_mi_nats": 0.5690725182303193,
+          "mean_membership_mi_nats": 0.014283898980417438,
+          "max_membership_mi_nats": 0.05484287343174301,
+          "mean_membership_attack": 0.5472005208333334,
+          "max_membership_attack": 0.6328125,
+          "executor_accuracy": 0.9546875,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.1": {
+          "world_mi_nats": 0.5690725182303193,
+          "mean_membership_mi_nats": 0.014283898980417438,
+          "max_membership_mi_nats": 0.05484287343174301,
+          "mean_membership_attack": 0.5472005208333334,
+          "max_membership_attack": 0.6328125,
+          "executor_accuracy": 0.9546875,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.25": {
+          "world_mi_nats": 0.9603549835248291,
+          "mean_membership_mi_nats": 0.025572337186656174,
+          "max_membership_mi_nats": 0.11025701978890673,
+          "mean_membership_attack": 0.5789388020833334,
+          "max_membership_attack": 0.71875,
+          "executor_accuracy": 0.884375,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.5": {
+          "world_mi_nats": 1.1463559361349391,
+          "mean_membership_mi_nats": 0.024375357080778186,
+          "max_membership_mi_nats": 0.10695794582743827,
+          "mean_membership_attack": 0.5779622395833334,
+          "max_membership_attack": 0.703125,
+          "executor_accuracy": 0.78125,
+          "world_mi_upper_bound_nats": null
+        },
+        "isotropic_pac_0.02": {
+          "world_mi_nats": 0.6728002797581558,
+          "mean_membership_mi_nats": 0.005323048371063906,
+          "max_membership_mi_nats": 0.006683334263456398,
+          "mean_membership_attack": 0.5400129954020182,
+          "max_membership_attack": 0.544891357421875,
+          "executor_accuracy": 0.18390502929687497,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "diagonal_pac_0.02": {
+          "world_mi_nats": 0.5777127559452917,
+          "mean_membership_mi_nats": 0.005437268459698695,
+          "max_membership_mi_nats": 0.006951280577163682,
+          "mean_membership_attack": 0.5370489756266276,
+          "max_membership_attack": 0.5455322265625,
+          "executor_accuracy": 0.22052001953124994,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "joint_pac_0.02": {
+          "world_mi_nats": 0.025981553344584355,
+          "mean_membership_mi_nats": 0.0005010601324635668,
+          "max_membership_mi_nats": 0.0017675690904104652,
+          "mean_membership_attack": 0.5123494466145834,
+          "max_membership_attack": 0.527313232421875,
+          "executor_accuracy": 0.5618896484375,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "isotropic_pac_0.1": {
+          "world_mi_nats": 0.5823083452706992,
+          "mean_membership_mi_nats": 0.00700215579517333,
+          "max_membership_mi_nats": 0.013912397794926807,
+          "mean_membership_attack": 0.5420621236165365,
+          "max_membership_attack": 0.5653076171875,
+          "executor_accuracy": 0.3018341064453125,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "diagonal_pac_0.1": {
+          "world_mi_nats": 0.4300872197738671,
+          "mean_membership_mi_nats": 0.007025928781685411,
+          "max_membership_mi_nats": 0.013610003970935472,
+          "mean_membership_attack": 0.5381457010904948,
+          "max_membership_attack": 0.560089111328125,
+          "executor_accuracy": 0.35368041992187516,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "joint_pac_0.1": {
+          "world_mi_nats": 0.06578940198093045,
+          "mean_membership_mi_nats": 0.0018916488780167124,
+          "max_membership_mi_nats": 0.006852388811566824,
+          "mean_membership_attack": 0.5226637522379557,
+          "max_membership_attack": 0.548919677734375,
+          "executor_accuracy": 0.6975341796875,
+          "world_mi_upper_bound_nats": 0.1
+        }
+      }
+    },
+    {
+      "rule_id": 3,
+      "family": "reserve",
+      "world_variance_trace": 0.08593749999999999,
+      "gold_only_membership_attack": 0.5,
+      "methods": {
+        "no_noise": {
+          "world_mi_nats": 0.12604970513908959,
+          "mean_membership_mi_nats": 0.013222191288343274,
+          "max_membership_mi_nats": 0.01652691405059644,
+          "mean_membership_attack": 0.5166015625,
+          "max_membership_attack": 0.5234375,
+          "executor_accuracy": 0.9921875,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.1": {
+          "world_mi_nats": 0.12604970513908959,
+          "mean_membership_mi_nats": 0.013222191288343274,
+          "max_membership_mi_nats": 0.01652691405059644,
+          "mean_membership_attack": 0.5166015625,
+          "max_membership_attack": 0.5234375,
+          "executor_accuracy": 0.9921875,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.25": {
+          "world_mi_nats": 0.4333988732907458,
+          "mean_membership_mi_nats": 0.00938907411290477,
+          "max_membership_mi_nats": 0.0668034627009559,
+          "mean_membership_attack": 0.5384114583333334,
+          "max_membership_attack": 0.625,
+          "executor_accuracy": 0.9553571428571429,
+          "world_mi_upper_bound_nats": null
+        },
+        "bucket_0.5": {
+          "world_mi_nats": 0.9248346285041149,
+          "mean_membership_mi_nats": 0.023196440201963046,
+          "max_membership_mi_nats": 0.09447205498471914,
+          "mean_membership_attack": 0.5711263020833334,
+          "max_membership_attack": 0.703125,
+          "executor_accuracy": 0.8147321428571428,
+          "world_mi_upper_bound_nats": null
+        },
+        "isotropic_pac_0.02": {
+          "world_mi_nats": 0.6500839687011037,
+          "mean_membership_mi_nats": 0.005271127243795747,
+          "max_membership_mi_nats": 0.006404490474414036,
+          "mean_membership_attack": 0.5391305287679037,
+          "max_membership_attack": 0.543182373046875,
+          "executor_accuracy": 0.17974853515625,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "diagonal_pac_0.02": {
+          "world_mi_nats": 0.55436223106925,
+          "mean_membership_mi_nats": 0.005308885940851874,
+          "max_membership_mi_nats": 0.006541952164540793,
+          "mean_membership_attack": 0.5358142852783203,
+          "max_membership_attack": 0.5419921875,
+          "executor_accuracy": 0.20743233816964285,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "joint_pac_0.02": {
+          "world_mi_nats": 0.027705104794605598,
+          "mean_membership_mi_nats": 0.0005449438840566463,
+          "max_membership_mi_nats": 0.0018982872328285572,
+          "mean_membership_attack": 0.5127347310384115,
+          "max_membership_attack": 0.52734375,
+          "executor_accuracy": 0.519439697265625,
+          "world_mi_upper_bound_nats": 0.02
+        },
+        "isotropic_pac_0.1": {
+          "world_mi_nats": 0.5415568270904977,
+          "mean_membership_mi_nats": 0.006966909204531971,
+          "max_membership_mi_nats": 0.014739200159450312,
+          "mean_membership_attack": 0.5408147176106771,
+          "max_membership_attack": 0.566680908203125,
+          "executor_accuracy": 0.317629132952009,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "diagonal_pac_0.1": {
+          "world_mi_nats": 0.38331077930896706,
+          "mean_membership_mi_nats": 0.00691185665816934,
+          "max_membership_mi_nats": 0.014481626917801731,
+          "mean_membership_attack": 0.5359916687011719,
+          "max_membership_attack": 0.565765380859375,
+          "executor_accuracy": 0.3603690011160713,
+          "world_mi_upper_bound_nats": 0.1
+        },
+        "joint_pac_0.1": {
+          "world_mi_nats": 0.06382884365949548,
+          "mean_membership_mi_nats": 0.001672908424405124,
+          "max_membership_mi_nats": 0.00796073228376624,
+          "mean_membership_attack": 0.5209560394287109,
+          "max_membership_attack": 0.5537109375,
+          "executor_accuracy": 0.6922825404575893,
+          "world_mi_upper_bound_nats": 0.1
+        }
+      }
+    }
+  ]
+}

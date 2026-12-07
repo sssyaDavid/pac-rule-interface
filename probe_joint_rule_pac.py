@@ -145,7 +145,29 @@ def extract(args):
                     generate = open_model(args)
                 raw = generate(instruction, 96)
                 cache[key] = {"raw": raw, "fields": extract_json(raw)}
-            ticket["extracted"] = cache[key]["fields"]
+            fields = cache[key]["fields"]
+            if fields is None:
+                # The first completion sometimes lists several hypothetical
+                # notes or stops before the JSON object is closed.
+                repair = (
+                    "Convert this one support note into one JSON object. "
+                    'Use keys "threshold", "backup_unavailable", and "action". '
+                    "threshold is 15, 20, or 30. backup_unavailable is true "
+                    "only if the note requires the backup to be unavailable. "
+                    'action is "dispatch", "ticket", or "monitor". '
+                    "Do not invent other notes. Output the JSON object only.\n\n"
+                    + ticket["text"]
+                )
+                repair_key = hashlib.sha256(
+                    (args.model + "\nrepair\n" + repair).encode()
+                ).hexdigest()
+                if repair_key not in cache:
+                    if generate is None:
+                        generate = open_model(args)
+                    raw = generate(repair, 256)
+                    cache[repair_key] = {"raw": raw, "fields": extract_json(raw)}
+                fields = cache[repair_key]["fields"]
+            ticket["extracted"] = fields
         dump(args.cache, cache)
         print(f"Extracted case {case['rule_id']}", flush=True)
 

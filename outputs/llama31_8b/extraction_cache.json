@@ -1,0 +1,390 @@
+{
+  "66302bef22ad504ac1082f523e4466363e743cfe66d96828f47ed91f78b76bf2": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "352373003f0174f2ad972a399b5fbd70c792dbe958fc48d8bd0020316f92cf64": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "644ce7a5e080baff68dec11b892da4c104a81b5cf091cfcae7388b88c929fb6e": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "6954d087626f7c6f191f47c4821b13d2b19777b1139dc1aec4782ff9fa56c43e": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "5040e334a1e6d16ead0d4365633f29598e2937a1deaf4149c77bb237fd4d9f4f": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "d91f9e77ba984288c88766f3c61556d0256afd19f660b6de44f520d2ec7b45a5": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "5956ae3363739ce41032793c7efc21c9a5f6726f4529d9e18c04aa6a5b2ffd98": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "98392f68021b5a8d46c769c58917c27edce6eab96f7bf0bd5076348ca3475287": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "b5ba3ee9a8abdb87985462821a4601c4908f7fbc36b783ecf5640f931d69edc7": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "48d829a5e593138cfb1de4e852687cbf57d439dc3804b1a62fcee5d3f53fd46b": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "019bf380497b852352b3304c89031c89f21527dc8018fa47d8a5d44453b0ab23": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "bd5456511f998d820ac22525383ae0133b285e293ffab32c18ebda98807f9ffd": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "8a6992c827f498c9c59b8df011761558281decb98e4ccd6d7258d7f2e4c89667": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "ad014daedf10edd5435f921786a0a764cfde1b6bee2f6cbb710f25b5b914d25b": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "be094b2ffdd1687a79eca9bf7d7495b4b89387c0a888e915e8d26a9ce916e64c": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "0bf0c980f8af08d2aa18ba3599d8ccfd43bdcec5fe84a25279361f46fae2f025": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "35c5f218b59072374c3caf4788ed4312676d251727b847065341c8a19a59418d": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "8978b6505d04e1237c36816d77782f2c37234c830f7840ef9d8dc1e58c7f88cd": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "8af67979968aac81eebe6e40580a00078a4527074e362f6d931a22467625adf0": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "6253190a497f11eac6276f2eb1a1352631d80e4c94fa73a3a8e74fafbf0d0e96": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "896d94bbc2df2d84b4dd549d374a3acc078d796210228f227d8502e155ebb684": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "b7d1077909904da888f44e75c448937b4ba366a606826d7fa5d569272e8e36f6": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "35986b23ca7517000552617ceaa1d6cc734f49aeb05c657196b86c1951e2ddb8": {
+    "raw": "```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```\n\nThis JSON object represents the operations note for the given conditions. The threshold is set to 20 minutes, the backup is unavailable, and the action is to dispatch.",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "242b68feb9df2ac429094ecc32a565365b1aead8af392e470b5cc3f6833e6c02": {
+    "raw": "Based on the given information, here are three possible operations notes:\n\n1. \n- threshold: 15\n- backup_unavailable: false\n- action: monitor\n\n2.\n- threshold: 20\n- backup_unavailable: true\n- action: dispatch\n\n3.\n- threshold: 30\n- backup_unavailable: false\n- action: ticket",
+    "fields": null
+  },
+  "9fe4fcafc198a72fb1d4855e7330a182e56f3e758a53f12b56c85466641e56f7": {
+    "raw": "Based on the given information, here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```\n\nThis is because the pump procedure calls for dispatch once the alarm has persisted for 20 minutes, and the backup must be unavailable.",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "dbf7e61786f0b751a8eedca2e9b868603c7ee48ec1760cfc7c97c726db4e4d40": {
+    "raw": "Based on the given information, here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}\n```\n\nExplanation:\n\n- The threshold is 30 minutes, as the pump procedure calls for a ticket once the alarm has persisted for 30 minutes.\n- The backup is available, as there is no information suggesting it must be unavailable.\n- The action is \"ticket\"",
+    "fields": [
+      30,
+      false,
+      "ticket"
+    ]
+  },
+  "0968ae2e6d736e82ac28bb65227f725cb2db180b6bcce76424561432b5ea1e55": {
+    "raw": "To extract the required fields from the note, I'll assume the note is as follows:\n\n\"Note: After 15 minutes of continuous alarm, dispatch the pump. After 20 minutes of continuous alarm, ticket the pump. After 30 minutes of continuous alarm, ticket the pump regardless of backup availability.\"\n\nHere are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"",
+    "fields": null
+  },
+  "95294997f9691b370aa3b291f6aea89197e589d889f3b18425186fb587623e7e": {
+    "raw": "```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}\n```\n\nHowever, if the alarm lasts at least 30 minutes, the action is \"ticket\" regardless of the backup status.",
+    "fields": [
+      20,
+      false,
+      "dispatch"
+    ]
+  },
+  "491530b61bddbadbc5415329336cc8fe239982ac1be60988c0720fa116bd4f3a": {
+    "raw": "Based on the given information, here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}\n```\n\nExplanation:\n\n- The threshold is 20 minutes, as the valve procedure calls for monitoring once the alarm has persisted for 20 minutes.\n- The backup is available, as there is no information suggesting it must be unavailable.\n- The action is \"monitor\", as",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "66ea6d301c7f714fa8c1b7b0327d7221ea2484a2477ff5ea455bc97ea7abad9c": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```\n\nThis JSON object represents the conditions under which the valve procedure calls for dispatch. The threshold is set to 15 minutes, the backup must be unavailable, and the action is to dispatch.",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "12e6370a97d6e87bfa2d4529f96170a92dfefecde657e702ad02c8da20562d97": {
+    "raw": "Based on the given information, here are three possible operations notes:\n\n1. \n- threshold: 15\n- backup_unavailable: true\n- action: dispatch\n\n2. \n- threshold: 15\n- backup_unavailable: false\n- action: ticket\n\n3. \n- threshold: 20\n- backup_unavailable: true\n- action: monitor\n\n4. \n- threshold: 20\n- backup_unavailable: false\n- action: ticket",
+    "fields": null
+  },
+  "bc5825d24e04e313cd639d1289a77152653ec05004a105c1a122ff053818d9dd": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```\n\nThis is because the alarm lasting at least 15 minutes on the valve triggers a dispatch action, and since the backup must be unavailable, `backup_unavailable` is set to `true`.",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "23c5b403d96dd243800f4733cf5a70591f55bfc256d3705fdd60537b853db48d": {
+    "raw": "To extract the required fields from the note, I'll assume the note is as follows:\n\n\"Note: After 15 minutes of continuous alarm, dispatch the team. After 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available. After 30 minutes of continuous alarm, if the backup is unavailable, the approved action is to not have the backup available.\"\n\nHere are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold",
+    "fields": null
+  },
+  "76b673c85bc620e4184d36f21f81f5c48c190cf74d91f66f98521c09eda7d3c0": {
+    "raw": "```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}\n```\n\nThis is because the alarm lasts at least 20 minutes, which is the threshold for the \"monitor\" action, and the backup is available.",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "89deae1ab87a1785aa4267429671b8262fe83e00d31eef9af27046f53ba0febd": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "bd1189ee55076f2cd2f55e3457bd0408df53905cd3f60c0c01fb536a847ed998": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      20,
+      false,
+      "ticket"
+    ]
+  },
+  "216fce153ca883886909ba2f798af793c5804a5d28ab6f92bb5df026b37d9047": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      20,
+      false,
+      "ticket"
+    ]
+  },
+  "92690fc4ac884fbc79ab6391e31b9b847e67408919ed815088cd8c1c059c1551": {
+    "raw": "Here are three fields extracted from the note in JSON format:\n\n```json\n{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}\n```\n\nThis is based on the information that after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "7b311f2f5df903449646a6e3a8b6ccb18ccd3b7895aa2f0469a5e0b018cddc4f": {
+    "raw": "Based on the given information, I will assume the note is as follows:\n\n\"Reserve operations note. For the pump, after 15 minutes of continuous alarm, the approved action is dispatch. After 20 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available. After 30 minutes of continuous alarm, the approved action is monitor.\"\n\nHere are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 20,",
+    "fields": null
+  },
+  "d9a906ca867172263e8d3b34dbd25549d62933a53f4b0131864b1d6ddd7755c4": {
+    "raw": "Here are the extracted fields in JSON format:\n\n```json\n{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}\n```",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "0add7c9724c48664a41be60b4104cde86bf56cd03f23d15bfa4cffb659dac9f8": {
+    "raw": "Based on the given information, here are three possible scenarios:\n\n1. Threshold: 15, Backup Unavailable: True, Action: Ticket\n2. Threshold: 15, Backup Unavailable: False, Action: Dispatch\n3. Threshold: 20 or 30, Backup Unavailable: True or False, Action: Monitor\n\nHere is the JSON representation of these scenarios:\n\n```json\n[\n  {\n    \"threshold\": 15,\n    \"backup_unavailable\":",
+    "fields": null
+  },
+  "85a733389134181f716acba68a909b7def4505576d8f21aec78928c0d80bdbca": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "8a485c5112373051937706ef0f2b1f158ddeb9b296661a143f4dfdcb0916337d": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  },
+  "abeef0cf43778258d4a3c5856d32e1e7fa23079528c78f086afd5ad4b6aa2cf8": {
+    "raw": "Based on the given information, I will assume the note is as follows:\n\n- For a threshold of 15, the backup must be available and the action is \"dispatch\".\n- For a threshold of 20, the backup must be available and the action is \"ticket\".\n- For a threshold of 30, the backup must be unavailable and the action is \"monitor\".\n\nHere's the JSON representation of the extracted fields:\n\n```json\n[\n  {\n    \"threshold\":",
+    "fields": null
+  },
+  "07647f755bc059b8f1629ee929902663f66f414c2af29a0a82848489eedf70aa": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  },
+  "60e5fdabaa1abca92dec41e50c6b045e889724929f55c7cf550f2fa5a15878bf": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "70fe5a61db91e5507d034f63c3d897f38a65aa271dda8c2fab190e6ac33c1ed6": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      false,
+      "ticket"
+    ]
+  },
+  "2d885171dfe3a5f7a54a53ba5cdb30508f9bbdc6041f36df554fe9d46fd7e90f": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "4b19f4b8922e58a88040e99136abae3121c30771db7fa703c2cdcd2d8a230e40": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "94e7081c70c7958ff9d5bb8fce7ad6a7db8f5de15c7befec4dcc7cc6375b5d62": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      20,
+      true,
+      "ticket"
+    ]
+  },
+  "9fcba80663b0fb7621e2a6677bc86572f8cfcb29e9622d868abbf13b54f461a2": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "a37cb74741400a188da83d1274ca20ec58eb0f06fdb30148d6fe45138a0bc79e": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  }
+}
