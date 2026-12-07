@@ -1,0 +1,4434 @@
+[
+  {
+    "candidate_records": 6,
+    "records_per_world": 3,
+    "worlds_per_rule": 20,
+    "rules": 24,
+    "mean": {
+      "public_only": {
+        "boundary_accuracy": 0.6319444444444445,
+        "informed_attack_accuracy": 0.5
+      },
+      "all_candidate_records": {
+        "boundary_accuracy": 0.8472222222222223,
+        "informed_attack_accuracy": 0.5
+      },
+      "no_noise": {
+        "boundary_accuracy": 0.8034722222222221,
+        "informed_attack_accuracy": 1.0
+      },
+      "round_2min": {
+        "boundary_accuracy": 0.7934027777777778,
+        "informed_attack_accuracy": 0.6604166666666665
+      },
+      "round_5min": {
+        "boundary_accuracy": 0.7854166666666665,
+        "informed_attack_accuracy": 0.6125
+      },
+      "round_10min": {
+        "boundary_accuracy": 0.7704861111111111,
+        "informed_attack_accuracy": 0.55625
+      },
+      "pac_0.005": {
+        "boundary_accuracy": 0.560111097717618,
+        "informed_attack_accuracy": 0.5113865620322363,
+        "noise_sd_minutes": 21.370754235235726,
+        "mi_upper_bound_nats": 0.005
+      },
+      "pac_0.02": {
+        "boundary_accuracy": 0.6136793645921582,
+        "informed_attack_accuracy": 0.522486945637721,
+        "noise_sd_minutes": 10.685377117617863,
+        "mi_upper_bound_nats": 0.02
+      },
+      "pac_0.1": {
+        "boundary_accuracy": 0.7029112693502221,
+        "informed_attack_accuracy": 0.5471525281237928,
+        "noise_sd_minutes": 4.7786459200428615,
+        "mi_upper_bound_nats": 0.10000000000000002
+      }
+    },
+    "per_rule": [
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.775,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8416666666666667,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5666666666666667,
+          "informed_attack_accuracy": 0.7
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5422299867479187,
+          "informed_attack_accuracy": 0.5177091488008908,
+          "noise_sd_minutes": 28.045955343170444,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5819415670708602,
+          "informed_attack_accuracy": 0.5349709009388556,
+          "noise_sd_minutes": 14.022977671585222,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.659525135238192,
+          "informed_attack_accuracy": 0.5733094373802037,
+          "noise_sd_minutes": 6.271266264125256,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8083333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7916666666666666,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.95,
+          "informed_attack_accuracy": 0.6
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5661624284894011,
+          "informed_attack_accuracy": 0.5126674208183171,
+          "noise_sd_minutes": 17.67208093135736,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.623962042153219,
+          "informed_attack_accuracy": 0.5250430512595892,
+          "noise_sd_minutes": 8.83604046567868,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7132286944501616,
+          "informed_attack_accuracy": 0.5527708307957953,
+          "noise_sd_minutes": 3.9515974266392857,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8916666666666667,
+          "informed_attack_accuracy": 0.75
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5665511455307576,
+          "informed_attack_accuracy": 0.5189975486676449,
+          "noise_sd_minutes": 17.706565009748346,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6273429624124423,
+          "informed_attack_accuracy": 0.5374450944891644,
+          "noise_sd_minutes": 8.853282504874173,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.735369648254825,
+          "informed_attack_accuracy": 0.5776419078260957,
+          "noise_sd_minutes": 3.9593083009816525,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7333333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7166666666666667,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7166666666666667,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5568257400857416,
+          "informed_attack_accuracy": 0.5011125471525019,
+          "noise_sd_minutes": 20.528137870845583,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6057517048362269,
+          "informed_attack_accuracy": 0.5022918991271305,
+          "noise_sd_minutes": 10.264068935422792,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6766322434032462,
+          "informed_attack_accuracy": 0.5059617437054619,
+          "noise_sd_minutes": 4.590231173069853,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.75,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.558412064509347,
+          "informed_attack_accuracy": 0.5120748706019252,
+          "noise_sd_minutes": 20.239835583434083,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6127748756883857,
+          "informed_attack_accuracy": 0.5237975483433297,
+          "noise_sd_minutes": 10.119917791717041,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.715349174462824,
+          "informed_attack_accuracy": 0.5494583331943622,
+          "noise_sd_minutes": 4.525764821797773,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9166666666666666,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8583333333333333,
+          "informed_attack_accuracy": 0.8
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.8
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 0.65
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5969627928743967,
+          "informed_attack_accuracy": 0.5330916283648176,
+          "noise_sd_minutes": 12.00859877106586,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6797924886677558,
+          "informed_attack_accuracy": 0.5656794199302915,
+          "noise_sd_minutes": 6.00429938553293,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.8011220613568022,
+          "informed_attack_accuracy": 0.6411338542966706,
+          "noise_sd_minutes": 2.68520431666237,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.825,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5652906158762483,
+          "informed_attack_accuracy": 0.5163535713055529,
+          "noise_sd_minutes": 17.977753227561866,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6236142858291231,
+          "informed_attack_accuracy": 0.5322660724647246,
+          "noise_sd_minutes": 8.988876613780933,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.720295500695878,
+          "informed_attack_accuracy": 0.5672884377235066,
+          "noise_sd_minutes": 4.019947829954457,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8416666666666667,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.975,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5494426983190696,
+          "informed_attack_accuracy": 0.5133409476763393,
+          "noise_sd_minutes": 23.940882050027586,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.595782283850933,
+          "informed_attack_accuracy": 0.5262519280878668,
+          "noise_sd_minutes": 11.970441025013793,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6852570324898005,
+          "informed_attack_accuracy": 0.5540026918837329,
+          "noise_sd_minutes": 5.35334397051662,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7583333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.75,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5623814633583117,
+          "informed_attack_accuracy": 0.5019564509114194,
+          "noise_sd_minutes": 18.769563127574386,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.617307770082885,
+          "informed_attack_accuracy": 0.5037939235980121,
+          "noise_sd_minutes": 9.384781563787193,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7040092813642438,
+          "informed_attack_accuracy": 0.507182965792037,
+          "noise_sd_minutes": 4.197001906122988,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9166666666666666,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9333333333333333,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.6028682536723213,
+          "informed_attack_accuracy": 0.500175143684382,
+          "noise_sd_minutes": 11.29586207422878,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6897583581222475,
+          "informed_attack_accuracy": 0.5003419780986841,
+          "noise_sd_minutes": 5.64793103711439,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.8134110024249327,
+          "informed_attack_accuracy": 0.5006825990085642,
+          "noise_sd_minutes": 2.525831546243732,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7333333333333333,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5850709462732001,
+          "informed_attack_accuracy": 0.5015655218567184,
+          "noise_sd_minutes": 13.662844994119396,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6570273543783323,
+          "informed_attack_accuracy": 0.503064854668706,
+          "noise_sd_minutes": 6.831422497059698,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7596674734112072,
+          "informed_attack_accuracy": 0.5061175336325894,
+          "noise_sd_minutes": 3.055105017289369,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.75,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6916666666666667,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6833333333333333,
+          "informed_attack_accuracy": 0.85
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 0.65
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5534944782103398,
+          "informed_attack_accuracy": 0.5256070584638929,
+          "noise_sd_minutes": 21.920888059869597,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6009854205691104,
+          "informed_attack_accuracy": 0.5506849801903975,
+          "noise_sd_minutes": 10.960444029934798,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6773772744413061,
+          "informed_attack_accuracy": 0.6075024835407022,
+          "noise_sd_minutes": 4.90165958290319,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8416666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.85,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9083333333333333,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.558695382850741,
+          "informed_attack_accuracy": 0.5063097192473764,
+          "noise_sd_minutes": 20.13440532466201,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6132003909466748,
+          "informed_attack_accuracy": 0.5124027829255711,
+          "noise_sd_minutes": 10.067202662331004,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.715257011415371,
+          "informed_attack_accuracy": 0.525492450541664,
+          "noise_sd_minutes": 4.5021898992477976,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5504500617904962,
+          "informed_attack_accuracy": 0.5142194873863225,
+          "noise_sd_minutes": 23.437861108329262,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5974455502772346,
+          "informed_attack_accuracy": 0.5279788488743236,
+          "noise_sd_minutes": 11.718930554164631,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6863689883608042,
+          "informed_attack_accuracy": 0.5575227424116351,
+          "noise_sd_minutes": 5.240865068542279,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8583333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8583333333333333,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7666666666666667,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5649876312223969,
+          "informed_attack_accuracy": 0.5032076551160254,
+          "noise_sd_minutes": 18.133714763145225,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6243599463244511,
+          "informed_attack_accuracy": 0.5064330803617882,
+          "noise_sd_minutes": 9.066857381572612,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7296249653852801,
+          "informed_attack_accuracy": 0.5145699888794353,
+          "noise_sd_minutes": 4.054821889498422,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7333333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7083333333333334,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7083333333333334,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5493626576218801,
+          "informed_attack_accuracy": 0.5057347285578847,
+          "noise_sd_minutes": 23.814403904640002,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5938055343050309,
+          "informed_attack_accuracy": 0.5112064759806955,
+          "noise_sd_minutes": 11.907201952320001,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6685434568197544,
+          "informed_attack_accuracy": 0.5221812677100515,
+          "noise_sd_minutes": 5.325062597441146,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.675,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.675,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5589028774168378,
+          "informed_attack_accuracy": 0.506026546605988,
+          "noise_sd_minutes": 19.703796870428583,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6081309255144155,
+          "informed_attack_accuracy": 0.5118152775049922,
+          "noise_sd_minutes": 9.851898435214292,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6723189636286497,
+          "informed_attack_accuracy": 0.5239061092120877,
+          "noise_sd_minutes": 4.405902921712593,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7166666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7083333333333334,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6166666666666667,
+          "informed_attack_accuracy": 0.6
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5261205454016822,
+          "informed_attack_accuracy": 0.5166077793727525,
+          "noise_sd_minutes": 45.4633875894781,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5510626407235156,
+          "informed_attack_accuracy": 0.5327495685374397,
+          "noise_sd_minutes": 22.73169379473905,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6024180333484586,
+          "informed_attack_accuracy": 0.5681171170442989,
+          "noise_sd_minutes": 10.165922513749333,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8916666666666667,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.75,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8,
+          "informed_attack_accuracy": 0.6
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5671917116867571,
+          "informed_attack_accuracy": 0.5133527270825242,
+          "noise_sd_minutes": 17.549282986302696,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.628788696535874,
+          "informed_attack_accuracy": 0.5263555346155557,
+          "noise_sd_minutes": 8.774641493151348,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.739254723085829,
+          "informed_attack_accuracy": 0.5550721525418296,
+          "noise_sd_minutes": 3.9241389713753336,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.825,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.85,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.975,
+          "informed_attack_accuracy": 0.55
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5459171488258499,
+          "informed_attack_accuracy": 0.5045099995590412,
+          "noise_sd_minutes": 25.801740897337396,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5891702015593858,
+          "informed_attack_accuracy": 0.5089008148936041,
+          "noise_sd_minutes": 12.900870448668698,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6741037820451566,
+          "informed_attack_accuracy": 0.5185968966853378,
+          "noise_sd_minutes": 5.7694446584282835,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7666666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.725,
+          "informed_attack_accuracy": 0.9
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7083333333333334,
+          "informed_attack_accuracy": 0.8
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6416666666666667,
+          "informed_attack_accuracy": 0.65
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5418421754063447,
+          "informed_attack_accuracy": 0.5287519403397116,
+          "noise_sd_minutes": 28.24705786055917,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5807152113929973,
+          "informed_attack_accuracy": 0.5569604981260359,
+          "noise_sd_minutes": 14.123528930279585,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6534786505046739,
+          "informed_attack_accuracy": 0.6213543270325445,
+          "noise_sd_minutes": 6.316234154058008,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.75,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7083333333333334,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.775,
+          "informed_attack_accuracy": 0.55
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5166666666666667,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5670468486775732,
+          "informed_attack_accuracy": 0.5042880781891121,
+          "noise_sd_minutes": 17.34482952095844,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6238205641566295,
+          "informed_attack_accuracy": 0.5084554987032697,
+          "noise_sd_minutes": 8.67241476047922,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7030378031686705,
+          "informed_attack_accuracy": 0.5176270489317354,
+          "noise_sd_minutes": 3.8784217867008186,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.725,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5166666666666667,
+          "informed_attack_accuracy": 0.6
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5703812546466615,
+          "informed_attack_accuracy": 0.5148560297443043,
+          "noise_sd_minutes": 16.58224787067316,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6312475514121336,
+          "informed_attack_accuracy": 0.5293122104283652,
+          "noise_sd_minutes": 8.29112393533658,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.722750793766246,
+          "informed_attack_accuracy": 0.5611745451235441,
+          "noise_sd_minutes": 3.707903345857633,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7583333333333333,
+          "informed_attack_accuracy": 0.65
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7166666666666667,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7666666666666667,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5360754357285596,
+          "informed_attack_accuracy": 0.5007609392682271,
+          "noise_sd_minutes": 32.916405906140135,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.570516423401934,
+          "informed_attack_accuracy": 0.5014844531569131,
+          "noise_sd_minutes": 16.458202953070067,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.641468770883019,
+          "informed_attack_accuracy": 0.5029932100771407,
+          "noise_sd_minutes": 7.360332118110491,
+          "mi_upper_bound_nats": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "candidate_records": 8,
+    "records_per_world": 4,
+    "worlds_per_rule": 70,
+    "rules": 24,
+    "mean": {
+      "public_only": {
+        "boundary_accuracy": 0.5902777777777778,
+        "informed_attack_accuracy": 0.5
+      },
+      "all_candidate_records": {
+        "boundary_accuracy": 0.8472222222222223,
+        "informed_attack_accuracy": 0.5
+      },
+      "no_noise": {
+        "boundary_accuracy": 0.8090277777777778,
+        "informed_attack_accuracy": 0.980952380952381
+      },
+      "round_2min": {
+        "boundary_accuracy": 0.8057539682539684,
+        "informed_attack_accuracy": 0.6410714285714286
+      },
+      "round_5min": {
+        "boundary_accuracy": 0.7779761904761905,
+        "informed_attack_accuracy": 0.6202380952380953
+      },
+      "round_10min": {
+        "boundary_accuracy": 0.7792658730158731,
+        "informed_attack_accuracy": 0.5654761904761905
+      },
+      "pac_0.005": {
+        "boundary_accuracy": 0.5654522054473398,
+        "informed_attack_accuracy": 0.5133671292109897,
+        "noise_sd_minutes": 19.922977942938914,
+        "mi_upper_bound_nats": 0.005
+      },
+      "pac_0.02": {
+        "boundary_accuracy": 0.6223473095574789,
+        "informed_attack_accuracy": 0.5264064083180503,
+        "noise_sd_minutes": 9.961488971469457,
+        "mi_upper_bound_nats": 0.02
+      },
+      "pac_0.1": {
+        "boundary_accuracy": 0.712703421510818,
+        "informed_attack_accuracy": 0.5554764321765293,
+        "noise_sd_minutes": 4.4549132994640335,
+        "mi_upper_bound_nats": 0.10000000000000002
+      }
+    },
+    "per_rule": [
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8833333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8833333333333333,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.819047619047619,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5677640929017249,
+          "informed_attack_accuracy": 0.5212193587923326,
+          "noise_sd_minutes": 17.412530766048093,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6301215180743506,
+          "informed_attack_accuracy": 0.5419463909253022,
+          "noise_sd_minutes": 8.706265383024046,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7433343343402256,
+          "informed_attack_accuracy": 0.5883988179322039,
+          "noise_sd_minutes": 3.8935602453190024,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.65,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6761904761904762,
+          "informed_attack_accuracy": 0.7285714285714285
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6142857142857143,
+          "informed_attack_accuracy": 0.7
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8428571428571429,
+          "informed_attack_accuracy": 0.7285714285714285
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5601883821839301,
+          "informed_attack_accuracy": 0.5236135896291959,
+          "noise_sd_minutes": 19.15042835682795,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6084544368366467,
+          "informed_attack_accuracy": 0.5467190348130462,
+          "noise_sd_minutes": 9.575214178413974,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6621136114984585,
+          "informed_attack_accuracy": 0.5988536416106975,
+          "noise_sd_minutes": 4.282165960410689,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8738095238095238,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8523809523809524,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.919047619047619,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5788151797040473,
+          "informed_attack_accuracy": 0.5124164660209238,
+          "noise_sd_minutes": 14.866548469394539,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6485434464337241,
+          "informed_attack_accuracy": 0.5244999637200801,
+          "noise_sd_minutes": 7.4332742346972696,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7612302301431727,
+          "informed_attack_accuracy": 0.5511926273540916,
+          "noise_sd_minutes": 3.3242612968361636,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7976190476190477,
+          "informed_attack_accuracy": 0.9714285714285714
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 0.5857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8285714285714286,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9285714285714286,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5411329942294615,
+          "informed_attack_accuracy": 0.5011783052493926,
+          "noise_sd_minutes": 28.832514740306646,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5801132954602415,
+          "informed_attack_accuracy": 0.5023541060857238,
+          "noise_sd_minutes": 14.416257370153323,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6583138961890098,
+          "informed_attack_accuracy": 0.5051851366598874,
+          "noise_sd_minutes": 6.447146292159036,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.611904761904762,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.5976190476190476,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.5785714285714286,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.581283962302542,
+          "informed_attack_accuracy": 0.5013300457574014,
+          "noise_sd_minutes": 13.635847582226571,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6328033967610202,
+          "informed_attack_accuracy": 0.5026779084543316,
+          "noise_sd_minutes": 6.8179237911132855,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6537665287654852,
+          "informed_attack_accuracy": 0.506171860493593,
+          "noise_sd_minutes": 3.0490682124684767,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7357142857142858,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7404761904761905,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7428571428571429,
+          "informed_attack_accuracy": 0.6714285714285714
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8785714285714286,
+          "informed_attack_accuracy": 0.6
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5334971899804309,
+          "informed_attack_accuracy": 0.5165300030796621,
+          "noise_sd_minutes": 35.38733505285269,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5651506344359427,
+          "informed_attack_accuracy": 0.532602186957872,
+          "noise_sd_minutes": 17.693667526426346,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6280443155092148,
+          "informed_attack_accuracy": 0.5679892237878424,
+          "noise_sd_minutes": 7.912848672073974,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8785714285714286,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8761904761904762,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7857142857142857,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5874785532011282,
+          "informed_attack_accuracy": 0.501736203714029,
+          "noise_sd_minutes": 13.362393925811773,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.663839363888608,
+          "informed_attack_accuracy": 0.5033990417976766,
+          "noise_sd_minutes": 6.6811969629058865,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7824967714865085,
+          "informed_attack_accuracy": 0.5067956804335866,
+          "noise_sd_minutes": 2.987922116024541,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8976190476190476,
+          "informed_attack_accuracy": 0.9142857142857143
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8976190476190476,
+          "informed_attack_accuracy": 0.6142857142857143
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7119047619047619,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8285714285714286,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.6109308112483776,
+          "informed_attack_accuracy": 0.5087024359741662,
+          "noise_sd_minutes": 10.396290547250837,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.7009109772710106,
+          "informed_attack_accuracy": 0.5171629739342088,
+          "noise_sd_minutes": 5.198145273625419,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.8173038358758081,
+          "informed_attack_accuracy": 0.5357333319925562,
+          "noise_sd_minutes": 2.324681237749136,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7357142857142858,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.719047619047619,
+          "informed_attack_accuracy": 0.7428571428571429
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7714285714285715,
+          "informed_attack_accuracy": 0.6285714285714286
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6476190476190476,
+          "informed_attack_accuracy": 0.7428571428571429
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5504559310185618,
+          "informed_attack_accuracy": 0.5231071757215603,
+          "noise_sd_minutes": 23.279758221621268,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5956799901026746,
+          "informed_attack_accuracy": 0.5456941650116024,
+          "noise_sd_minutes": 11.639879110810634,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6706940198999024,
+          "informed_attack_accuracy": 0.5964906645500792,
+          "noise_sd_minutes": 5.205512188330477,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9071428571428571,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9380952380952381,
+          "informed_attack_accuracy": 0.6714285714285714
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7690476190476191,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.6127698156224808,
+          "informed_attack_accuracy": 0.5211984249481073,
+          "noise_sd_minutes": 10.23069610814156,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.7044221582372459,
+          "informed_attack_accuracy": 0.5419181971795806,
+          "noise_sd_minutes": 5.11534805407078,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.8234135946879588,
+          "informed_attack_accuracy": 0.5884409771728752,
+          "noise_sd_minutes": 2.2876531954947064,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7833333333333333,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.780952380952381,
+          "informed_attack_accuracy": 0.8142857142857143
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7666666666666667,
+          "informed_attack_accuracy": 0.8142857142857143
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5642857142857143,
+          "informed_attack_accuracy": 0.8
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5420274269334272,
+          "informed_attack_accuracy": 0.5274035070707443,
+          "noise_sd_minutes": 28.179266298240332,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5815320254949903,
+          "informed_attack_accuracy": 0.5542518939049546,
+          "noise_sd_minutes": 14.089633149120166,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6585568007237694,
+          "informed_attack_accuracy": 0.6151563001859367,
+          "noise_sd_minutes": 6.3010754998934235,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8095238095238095,
+          "informed_attack_accuracy": 0.5857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7952380952380952,
+          "informed_attack_accuracy": 0.6142857142857143
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9642857142857143,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5570490600063804,
+          "informed_attack_accuracy": 0.5116361809024066,
+          "noise_sd_minutes": 20.61661950951223,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6085965112127919,
+          "informed_attack_accuracy": 0.5229393855478955,
+          "noise_sd_minutes": 10.308309754756115,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6969760860021905,
+          "informed_attack_accuracy": 0.5477311436016387,
+          "noise_sd_minutes": 4.610016268951771,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.888095238095238,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8690476190476191,
+          "informed_attack_accuracy": 0.5571428571428572
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7642857142857142,
+          "informed_attack_accuracy": 0.5714285714285714
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6452380952380953,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5706345417166975,
+          "informed_attack_accuracy": 0.5065739985917133,
+          "noise_sd_minutes": 16.677409335471058,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6350326994141325,
+          "informed_attack_accuracy": 0.5129731927856911,
+          "noise_sd_minutes": 8.338704667735529,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7487166623582667,
+          "informed_attack_accuracy": 0.5271303367315243,
+          "noise_sd_minutes": 3.729182096270288,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8214285714285714,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8404761904761905,
+          "informed_attack_accuracy": 0.6571428571428571
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8452380952380952,
+          "informed_attack_accuracy": 0.6285714285714286
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9857142857142858,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5473684809119386,
+          "informed_attack_accuracy": 0.5139978135318831,
+          "noise_sd_minutes": 25.014179907176075,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5920227296207304,
+          "informed_attack_accuracy": 0.527613034212966,
+          "noise_sd_minutes": 12.507089953588038,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.680035404140864,
+          "informed_attack_accuracy": 0.5576235478209072,
+          "noise_sd_minutes": 5.593340667385509,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8547619047619047,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8833333333333333,
+          "informed_attack_accuracy": 0.5857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7571428571428571,
+          "informed_attack_accuracy": 0.5857142857142857
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8047619047619048,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5658942006099912,
+          "informed_attack_accuracy": 0.5097621583892338,
+          "noise_sd_minutes": 17.881522286587188,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.626059341053818,
+          "informed_attack_accuracy": 0.519253614010193,
+          "noise_sd_minutes": 8.940761143293594,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7328893916884855,
+          "informed_attack_accuracy": 0.5401584254908414,
+          "noise_sd_minutes": 3.9984299373986425,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8238095238095238,
+          "informed_attack_accuracy": 0.9714285714285714
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8095238095238095,
+          "informed_attack_accuracy": 0.5714285714285714
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7404761904761905,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6142857142857143,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5419865332944906,
+          "informed_attack_accuracy": 0.5009680622026853,
+          "noise_sd_minutes": 28.264139555653003,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5819212611043132,
+          "informed_attack_accuracy": 0.5019221409253438,
+          "noise_sd_minutes": 14.132069777826501,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6630769991452105,
+          "informed_attack_accuracy": 0.5041279981175991,
+          "noise_sd_minutes": 6.320053737198081,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9,
+          "informed_attack_accuracy": 0.9714285714285714
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9095238095238095,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7738095238095238,
+          "informed_attack_accuracy": 0.6571428571428571
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5851183041504053,
+          "informed_attack_accuracy": 0.5173248592477074,
+          "noise_sd_minutes": 13.766067722327769,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6604215717402576,
+          "informed_attack_accuracy": 0.5341885480291805,
+          "noise_sd_minutes": 6.883033861163884,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7818466848334085,
+          "informed_attack_accuracy": 0.5714290611635975,
+          "noise_sd_minutes": 3.078186320999059,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8642857142857143,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8666666666666667,
+          "informed_attack_accuracy": 0.6285714285714286
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7642857142857142,
+          "informed_attack_accuracy": 0.6571428571428571
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8095238095238095,
+          "informed_attack_accuracy": 0.5714285714285714
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5590331293501448,
+          "informed_attack_accuracy": 0.5153350150636511,
+          "noise_sd_minutes": 20.024867910211757,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6139426315254858,
+          "informed_attack_accuracy": 0.5302450547492388,
+          "noise_sd_minutes": 10.012433955105879,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7173672730737255,
+          "informed_attack_accuracy": 0.5630693598719144,
+          "noise_sd_minutes": 4.477696588768764,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7428571428571429,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7428571428571429,
+          "informed_attack_accuracy": 0.5571428571428572
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7904761904761904,
+          "informed_attack_accuracy": 0.5571428571428572
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8928571428571429,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5417455492586947,
+          "informed_attack_accuracy": 0.5050239672630523,
+          "noise_sd_minutes": 28.306308846893373,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.580479324593043,
+          "informed_attack_accuracy": 0.5099187151084269,
+          "noise_sd_minutes": 14.153154423446686,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6526386063867741,
+          "informed_attack_accuracy": 0.5207828741942818,
+          "noise_sd_minutes": 6.329483077375727,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.669047619047619,
+          "informed_attack_accuracy": 0.7142857142857143
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6285714285714286,
+          "informed_attack_accuracy": 0.6428571428571429
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6571428571428571,
+          "informed_attack_accuracy": 0.6714285714285714
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5071428571428571,
+          "informed_attack_accuracy": 0.5428571428571428
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5580670687534798,
+          "informed_attack_accuracy": 0.5157686734467544,
+          "noise_sd_minutes": 19.95700680301819,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6061517673970523,
+          "informed_attack_accuracy": 0.5311293848957458,
+          "noise_sd_minutes": 9.978503401509094,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6664517502471613,
+          "informed_attack_accuracy": 0.5652309270968155,
+          "noise_sd_minutes": 4.462522383897442,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.888095238095238,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8261904761904761,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9285714285714286,
+          "informed_attack_accuracy": 0.6428571428571429
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.530952380952381,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.6018238409066122,
+          "informed_attack_accuracy": 0.5202442908892242,
+          "noise_sd_minutes": 11.385324984382311,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.686775192714235,
+          "informed_attack_accuracy": 0.5399517980346233,
+          "noise_sd_minutes": 5.692662492191156,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.804284147822159,
+          "informed_attack_accuracy": 0.5834344321631886,
+          "noise_sd_minutes": 2.545836061100558,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8238095238095238,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8571428571428571,
+          "informed_attack_accuracy": 0.6857142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.888095238095238,
+          "informed_attack_accuracy": 0.6
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9928571428571429,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5553640037034223,
+          "informed_attack_accuracy": 0.5168668688656061,
+          "noise_sd_minutes": 21.33199307545895,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6065857745996122,
+          "informed_attack_accuracy": 0.5333154776720652,
+          "noise_sd_minutes": 10.665996537729475,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7014119035897621,
+          "informed_attack_accuracy": 0.56994285996656,
+          "noise_sd_minutes": 4.769978661228102,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7690476190476191,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7214285714285714,
+          "informed_attack_accuracy": 0.7714285714285715
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7785714285714286,
+          "informed_attack_accuracy": 0.8
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5142857142857142,
+          "informed_attack_accuracy": 0.5857142857142857
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5705020525067072,
+          "informed_attack_accuracy": 0.5235311614033572,
+          "noise_sd_minutes": 16.493125597177926,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6301967080338774,
+          "informed_attack_accuracy": 0.5465278311019397,
+          "noise_sd_minutes": 8.246562798588963,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7140411267928901,
+          "informed_attack_accuracy": 0.5982374554954141,
+          "noise_sd_minutes": 3.6879749996731657,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8166666666666667,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8285714285714286,
+          "informed_attack_accuracy": 0.5571428571428572
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.819047619047619,
+          "informed_attack_accuracy": 0.5285714285714286
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9785714285714285,
+          "informed_attack_accuracy": 0.5142857142857142
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5499218262410769,
+          "informed_attack_accuracy": 0.5053425353089641,
+          "noise_sd_minutes": 23.699295027941837,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5965786733736883,
+          "informed_attack_accuracy": 0.5105497597755201,
+          "noise_sd_minutes": 11.849647513970918,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6858781410592201,
+          "informed_attack_accuracy": 0.522127688349071,
+          "noise_sd_minutes": 5.299323470130072,
+          "mi_upper_bound_nats": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "candidate_records": 10,
+    "records_per_world": 5,
+    "worlds_per_rule": 252,
+    "rules": 24,
+    "mean": {
+      "public_only": {
+        "boundary_accuracy": 0.6458333333333334,
+        "informed_attack_accuracy": 0.5
+      },
+      "all_candidate_records": {
+        "boundary_accuracy": 0.8819444444444445,
+        "informed_attack_accuracy": 0.5
+      },
+      "no_noise": {
+        "boundary_accuracy": 0.830219356261023,
+        "informed_attack_accuracy": 0.9854497354497355
+      },
+      "round_2min": {
+        "boundary_accuracy": 0.8247078924162258,
+        "informed_attack_accuracy": 0.6102843915343915
+      },
+      "round_5min": {
+        "boundary_accuracy": 0.8126653439153438,
+        "informed_attack_accuracy": 0.5924272486772487
+      },
+      "round_10min": {
+        "boundary_accuracy": 0.8121968694885361,
+        "informed_attack_accuracy": 0.5497685185185185
+      },
+      "pac_0.005": {
+        "boundary_accuracy": 0.5641686446737367,
+        "informed_attack_accuracy": 0.5106033291897777,
+        "noise_sd_minutes": 19.05350194322366,
+        "mi_upper_bound_nats": 0.005
+      },
+      "pac_0.02": {
+        "boundary_accuracy": 0.6216778108867981,
+        "informed_attack_accuracy": 0.520944626830178,
+        "noise_sd_minutes": 9.52675097161183,
+        "mi_upper_bound_nats": 0.02
+      },
+      "pac_0.1": {
+        "boundary_accuracy": 0.7191498007480073,
+        "informed_attack_accuracy": 0.5439952175147897,
+        "noise_sd_minutes": 4.260492555447246,
+        "mi_upper_bound_nats": 0.10000000000000002
+      }
+    },
+    "per_rule": [
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8240740740740741,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8035714285714286,
+          "informed_attack_accuracy": 0.5277777777777778
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8465608465608465,
+          "informed_attack_accuracy": 0.5396825396825397
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9861111111111112,
+          "informed_attack_accuracy": 0.503968253968254
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5774447596462738,
+          "informed_attack_accuracy": 0.5035590784821258,
+          "noise_sd_minutes": 15.061202917872572,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6442358987521747,
+          "informed_attack_accuracy": 0.5070200851604074,
+          "noise_sd_minutes": 7.530601458936286,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7444714801451603,
+          "informed_attack_accuracy": 0.5146485530780305,
+          "noise_sd_minutes": 3.3677873547281254,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7572751322751323,
+          "informed_attack_accuracy": 0.9761904761904762
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.707010582010582,
+          "informed_attack_accuracy": 0.5873015873015873
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7652116402116402,
+          "informed_attack_accuracy": 0.5873015873015873
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8670634920634921,
+          "informed_attack_accuracy": 0.5833333333333334
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5558617425197047,
+          "informed_attack_accuracy": 0.5101908999033445,
+          "noise_sd_minutes": 21.000903684259765,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6055880133246934,
+          "informed_attack_accuracy": 0.5200881964034121,
+          "noise_sd_minutes": 10.500451842129882,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6865554508253108,
+          "informed_attack_accuracy": 0.5417710554994705,
+          "noise_sd_minutes": 4.695944822693062,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7367724867724867,
+          "informed_attack_accuracy": 0.9206349206349206
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7632275132275133,
+          "informed_attack_accuracy": 0.7579365079365079
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7281746031746031,
+          "informed_attack_accuracy": 0.7579365079365079
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9345238095238095,
+          "informed_attack_accuracy": 0.6150793650793651
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5637672104366571,
+          "informed_attack_accuracy": 0.5231905968591801,
+          "noise_sd_minutes": 18.25637057760021,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6180780783908735,
+          "informed_attack_accuracy": 0.5458586053834393,
+          "noise_sd_minutes": 9.128185288800106,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6948687063608128,
+          "informed_attack_accuracy": 0.5968532806530835,
+          "noise_sd_minutes": 4.082248563394117,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9047619047619048,
+          "informed_attack_accuracy": 0.9920634920634921
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9047619047619048,
+          "informed_attack_accuracy": 0.6785714285714286
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7784391534391535,
+          "informed_attack_accuracy": 0.6865079365079365
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.828042328042328,
+          "informed_attack_accuracy": 0.5158730158730159
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5793906701004427,
+          "informed_attack_accuracy": 0.5194401184766411,
+          "noise_sd_minutes": 14.81086725647384,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6510138629267206,
+          "informed_attack_accuracy": 0.5383990114088226,
+          "noise_sd_minutes": 7.40543362823692,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7732062841755146,
+          "informed_attack_accuracy": 0.5806625221687515,
+          "noise_sd_minutes": 3.3118105991201316,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8961640211640212,
+          "informed_attack_accuracy": 0.9126984126984127
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8941798941798942,
+          "informed_attack_accuracy": 0.5317460317460317
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9576719576719577,
+          "informed_attack_accuracy": 0.5158730158730159
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5901609962839919,
+          "informed_attack_accuracy": 0.5013603015261692,
+          "noise_sd_minutes": 12.959303822179473,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6686780352491771,
+          "informed_attack_accuracy": 0.5026745053949664,
+          "noise_sd_minutes": 6.479651911089737,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7898838218026674,
+          "informed_attack_accuracy": 0.5054852363784484,
+          "noise_sd_minutes": 2.8977884287466145,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8214285714285714,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8406084656084656,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7308201058201058,
+          "informed_attack_accuracy": 0.5079365079365079
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7724867724867724,
+          "informed_attack_accuracy": 0.5079365079365079
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5520045664689308,
+          "informed_attack_accuracy": 0.5003074012438996,
+          "noise_sd_minutes": 22.72338712037055,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.600283562294546,
+          "informed_attack_accuracy": 0.5005989311623874,
+          "noise_sd_minutes": 11.361693560185275,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6907369608931996,
+          "informed_attack_accuracy": 0.5011817181546715,
+          "noise_sd_minutes": 5.081103828019175,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7923280423280423,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7552910052910053,
+          "informed_attack_accuracy": 0.7777777777777778
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8214285714285714,
+          "informed_attack_accuracy": 0.7619047619047619
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9007936507936508,
+          "informed_attack_accuracy": 0.6984126984126984
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5447189682074532,
+          "informed_attack_accuracy": 0.5270759044397358,
+          "noise_sd_minutes": 26.47929358742202,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5867170513321709,
+          "informed_attack_accuracy": 0.5536124671121643,
+          "noise_sd_minutes": 13.23964679371101,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6683414832165562,
+          "informed_attack_accuracy": 0.613888446140841,
+          "noise_sd_minutes": 5.920950045764991,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.832010582010582,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8650793650793651,
+          "informed_attack_accuracy": 0.5952380952380952
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7817460317460317,
+          "informed_attack_accuracy": 0.5476190476190477
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5833333333333334,
+          "informed_attack_accuracy": 0.5952380952380952
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5609285265238063,
+          "informed_attack_accuracy": 0.5053702005524778,
+          "noise_sd_minutes": 19.331012504378666,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6164341792581444,
+          "informed_attack_accuracy": 0.5105797834751236,
+          "noise_sd_minutes": 9.665506252189333,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7143525936272171,
+          "informed_attack_accuracy": 0.5219664469479837,
+          "noise_sd_minutes": 4.322545803368915,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.878968253968254,
+          "informed_attack_accuracy": 0.9682539682539683
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.876984126984127,
+          "informed_attack_accuracy": 0.5277777777777778
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7744708994708994,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8201058201058201,
+          "informed_attack_accuracy": 0.5158730158730159
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5644381753883363,
+          "informed_attack_accuracy": 0.5034263131938064,
+          "noise_sd_minutes": 18.32772156537134,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6240445623302229,
+          "informed_attack_accuracy": 0.5067493939339043,
+          "noise_sd_minutes": 9.16386078268567,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7341915428387871,
+          "informed_attack_accuracy": 0.5139998383746678,
+          "noise_sd_minutes": 4.098203129285918,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8736772486772487,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9007936507936508,
+          "informed_attack_accuracy": 0.7896825396825397
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9007936507936508,
+          "informed_attack_accuracy": 0.7420634920634921
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6441798941798942,
+          "informed_attack_accuracy": 0.6349206349206349
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5812405363416897,
+          "informed_attack_accuracy": 0.5268280377472893,
+          "noise_sd_minutes": 14.400001543209795,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6524854646476818,
+          "informed_attack_accuracy": 0.5531030770983135,
+          "noise_sd_minutes": 7.2000007716048975,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7648047750442359,
+          "informed_attack_accuracy": 0.6126823448511748,
+          "noise_sd_minutes": 3.2199382326718977,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8630952380952381,
+          "informed_attack_accuracy": 0.9920634920634921
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.876984126984127,
+          "informed_attack_accuracy": 0.5674603174603174
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7566137566137566,
+          "informed_attack_accuracy": 0.5238095238095238
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8148148148148148,
+          "informed_attack_accuracy": 0.5396825396825397
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5653969588025298,
+          "informed_attack_accuracy": 0.5068687627189312,
+          "noise_sd_minutes": 18.02566688549044,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6252546655238128,
+          "informed_attack_accuracy": 0.5134954176604483,
+          "noise_sd_minutes": 9.01283344274522,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.732188857734889,
+          "informed_attack_accuracy": 0.5275464732239901,
+          "noise_sd_minutes": 4.030661649572354,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9074074074074074,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9087301587301587,
+          "informed_attack_accuracy": 0.6547619047619048
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9656084656084656,
+          "informed_attack_accuracy": 0.5476190476190477
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5823205680186431,
+          "informed_attack_accuracy": 0.5177911967556207,
+          "noise_sd_minutes": 14.265918983523088,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6560645045231375,
+          "informed_attack_accuracy": 0.5351429276261195,
+          "noise_sd_minutes": 7.132959491761544,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7792213327349194,
+          "informed_attack_accuracy": 0.5738208340699379,
+          "noise_sd_minutes": 3.1899564608662327,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8247354497354498,
+          "informed_attack_accuracy": 0.9920634920634921
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8220899470899471,
+          "informed_attack_accuracy": 0.6309523809523809
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8604497354497355,
+          "informed_attack_accuracy": 0.6190476190476191
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9702380952380952,
+          "informed_attack_accuracy": 0.5317460317460317
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.54630094742918,
+          "informed_attack_accuracy": 0.5133254689057145,
+          "noise_sd_minutes": 25.609400183873454,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5901303260398569,
+          "informed_attack_accuracy": 0.526293503689717,
+          "noise_sd_minutes": 12.804700091936727,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6777287548605816,
+          "informed_attack_accuracy": 0.5549488239226453,
+          "noise_sd_minutes": 5.726435967413666,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8485449735449735,
+          "informed_attack_accuracy": 0.9761904761904762
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8478835978835979,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8253968253968254,
+          "informed_attack_accuracy": 0.5277777777777778
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7923280423280423,
+          "informed_attack_accuracy": 0.5119047619047619
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5519585556085745,
+          "informed_attack_accuracy": 0.5031675097692628,
+          "noise_sd_minutes": 22.795827103514654,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6008330859027363,
+          "informed_attack_accuracy": 0.5062326831011549,
+          "noise_sd_minutes": 11.397913551757327,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6964294424220947,
+          "informed_attack_accuracy": 0.5128639957752184,
+          "noise_sd_minutes": 5.09730190067909,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8948412698412699,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8908730158730159,
+          "informed_attack_accuracy": 0.5634920634920635
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.794973544973545,
+          "informed_attack_accuracy": 0.5634920634920635
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6203703703703703,
+          "informed_attack_accuracy": 0.5555555555555556
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5694798844422184,
+          "informed_attack_accuracy": 0.507170669219122,
+          "noise_sd_minutes": 16.97169408161719,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6331861127964792,
+          "informed_attack_accuracy": 0.5141502754533759,
+          "noise_sd_minutes": 8.485847040808595,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.747575626914596,
+          "informed_attack_accuracy": 0.5295865347387789,
+          "noise_sd_minutes": 3.79498616598269,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8703703703703703,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8379629629629629,
+          "informed_attack_accuracy": 0.6785714285714286
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8895502645502645,
+          "informed_attack_accuracy": 0.6666666666666666
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9861111111111112,
+          "informed_attack_accuracy": 0.5277777777777778
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5680877008423351,
+          "informed_attack_accuracy": 0.5192188712735542,
+          "noise_sd_minutes": 17.29958766367954,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6301350350825451,
+          "informed_attack_accuracy": 0.5379672503196063,
+          "noise_sd_minutes": 8.64979383183977,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7396169690076616,
+          "informed_attack_accuracy": 0.5797989322236314,
+          "noise_sd_minutes": 3.868305399870422,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.796957671957672,
+          "informed_attack_accuracy": 0.9761904761904762
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7996031746031746,
+          "informed_attack_accuracy": 0.5714285714285714
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8201058201058201,
+          "informed_attack_accuracy": 0.5476190476190477
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5859788359788359,
+          "informed_attack_accuracy": 0.5396825396825397
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5396636538468678,
+          "informed_attack_accuracy": 0.50482371680516,
+          "noise_sd_minutes": 29.927472328948866,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5774489155685254,
+          "informed_attack_accuracy": 0.5094987102177843,
+          "noise_sd_minutes": 14.963736164474433,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6546939349691696,
+          "informed_attack_accuracy": 0.5196675221029016,
+          "noise_sd_minutes": 6.691986252227362,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.871031746031746,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8492063492063492,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9001322751322751,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9920634920634921,
+          "informed_attack_accuracy": 0.5079365079365079
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5625216607172226,
+          "informed_attack_accuracy": 0.5037059857973644,
+          "noise_sd_minutes": 18.89390877740466,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6204305717866948,
+          "informed_attack_accuracy": 0.5073112270492869,
+          "noise_sd_minutes": 9.44695438870233,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7278641453850696,
+          "informed_attack_accuracy": 0.5152709786801097,
+          "noise_sd_minutes": 4.224806438695676,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8465608465608465,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8472222222222222,
+          "informed_attack_accuracy": 0.5277777777777778
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8174603174603174,
+          "informed_attack_accuracy": 0.5119047619047619
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.564407330009443,
+          "informed_attack_accuracy": 0.500846476784554,
+          "noise_sd_minutes": 18.28873970507536,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6231134371530926,
+          "informed_attack_accuracy": 0.5016819674415244,
+          "noise_sd_minutes": 9.14436985253768,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7268105986054701,
+          "informed_attack_accuracy": 0.5036251961903089,
+          "noise_sd_minutes": 4.0894865203347965,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.5859788359788359,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6342592592592593,
+          "informed_attack_accuracy": 0.6031746031746031
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6137566137566137,
+          "informed_attack_accuracy": 0.6031746031746031
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5661375661375662,
+          "informed_attack_accuracy": 0.5873015873015873
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5618809814482644,
+          "informed_attack_accuracy": 0.511509346064018,
+          "noise_sd_minutes": 18.299576497831858,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6063286164784687,
+          "informed_attack_accuracy": 0.5226856696472616,
+          "noise_sd_minutes": 9.149788248915929,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6351549451484649,
+          "informed_attack_accuracy": 0.5471714285262025,
+          "noise_sd_minutes": 4.091909700860956,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7996031746031746,
+          "informed_attack_accuracy": 0.9920634920634921
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7599206349206349,
+          "informed_attack_accuracy": 0.6785714285714286
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7585978835978836,
+          "informed_attack_accuracy": 0.5833333333333334
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5624132126543498,
+          "informed_attack_accuracy": 0.5151405957101344,
+          "noise_sd_minutes": 18.807829634371842,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6181829021711615,
+          "informed_attack_accuracy": 0.5298823098604296,
+          "noise_sd_minutes": 9.403914817185921,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.710593971070653,
+          "informed_attack_accuracy": 0.5624631283430095,
+          "noise_sd_minutes": 4.205558557169045,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8664021164021164,
+          "informed_attack_accuracy": 0.9761904761904762
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.871031746031746,
+          "informed_attack_accuracy": 0.5317460317460317
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9054232804232805,
+          "informed_attack_accuracy": 0.5436507936507936
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6058201058201058,
+          "informed_attack_accuracy": 0.5317460317460317
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5598306863582885,
+          "informed_attack_accuracy": 0.5048275571781018,
+          "noise_sd_minutes": 19.757390740907283,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6154675785862125,
+          "informed_attack_accuracy": 0.5094942242694683,
+          "noise_sd_minutes": 9.878695370453642,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7200257058390613,
+          "informed_attack_accuracy": 0.5194969616381475,
+          "noise_sd_minutes": 4.417886875469362,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7619047619047619,
+          "informed_attack_accuracy": 0.9761904761904762
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7136243386243386,
+          "informed_attack_accuracy": 0.75
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7817460317460317,
+          "informed_attack_accuracy": 0.7619047619047619
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8928571428571429,
+          "informed_attack_accuracy": 0.6904761904761905
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5599376210804657,
+          "informed_attack_accuracy": 0.5253042937387996,
+          "noise_sd_minutes": 19.537275199531337,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6127455763929722,
+          "informed_attack_accuracy": 0.5500764561475588,
+          "noise_sd_minutes": 9.768637599765668,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6961125950984903,
+          "informed_attack_accuracy": 0.6061390430631127,
+          "noise_sd_minutes": 4.368667544127283,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8703703703703703,
+          "informed_attack_accuracy": 1.0
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8220899470899471,
+          "informed_attack_accuracy": 0.5079365079365079
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7288359788359788,
+          "informed_attack_accuracy": 0.5
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6626984126984127,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5758915589940137,
+          "informed_attack_accuracy": 0.5000305974096572,
+          "noise_sd_minutes": 15.45369427246012,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6433874247710532,
+          "informed_attack_accuracy": 0.5000743649075933,
+          "noise_sd_minutes": 7.72684713623006,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7541652392315932,
+          "informed_attack_accuracy": 0.5003459256098362,
+          "noise_sd_minutes": 3.4555510896719985,
+          "mi_upper_bound_nats": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "candidate_records": 12,
+    "records_per_world": 6,
+    "worlds_per_rule": 924,
+    "rules": 24,
+    "mean": {
+      "public_only": {
+        "boundary_accuracy": 0.6944444444444445,
+        "informed_attack_accuracy": 0.5
+      },
+      "all_candidate_records": {
+        "boundary_accuracy": 0.875,
+        "informed_attack_accuracy": 0.5
+      },
+      "no_noise": {
+        "boundary_accuracy": 0.8276740620490622,
+        "informed_attack_accuracy": 0.94367784992785
+      },
+      "round_2min": {
+        "boundary_accuracy": 0.8216540404040406,
+        "informed_attack_accuracy": 0.610479797979798
+      },
+      "round_5min": {
+        "boundary_accuracy": 0.7996858465608465,
+        "informed_attack_accuracy": 0.5786886724386725
+      },
+      "round_10min": {
+        "boundary_accuracy": 0.7740199615199614,
+        "informed_attack_accuracy": 0.5458152958152959
+      },
+      "pac_0.005": {
+        "boundary_accuracy": 0.5728512636301728,
+        "informed_attack_accuracy": 0.5111908072842423,
+        "noise_sd_minutes": 16.74405637947538,
+        "mi_upper_bound_nats": 0.005
+      },
+      "pac_0.02": {
+        "boundary_accuracy": 0.6360342743244823,
+        "informed_attack_accuracy": 0.5221064639623889,
+        "noise_sd_minutes": 8.37202818973769,
+        "mi_upper_bound_nats": 0.02
+      },
+      "pac_0.1": {
+        "boundary_accuracy": 0.7343956415459081,
+        "informed_attack_accuracy": 0.546456389067123,
+        "noise_sd_minutes": 3.744084828359597,
+        "mi_upper_bound_nats": 0.10000000000000002
+      }
+    },
+    "per_rule": [
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8371212121212122,
+          "informed_attack_accuracy": 0.922077922077922
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8474025974025974,
+          "informed_attack_accuracy": 0.5162337662337663
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7745310245310245,
+          "informed_attack_accuracy": 0.5108225108225108
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.575937950937951,
+          "informed_attack_accuracy": 0.5162337662337663
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5594510768224349,
+          "informed_attack_accuracy": 0.5016045001485313,
+          "noise_sd_minutes": 19.83753647848829,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6140176790950276,
+          "informed_attack_accuracy": 0.5031659493333553,
+          "noise_sd_minutes": 9.918768239244145,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7125677140074901,
+          "informed_attack_accuracy": 0.5066197693296416,
+          "noise_sd_minutes": 4.4358080072031605,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8497474747474747,
+          "informed_attack_accuracy": 0.9632034632034632
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8656204906204906,
+          "informed_attack_accuracy": 0.5476190476190477
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7741702741702742,
+          "informed_attack_accuracy": 0.5497835497835498
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6170634920634921,
+          "informed_attack_accuracy": 0.5465367965367965
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.555537871676415,
+          "informed_attack_accuracy": 0.5040998537608894,
+          "noise_sd_minutes": 21.29802179366038,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6073785276863145,
+          "informed_attack_accuracy": 0.5080933146337364,
+          "noise_sd_minutes": 10.64901089683019,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7062322526680248,
+          "informed_attack_accuracy": 0.5169536850225981,
+          "noise_sd_minutes": 4.7623824516896605,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8331529581529582,
+          "informed_attack_accuracy": 0.935064935064935
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8463203463203464,
+          "informed_attack_accuracy": 0.5714285714285714
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8508297258297258,
+          "informed_attack_accuracy": 0.5703463203463204
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9875541125541125,
+          "informed_attack_accuracy": 0.5119047619047619
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5651345427133525,
+          "informed_attack_accuracy": 0.5078859883701969,
+          "noise_sd_minutes": 18.04866457467956,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6238402506458461,
+          "informed_attack_accuracy": 0.515551430282736,
+          "noise_sd_minutes": 9.02433228733978,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7240295459418628,
+          "informed_attack_accuracy": 0.532427513796323,
+          "noise_sd_minutes": 4.035804089207582,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7949134199134199,
+          "informed_attack_accuracy": 0.987012987012987
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.814935064935065,
+          "informed_attack_accuracy": 0.5346320346320347
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7528860028860029,
+          "informed_attack_accuracy": 0.5335497835497836
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5537518037518038,
+          "informed_attack_accuracy": 0.5346320346320347
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.560037919847535,
+          "informed_attack_accuracy": 0.5039777362104452,
+          "noise_sd_minutes": 19.56112990167754,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6138293402872768,
+          "informed_attack_accuracy": 0.5078517740718576,
+          "noise_sd_minutes": 9.78056495083877,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7036766296133683,
+          "informed_attack_accuracy": 0.5164422372275626,
+          "noise_sd_minutes": 4.374001617685475,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9089105339105339,
+          "informed_attack_accuracy": 0.9307359307359307
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9071067821067821,
+          "informed_attack_accuracy": 0.6645021645021645
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9695165945165946,
+          "informed_attack_accuracy": 0.5768398268398268
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5840119380071475,
+          "informed_attack_accuracy": 0.5178946373188565,
+          "noise_sd_minutes": 13.970223339357004,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6590100206381884,
+          "informed_attack_accuracy": 0.5353406970942679,
+          "noise_sd_minutes": 6.985111669678502,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7829180488701347,
+          "informed_attack_accuracy": 0.5741282937345511,
+          "noise_sd_minutes": 3.1238369047656374,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8757215007215007,
+          "informed_attack_accuracy": 0.9393939393939394
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8728354978354979,
+          "informed_attack_accuracy": 0.5800865800865801
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9246031746031746,
+          "informed_attack_accuracy": 0.5508658008658008
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9967532467532467,
+          "informed_attack_accuracy": 0.5043290043290043
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.569503573679169,
+          "informed_attack_accuracy": 0.5075970254213075,
+          "noise_sd_minutes": 16.945179546068104,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6328001112337959,
+          "informed_attack_accuracy": 0.5149703876726556,
+          "noise_sd_minutes": 8.472589773034052,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7442778217408521,
+          "informed_attack_accuracy": 0.5311091579635957,
+          "noise_sd_minutes": 3.7890573355947312,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9233405483405484,
+          "informed_attack_accuracy": 0.8744588744588745
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9125180375180375,
+          "informed_attack_accuracy": 0.7294372294372294
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9747474747474747,
+          "informed_attack_accuracy": 0.5725108225108225
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5934007928594384,
+          "informed_attack_accuracy": 0.522910447436947,
+          "noise_sd_minutes": 12.525043599593463,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6752628707239655,
+          "informed_attack_accuracy": 0.545292573139896,
+          "noise_sd_minutes": 6.2625217997967315,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.803406148880129,
+          "informed_attack_accuracy": 0.5955178479021597,
+          "noise_sd_minutes": 2.800684890983964,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7267316017316018,
+          "informed_attack_accuracy": 0.9588744588744589
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.775974025974026,
+          "informed_attack_accuracy": 0.5757575757575758
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7496392496392497,
+          "informed_attack_accuracy": 0.5735930735930735
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.9329004329004329,
+          "informed_attack_accuracy": 0.5411255411255411
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5528495004042757,
+          "informed_attack_accuracy": 0.5080159726376617,
+          "noise_sd_minutes": 22.166304394396704,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.5994944799352006,
+          "informed_attack_accuracy": 0.5158026202945992,
+          "noise_sd_minutes": 11.083152197198352,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6729407509778786,
+          "informed_attack_accuracy": 0.5328969085695939,
+          "noise_sd_minutes": 4.956536343582333,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8288239538239538,
+          "informed_attack_accuracy": 0.9166666666666666
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8190836940836941,
+          "informed_attack_accuracy": 0.6190476190476191
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7317821067821068,
+          "informed_attack_accuracy": 0.6796536796536796
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6556637806637806,
+          "informed_attack_accuracy": 0.5508658008658008
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5595844318260627,
+          "informed_attack_accuracy": 0.515130539477496,
+          "noise_sd_minutes": 19.787162326349197,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6141804175960304,
+          "informed_attack_accuracy": 0.5298697813178559,
+          "noise_sd_minutes": 9.893581163174598,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7122725308071965,
+          "informed_attack_accuracy": 0.5626010647983605,
+          "noise_sd_minutes": 4.424544004353968,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7725468975468975,
+          "informed_attack_accuracy": 0.9967532467532467
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.70995670995671,
+          "informed_attack_accuracy": 0.9199134199134199
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7810245310245311,
+          "informed_attack_accuracy": 0.8409090909090909
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8766233766233766,
+          "informed_attack_accuracy": 0.7467532467532467
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5662232952305163,
+          "informed_attack_accuracy": 0.533587628626235,
+          "noise_sd_minutes": 17.61700638988969,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6233456375299791,
+          "informed_attack_accuracy": 0.5666543885685181,
+          "noise_sd_minutes": 8.808503194944844,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7079969487365099,
+          "informed_attack_accuracy": 0.6432150909465763,
+          "noise_sd_minutes": 3.9392823847841507,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.775974025974026,
+          "informed_attack_accuracy": 0.8701298701298701
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8243145743145743,
+          "informed_attack_accuracy": 0.5757575757575758
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6823593073593074,
+          "informed_attack_accuracy": 0.5443722943722944
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7546897546897547,
+          "informed_attack_accuracy": 0.5757575757575758
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5955081192256539,
+          "informed_attack_accuracy": 0.5096900748198804,
+          "noise_sd_minutes": 11.938228004138129,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6681198651565186,
+          "informed_attack_accuracy": 0.5191091790360299,
+          "noise_sd_minutes": 5.969114002069064,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7461539723790572,
+          "informed_attack_accuracy": 0.5398408847538567,
+          "noise_sd_minutes": 2.6694689348144496,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7420634920634921,
+          "informed_attack_accuracy": 0.9415584415584416
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7003968253968254,
+          "informed_attack_accuracy": 0.6893939393939394
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.6737012987012987,
+          "informed_attack_accuracy": 0.5681818181818182
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5730708329494575,
+          "informed_attack_accuracy": 0.5189121383369544,
+          "noise_sd_minutes": 15.827701350812285,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6330517997216701,
+          "informed_attack_accuracy": 0.537347666301287,
+          "noise_sd_minutes": 7.913850675406143,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7094631555747388,
+          "informed_attack_accuracy": 0.5783758427554213,
+          "noise_sd_minutes": 3.5391816147981516,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.6792929292929293,
+          "informed_attack_accuracy": 0.9686147186147186
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6222943722943723,
+          "informed_attack_accuracy": 0.7608225108225108
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7204184704184704,
+          "informed_attack_accuracy": 0.737012987012987
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5544733044733045,
+          "informed_attack_accuracy": 0.6439393939393939
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5687627436345043,
+          "informed_attack_accuracy": 0.5240113439172247,
+          "noise_sd_minutes": 16.69527468985452,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6227138111459258,
+          "informed_attack_accuracy": 0.547492554265436,
+          "noise_sd_minutes": 8.34763734492726,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6799565282221334,
+          "informed_attack_accuracy": 0.6004093513236465,
+          "noise_sd_minutes": 3.733176910954642,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8863636363636364,
+          "informed_attack_accuracy": 0.987012987012987
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8739177489177489,
+          "informed_attack_accuracy": 0.5151515151515151
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7898629148629148,
+          "informed_attack_accuracy": 0.5173160173160173
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8300865800865801,
+          "informed_attack_accuracy": 0.5010822510822511
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5668142034616946,
+          "informed_attack_accuracy": 0.5017564712898697,
+          "noise_sd_minutes": 17.665176466595504,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6284016400030686,
+          "informed_attack_accuracy": 0.5034792047817027,
+          "noise_sd_minutes": 8.832588233297752,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7408870702327454,
+          "informed_attack_accuracy": 0.5074009325665735,
+          "noise_sd_minutes": 3.9500535413837086,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8665223665223665,
+          "informed_attack_accuracy": 0.9675324675324676
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8802308802308803,
+          "informed_attack_accuracy": 0.6406926406926406
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7898629148629148,
+          "informed_attack_accuracy": 0.5963203463203464
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6071428571428571,
+          "informed_attack_accuracy": 0.6406926406926406
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5640564605601707,
+          "informed_attack_accuracy": 0.5151605818294329,
+          "noise_sd_minutes": 18.418071898946085,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6229693049136896,
+          "informed_attack_accuracy": 0.5299183421199943,
+          "noise_sd_minutes": 9.209035949473042,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7299579851065608,
+          "informed_attack_accuracy": 0.5625631790717751,
+          "noise_sd_minutes": 4.1184060780522085,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7564935064935064,
+          "informed_attack_accuracy": 0.9155844155844156
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.724025974025974,
+          "informed_attack_accuracy": 0.5681818181818182
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8221500721500722,
+          "informed_attack_accuracy": 0.5248917748917749
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6374458874458875,
+          "informed_attack_accuracy": 0.5681818181818182
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5915810422593364,
+          "informed_attack_accuracy": 0.5083460114715178,
+          "noise_sd_minutes": 12.442180417248156,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6608576352500207,
+          "informed_attack_accuracy": 0.5164349091400208,
+          "noise_sd_minutes": 6.221090208624078,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7330770526641607,
+          "informed_attack_accuracy": 0.5339833323766516,
+          "noise_sd_minutes": 2.7821561201283576,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.6666666666666666,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7049062049062049,
+          "informed_attack_accuracy": 0.9718614718614719
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.6697330447330447,
+          "informed_attack_accuracy": 0.5746753246753247
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7326839826839827,
+          "informed_attack_accuracy": 0.5584415584415584
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.7992424242424242,
+          "informed_attack_accuracy": 0.5746753246753247
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.544849677280686,
+          "informed_attack_accuracy": 0.5073704268669637,
+          "noise_sd_minutes": 26.198834213403735,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.585116628609691,
+          "informed_attack_accuracy": 0.5145460026697769,
+          "noise_sd_minutes": 13.099417106701868,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.6519270422046548,
+          "informed_attack_accuracy": 0.5304290621922422,
+          "noise_sd_minutes": 5.858237423241798,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9114357864357865,
+          "informed_attack_accuracy": 0.9415584415584416
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9047619047619048,
+          "informed_attack_accuracy": 0.5043290043290043
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7887806637806638,
+          "informed_attack_accuracy": 0.5054112554112554
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.6432178932178932,
+          "informed_attack_accuracy": 0.5043290043290043
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5841409683722915,
+          "informed_attack_accuracy": 0.5004922231109004,
+          "noise_sd_minutes": 13.951411671449689,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6593325157961819,
+          "informed_attack_accuracy": 0.5009619937987032,
+          "noise_sd_minutes": 6.9757058357248445,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7839180279063587,
+          "informed_attack_accuracy": 0.5019159190614841,
+          "noise_sd_minutes": 3.119630487944547,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.886002886002886,
+          "informed_attack_accuracy": 0.9545454545454546
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8457792207792207,
+          "informed_attack_accuracy": 0.5411255411255411
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8060966810966811,
+          "informed_attack_accuracy": 0.5205627705627706
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5748439868647083,
+          "informed_attack_accuracy": 0.5048928195156546,
+          "noise_sd_minutes": 15.713755795866284,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6424556219109635,
+          "informed_attack_accuracy": 0.5096502287711816,
+          "noise_sd_minutes": 7.856877897933142,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7585526226593812,
+          "informed_attack_accuracy": 0.5201368868745921,
+          "noise_sd_minutes": 3.513702614138832,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.7996031746031746,
+          "informed_attack_accuracy": 0.9653679653679653
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.7326839826839827,
+          "informed_attack_accuracy": 0.7705627705627706
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.7595598845598845,
+          "informed_attack_accuracy": 0.6861471861471862
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8322510822510822,
+          "informed_attack_accuracy": 0.5032467532467533
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5736221004951404,
+          "informed_attack_accuracy": 0.52465080908043,
+          "noise_sd_minutes": 15.82460903980336,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6366759831684108,
+          "informed_attack_accuracy": 0.548766126843703,
+          "noise_sd_minutes": 7.91230451990168,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7289866225860887,
+          "informed_attack_accuracy": 0.6032105868105473,
+          "noise_sd_minutes": 3.5384901530357986,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.9103535353535354,
+          "informed_attack_accuracy": 0.9415584415584416
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.9246031746031746,
+          "informed_attack_accuracy": 0.5227272727272727
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.773088023088023,
+          "informed_attack_accuracy": 0.5303030303030303
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8315295815295816,
+          "informed_attack_accuracy": 0.5010822510822511
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5916125842275544,
+          "informed_attack_accuracy": 0.5029945880346353,
+          "noise_sd_minutes": 12.760898243850196,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6716257901835392,
+          "informed_attack_accuracy": 0.505898076186148,
+          "noise_sd_minutes": 6.380449121925098,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7959705237445874,
+          "informed_attack_accuracy": 0.5122240472767837,
+          "noise_sd_minutes": 2.8534235927206724,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8694083694083694,
+          "informed_attack_accuracy": 0.9264069264069265
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8780663780663781,
+          "informed_attack_accuracy": 0.5984848484848485
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8115079365079365,
+          "informed_attack_accuracy": 0.5465367965367965
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.5737734487734488,
+          "informed_attack_accuracy": 0.5984848484848485
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5823231309366523,
+          "informed_attack_accuracy": 0.5123719275756686,
+          "noise_sd_minutes": 14.20160286692664,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6542618220589739,
+          "informed_attack_accuracy": 0.5243768998033407,
+          "noise_sd_minutes": 7.10080143346332,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7665515126212809,
+          "informed_attack_accuracy": 0.5505497117939846,
+          "noise_sd_minutes": 3.1755749399903865,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8421717171717171,
+          "informed_attack_accuracy": 0.9025974025974026
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8843795093795094,
+          "informed_attack_accuracy": 0.5584415584415584
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.9253246753246753,
+          "informed_attack_accuracy": 0.5367965367965368
+        },
+        "round_10min": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.6036298695958722,
+          "informed_attack_accuracy": 0.5062902433130845,
+          "noise_sd_minutes": 11.080906546803375,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6857486465276905,
+          "informed_attack_accuracy": 0.5123941321228304,
+          "noise_sd_minutes": 5.540453273401687,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7861693949188527,
+          "informed_attack_accuracy": 0.5257486617834611,
+          "noise_sd_minutes": 2.4777660290974803,
+          "mi_upper_bound_nats": 0.1
+        }
+      },
+      {
+        "public_only": {
+          "boundary_accuracy": 0.5,
+          "informed_attack_accuracy": 0.5
+        },
+        "all_candidate_records": {
+          "boundary_accuracy": 1.0,
+          "informed_attack_accuracy": 0.5
+        },
+        "no_noise": {
+          "boundary_accuracy": 0.8825757575757576,
+          "informed_attack_accuracy": 0.9696969696969697
+        },
+        "round_2min": {
+          "boundary_accuracy": 0.8827561327561327,
+          "informed_attack_accuracy": 0.5725108225108225
+        },
+        "round_5min": {
+          "boundary_accuracy": 0.8333333333333334,
+          "informed_attack_accuracy": 0.5573593073593074
+        },
+        "round_10min": {
+          "boundary_accuracy": 0.8163780663780664,
+          "informed_attack_accuracy": 0.5357142857142857
+        },
+        "pac_0.005": {
+          "boundary_accuracy": 0.5678796641940794,
+          "informed_attack_accuracy": 0.5089353862510323,
+          "noise_sd_minutes": 17.382429557551276,
+          "mi_upper_bound_nats": 0.005
+        },
+        "pac_0.02": {
+          "boundary_accuracy": 0.6303321839696076,
+          "informed_attack_accuracy": 0.5175869028477007,
+          "noise_sd_minutes": 8.691214778775638,
+          "mi_upper_bound_nats": 0.02
+        },
+        "pac_0.1": {
+          "boundary_accuracy": 0.7436054940377466,
+          "informed_attack_accuracy": 0.536253369678972,
+          "noise_sd_minutes": 3.886829410478625,
+          "mi_upper_bound_nats": 0.1
+        }
+      }
+    ]
+  }
+]
