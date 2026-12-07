@@ -1,0 +1,1816 @@
+{
+  "summary": {
+    "no_noise": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 1.0
+    },
+    "bucket_0.1": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 1.0
+    },
+    "bucket_0.25": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 1.0
+    },
+    "bucket_0.5": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.8125
+    },
+    "isotropic_pac_0.02": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.125
+    },
+    "diagonal_pac_0.02": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.125
+    },
+    "joint_pac_0.02": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.375
+    },
+    "isotropic_pac_0.1": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.3125
+    },
+    "diagonal_pac_0.1": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.3125
+    },
+    "joint_pac_0.1": {
+      "tasks": 16,
+      "llm_accuracy": 0.0,
+      "executor_accuracy": 0.75
+    }
+  },
+  "rows": [
+    {
+      "rule_id": 0,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 0,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"dispatch\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 1,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "monitor",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"noop\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"noop\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"monitor\"}, {\"pump\": \"dispatch\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"monitor\"}, {\"pump\": 23, \"valve\": 12}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"monitor\"}, {\"pump\": \"dispatch\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "dispatch"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"dispatch\"}, {\"pump\": \"ticket\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 2,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "dispatch",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"dispatch\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "no_noise",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.1",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.25",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "bucket_0.5",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"ticket\", \"valve\": \"ticket\"}, {\"pump\": \"ticket\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"monitor\"}, {\"pump\": \"dispatch\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": 23, \"valve\": 18}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": 23, \"valve\": 12}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"dispatch\", \"valve\": \"ticket\"}, {\"pump\": \"dispatch\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"noop\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"noop\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": true,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"noop\", \"valve\": \"ticket\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.02",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"monitor\"}, {\"pump\": \"monitor\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "isotropic_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"monitor\"}, {\"pump\": \"monitor\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"ticket\"}, {\"pump\": \"monitor\", \"valve\": \"dispatch\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "diagonal_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"monitor\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "noop",
+        "ticket"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"noop\"}, {\"pump\": \"noop\", \"valve\": \"noop\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[{\"pump\": \"noop\", \"valve\": \"monitor\"}, {\"pump\": \"noop\", \"valve\": \"monitor\"}]"
+    },
+    {
+      "rule_id": 3,
+      "method": "joint_pac_0.1",
+      "correct": false,
+      "executor_correct": false,
+      "gold": [
+        "ticket",
+        "noop"
+      ],
+      "raw": "[\"noop\", \"monitor\"]"
+    }
+  ]
+}

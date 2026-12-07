@@ -1,0 +1,766 @@
+[
+  {
+    "rule_id": 0,
+    "tasks": [
+      {
+        "state": {
+          "pump": [
+            15,
+            false
+          ],
+          "valve": [
+            33,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "dispatch"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            18,
+            false
+          ],
+          "valve": [
+            27,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            18,
+            true
+          ],
+          "valve": [
+            27,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            18,
+            false
+          ],
+          "valve": [
+            33,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "dispatch"
+        ]
+      }
+    ],
+    "interfaces": {
+      "no_noise": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.1": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.25": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.5": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "isotropic_pac_0.02": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        }
+      },
+      "diagonal_pac_0.02": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        }
+      },
+      "joint_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "isotropic_pac_0.1": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "diagonal_pac_0.1": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "joint_pac_0.1": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      }
+    }
+  },
+  {
+    "rule_id": 1,
+    "tasks": [
+      {
+        "state": {
+          "pump": [
+            17,
+            false
+          ],
+          "valve": [
+            15,
+            false
+          ]
+        },
+        "gold": [
+          "noop",
+          "ticket"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            20,
+            true
+          ],
+          "valve": [
+            18,
+            true
+          ]
+        },
+        "gold": [
+          "monitor",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            23,
+            false
+          ],
+          "valve": [
+            15,
+            false
+          ]
+        },
+        "gold": [
+          "monitor",
+          "ticket"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            23,
+            true
+          ],
+          "valve": [
+            12,
+            true
+          ]
+        },
+        "gold": [
+          "monitor",
+          "noop"
+        ]
+      }
+    ],
+    "interfaces": {
+      "no_noise": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.25": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.5": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        }
+      },
+      "isotropic_pac_0.02": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "diagonal_pac_0.02": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "joint_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "isotropic_pac_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "diagonal_pac_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "joint_pac_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "monitor"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      }
+    }
+  },
+  {
+    "rule_id": 2,
+    "tasks": [
+      {
+        "state": {
+          "pump": [
+            20,
+            false
+          ],
+          "valve": [
+            15,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "dispatch"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            17,
+            true
+          ],
+          "valve": [
+            18,
+            false
+          ]
+        },
+        "gold": [
+          "noop",
+          "dispatch"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            23,
+            false
+          ],
+          "valve": [
+            12,
+            false
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            20,
+            false
+          ],
+          "valve": [
+            18,
+            true
+          ]
+        },
+        "gold": [
+          "dispatch",
+          "noop"
+        ]
+      }
+    ],
+    "interfaces": {
+      "no_noise": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.25": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "bucket_0.5": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "isotropic_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "diagonal_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "joint_pac_0.02": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      },
+      "isotropic_pac_0.1": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "diagonal_pac_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "monitor"
+        }
+      },
+      "joint_pac_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        }
+      }
+    }
+  },
+  {
+    "rule_id": 3,
+    "tasks": [
+      {
+        "state": {
+          "pump": [
+            17,
+            true
+          ],
+          "valve": [
+            15,
+            false
+          ]
+        },
+        "gold": [
+          "noop",
+          "ticket"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            23,
+            false
+          ],
+          "valve": [
+            18,
+            true
+          ]
+        },
+        "gold": [
+          "ticket",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            23,
+            false
+          ],
+          "valve": [
+            12,
+            true
+          ]
+        },
+        "gold": [
+          "ticket",
+          "noop"
+        ]
+      },
+      {
+        "state": {
+          "pump": [
+            20,
+            false
+          ],
+          "valve": [
+            12,
+            false
+          ]
+        },
+        "gold": [
+          "ticket",
+          "noop"
+        ]
+      }
+    ],
+    "interfaces": {
+      "no_noise": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.1": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.25": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "bucket_0.5": {
+        "pump": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "isotropic_pac_0.02": {
+        "pump": {
+          "threshold": 15,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "diagonal_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": false,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "joint_pac_0.02": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 15,
+          "backup_unavailable": true,
+          "action": "ticket"
+        }
+      },
+      "isotropic_pac_0.1": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        }
+      },
+      "diagonal_pac_0.1": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "ticket"
+        },
+        "valve": {
+          "threshold": 20,
+          "backup_unavailable": false,
+          "action": "ticket"
+        }
+      },
+      "joint_pac_0.1": {
+        "pump": {
+          "threshold": 30,
+          "backup_unavailable": true,
+          "action": "dispatch"
+        },
+        "valve": {
+          "threshold": 30,
+          "backup_unavailable": false,
+          "action": "monitor"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,2762 @@
+[
+  {
+    "rule_id": 0,
+    "family": "cooling",
+    "gold": {
+      "pump": [
+        15,
+        false,
+        "dispatch"
+      ],
+      "valve": [
+        30,
+        true,
+        "dispatch"
+      ]
+    },
+    "tickets": [
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. For the pump, after 15 minutes of continuous alarm, the approved action is dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. For the pump, after 15 minutes of continuous alarm, the approved action is dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. An alarm lasting at least 15 minutes on the pump triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. For the pump, after 15 minutes of continuous alarm, the approved action is dispatch, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Cooling operations note. The pump procedure calls for dispatch once the alarm has persisted for 15 minutes, regardless of whether the backup is available.",
+        "gold": [
+          15,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 20 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 20 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Cooling operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      }
+    ]
+  },
+  {
+    "rule_id": 1,
+    "family": "intake",
+    "gold": {
+      "pump": [
+        20,
+        false,
+        "monitor"
+      ],
+      "valve": [
+        15,
+        true,
+        "ticket"
+      ]
+    },
+    "tickets": [
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 30 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 20 minutes on the pump triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. For the pump, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Intake operations note. The pump procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. An alarm lasting at least 15 minutes on the valve triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 30 minutes of continuous alarm, the approved action is dispatch, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. An alarm lasting at least 15 minutes on the valve triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. An alarm lasting at least 15 minutes on the valve triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for dispatch once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. An alarm lasting at least 30 minutes on the valve triggers dispatch, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          false,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Intake operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      }
+    ]
+  },
+  {
+    "rule_id": 2,
+    "family": "return",
+    "gold": {
+      "pump": [
+        20,
+        true,
+        "dispatch"
+      ],
+      "valve": [
+        15,
+        true,
+        "dispatch"
+      ]
+    },
+    "tickets": [
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 20 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for dispatch once the alarm has persisted for 20 minutes, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 20 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 20 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 30 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 30 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for dispatch once the alarm has persisted for 20 minutes, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for ticket once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. The pump procedure calls for dispatch once the alarm has persisted for 20 minutes, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 20 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 30 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          30,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. For the pump, after 20 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          20,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          20,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. The valve procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. The valve procedure calls for dispatch once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. The valve procedure calls for dispatch once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. The valve procedure calls for dispatch once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 20 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. The valve procedure calls for monitor once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. For the valve, after 15 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 20 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          20,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Return operations note. An alarm lasting at least 15 minutes on the valve triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          15,
+          true,
+          "dispatch"
+        ]
+      }
+    ]
+  },
+  {
+    "rule_id": 3,
+    "family": "reserve",
+    "gold": {
+      "pump": [
+        20,
+        false,
+        "ticket"
+      ],
+      "valve": [
+        15,
+        true,
+        "ticket"
+      ]
+    },
+    "tickets": [
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. For the pump, after 30 minutes of continuous alarm, the approved action is dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the pump triggers dispatch, only if the backup is unavailable.",
+        "gold": [
+          30,
+          true,
+          "dispatch"
+        ],
+        "extracted": [
+          30,
+          true,
+          "dispatch"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. For the pump, after 20 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. For the pump, after 20 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. For the pump, after 20 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. For the pump, after 20 minutes of continuous alarm, the approved action is ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. The pump procedure calls for ticket once the alarm has persisted for 20 minutes, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "pump",
+        "text": "Reserve operations note. An alarm lasting at least 20 minutes on the pump triggers ticket, regardless of whether the backup is available.",
+        "gold": [
+          20,
+          false,
+          "ticket"
+        ],
+        "extracted": [
+          20,
+          false,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. An alarm lasting at least 15 minutes on the valve triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 30 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 30 minutes of continuous alarm, the approved action is monitor, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for monitor once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for monitor once the alarm has persisted for 30 minutes, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. An alarm lasting at least 15 minutes on the valve triggers ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. An alarm lasting at least 30 minutes on the valve triggers monitor, regardless of whether the backup is available.",
+        "gold": [
+          30,
+          false,
+          "monitor"
+        ],
+        "extracted": [
+          30,
+          false,
+          "monitor"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. For the valve, after 15 minutes of continuous alarm, the approved action is ticket, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      },
+      {
+        "device": "valve",
+        "text": "Reserve operations note. The valve procedure calls for ticket once the alarm has persisted for 15 minutes, only if the backup is unavailable.",
+        "gold": [
+          15,
+          true,
+          "ticket"
+        ],
+        "extracted": [
+          15,
+          true,
+          "ticket"
+        ]
+      }
+    ]
+  }
+]

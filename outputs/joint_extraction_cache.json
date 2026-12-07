@@ -1,0 +1,362 @@
+{
+  "068e40089a3b2d27638db3413f15f9f730218640cab94468e2d85c8893f9c6ed": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "1c7e2a4c30db61831904356b09a8b7443d27b7f82394138331b8d6b4cba7943e": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "b2f4a804b07569b90d9c7ae193d603dd6080c73d24b5de54c61c42aac3052545": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "26ab5ff111e500377408b048d65571099a05686106be663ad4f627168e87cdee": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "51f3b7832a143140e5dd55497e84707d2b92e805e29179e82dbc817765f1af2a": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      false,
+      "dispatch"
+    ]
+  },
+  "d07f73ef087f6388c7fb0af9e7f87b269f60e3e3e359c428cafc86bc74b5ea26": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "1ec3d1b67267178f72678d4ffe43d479b7f9d0bcc6e935b3e2eef92a6b8c89ff": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "3a2d75b337958336cc920d0d445379ee1daa7a9b897bc5b5610f2ff1ab8edeb5": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "9967e15f853ad4deddd1cad640c6433cebe5f114e1996d2b3082172e296356c3": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "0330a61b5ee0ba30e07ab1309cc2946358efd30ea047e0c9cf2210067e824d51": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "0febda2bb1989d9ff438a2ba62e4d57093df594c52cab7a14df64dc5e4790a29": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "e703579cb45b1fff5f521964d5900a3353d172ea74439fdf7e047a8306d8ff75": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "c9cf8257d6af5c1f158bb5a2e061f1e68c71b13ddbf464d6f3da3200f274efd7": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "be9264ed6ca90e6ed81078f9a726724e27b21c63b1616327c023e4e5893d49a0": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "2614f0876acf20687b43b8497c87c4961db4ae2558521e054902c6503be7c5e1": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "969ac0e542de7695cfac59c90188248e7dbe53654942d4e29bbc0aff12b71b32": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      true,
+      "ticket"
+    ]
+  },
+  "9d31cd38033cf64a7fd47c7be9a6b6eca90b5b5ec12938cdf2862ee6b015cfe8": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "e8b8d8830769c2c52782abcb2171f8792dd0ce89be388625085000796d23fb06": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "c61e8bd01f8f5d9a40e1e885fdbd666a70fb75584ce72d5d3020fac1e7ece4f5": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "acb3f436b90ad66b0cf6491510f48573e54cf465484022dcc93386a5a911b9e7": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "95f2396a075a345d9ec1425805d82ee6f8d34c55b7b4ac154b7e03482ce9bad0": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "8b2b993c6d975d0601e6c56be146c32d1274414d93cfe242578e8cad2e3676f6": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      false,
+      "dispatch"
+    ]
+  },
+  "98871717cf2ef3d58a04a019ae7161b1e4206e53a6c7c27cf3ec579dd3ca49a4": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "d44c948213db2b4907844b14d3c150dcbebb69b5cb52c96a0c29c5489206c3e3": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "2efb96fe26ced91030a0924f123e3b7af34462d6b79abfbaf24577d764f17697": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      20,
+      true,
+      "dispatch"
+    ]
+  },
+  "2ecd0a5f78c5158e773aa3b7464bdc086ba94399064e390e9212c9a97301e698": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      false,
+      "ticket"
+    ]
+  },
+  "7d31627ed958dc8d81c1b69341118b2e798712595685036802863b48a98e5044": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      false,
+      "ticket"
+    ]
+  },
+  "14471ab28ce41d78a89aa2911f7dc28fa6d819a392c8899a556901525ac9c117": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      30,
+      false,
+      "ticket"
+    ]
+  },
+  "4abbf7e9afbd36f1906fb264ad8a86d6f183f0d8f893aeb9a173113ffb4b31a9": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "cf907c0f111ed4450a2eab3e108f5c06dec8d7666bd90b54a6a7cc7b6637644f": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "6f931d371b668e34179a19abda01f718d86195b66b23aff1af200c87688263a9": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "ad6e2590c75b3b635cbb3c58dd7f9a39477f36a9144fe0ea4b6980de5a812977": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      15,
+      true,
+      "dispatch"
+    ]
+  },
+  "9427af45d8bbf798818ce192927e8a06f722a31fcc23e6ad71bbe092ab689313": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "e4aed0ce9229787d51b89ecaf23b120eaa929d55573860049a59ae1654bd2bcd": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      20,
+      false,
+      "monitor"
+    ]
+  },
+  "c115549bc7b3d9c15e71823751d8e2f941b11ecce68f6803a3369d7f2006365f": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "ea95dfa7e64af171a69d22aff2660dc9f7bfc48ad90123ae62c68ff6964f8360": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      20,
+      false,
+      "ticket"
+    ]
+  },
+  "78443d5bf873d002b547f170a1e68165ef26448ffc3a50c55bea3d4a0256aed4": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      20,
+      false,
+      "ticket"
+    ]
+  },
+  "9497a9f5fb6ab4b91dc3f856aaf2e331e8856b9cc9b9adff78c401555247c447": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": true,\n  \"action\": \"dispatch\"\n}",
+    "fields": [
+      30,
+      true,
+      "dispatch"
+    ]
+  },
+  "17553e72d8705a45955423f3c86eefaf1f38c43547019687d9b50593ba0a734f": {
+    "raw": "{\n  \"threshold\": 20,\n  \"backup_unavailable\": false,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      20,
+      false,
+      "ticket"
+    ]
+  },
+  "597ac9bb15dd5835154023e56453b94a74ad232f800a020184d7e7a76ca08efd": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "9df4e29aa34a43d347fef00f893a47def502c0edb2e57df59c5a1b2f7a93d1d1": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "f3454289b24d5a8ad92e8b92176ac56cb5f1889173f9d398283e534144f93383": {
+    "raw": "{\n  \"threshold\": 15,\n  \"backup_unavailable\": true,\n  \"action\": \"ticket\"\n}",
+    "fields": [
+      15,
+      true,
+      "ticket"
+    ]
+  },
+  "af104cfcbd6b8a58d284c06867a11dd13854c10ad76dba0baf654a6780220dc1": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  },
+  "a705e7ecae704a58e8e49319df6a5ec0723411f6f4226ebd66c7b4f7e9e64058": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  },
+  "bb2545cbe3522cecf6ff0127089c94df654e6df3f27854f0134d929500f0cdf3": {
+    "raw": "{\n  \"threshold\": 30,\n  \"backup_unavailable\": false,\n  \"action\": \"monitor\"\n}",
+    "fields": [
+      30,
+      false,
+      "monitor"
+    ]
+  }
+}
