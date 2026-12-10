@@ -1,0 +1,410 @@
+{
+  "seed": 42,
+  "worlds_per_rule": 128,
+  "partial_rate": 0.8,
+  "rules": 4,
+  "summary": {
+    "complete/field_vote": {
+      "device_rule_coverage": 0.9482421875,
+      "joint_answer_coverage": 0.9017427884615384,
+      "joint_accuracy_abstention_counts_as_wrong": 0.8939302884615384,
+      "joint_accuracy_when_answered": 0.9913362212595801,
+      "no_complete_ticket_support_rate": 0.0,
+      "no_compatible_ticket_rate": 0.0,
+      "partial_but_no_complete_support_rate": 0.0,
+      "counts": {
+        "device_slots": 1024,
+        "device_rules_published": 971,
+        "device_rules_without_complete_ticket_support": 0,
+        "device_rules_without_any_compatible_ticket": 0,
+        "device_rules_with_partial_but_no_complete_support": 0,
+        "tasks": 13312,
+        "answered": 12004,
+        "correct": 11900
+      }
+    },
+    "complete/block_vote": {
+      "device_rule_coverage": 0.9853515625,
+      "joint_answer_coverage": 0.9690504807692307,
+      "joint_accuracy_abstention_counts_as_wrong": 0.9627403846153846,
+      "joint_accuracy_when_answered": 0.9934883720930232,
+      "no_complete_ticket_support_rate": 0.0,
+      "no_compatible_ticket_rate": 0.0,
+      "partial_but_no_complete_support_rate": 0.0,
+      "counts": {
+        "device_slots": 1024,
+        "device_rules_published": 1009,
+        "device_rules_without_complete_ticket_support": 0,
+        "device_rules_without_any_compatible_ticket": 0,
+        "device_rules_with_partial_but_no_complete_support": 0,
+        "tasks": 13312,
+        "answered": 12900,
+        "correct": 12816
+      }
+    },
+    "partial/field_vote": {
+      "device_rule_coverage": 0.822265625,
+      "joint_answer_coverage": 0.6823918269230769,
+      "joint_accuracy_abstention_counts_as_wrong": 0.6355168269230769,
+      "joint_accuracy_when_answered": 0.9313077939233818,
+      "no_complete_ticket_support_rate": 0.06769596199524941,
+      "no_compatible_ticket_rate": 0.0,
+      "partial_but_no_complete_support_rate": 0.06769596199524941,
+      "counts": {
+        "device_slots": 1024,
+        "device_rules_published": 842,
+        "device_rules_without_complete_ticket_support": 57,
+        "device_rules_without_any_compatible_ticket": 0,
+        "device_rules_with_partial_but_no_complete_support": 57,
+        "tasks": 13312,
+        "answered": 9084,
+        "correct": 8460
+      }
+    },
+    "partial/block_vote": {
+      "device_rule_coverage": 0.845703125,
+      "joint_answer_coverage": 0.7241586538461539,
+      "joint_accuracy_abstention_counts_as_wrong": 0.6691706730769231,
+      "joint_accuracy_when_answered": 0.9240663900414938,
+      "no_complete_ticket_support_rate": 0.0,
+      "no_compatible_ticket_rate": 0.0,
+      "partial_but_no_complete_support_rate": 0.0,
+      "counts": {
+        "device_slots": 1024,
+        "device_rules_published": 866,
+        "device_rules_without_complete_ticket_support": 0,
+        "device_rules_without_any_compatible_ticket": 0,
+        "device_rules_with_partial_but_no_complete_support": 0,
+        "tasks": 13312,
+        "answered": 9640,
+        "correct": 8908
+      }
+    }
+  },
+  "per_rule": [
+    {
+      "rule_id": 0,
+      "metrics": {
+        "complete/field_vote": {
+          "device_rule_coverage": 0.97265625,
+          "joint_answer_coverage": 0.9453125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.9252232142857143,
+          "joint_accuracy_when_answered": 0.9787485242030697,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 249,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3388,
+            "correct": 3316
+          }
+        },
+        "complete/block_vote": {
+          "device_rule_coverage": 0.97265625,
+          "joint_answer_coverage": 0.9453125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.9252232142857143,
+          "joint_accuracy_when_answered": 0.9787485242030697,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 249,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3388,
+            "correct": 3316
+          }
+        },
+        "partial/field_vote": {
+          "device_rule_coverage": 0.76171875,
+          "joint_answer_coverage": 0.578125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.5145089285714286,
+          "joint_accuracy_when_answered": 0.88996138996139,
+          "no_complete_ticket_support_rate": 0.13333333333333333,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.13333333333333333,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 195,
+            "device_rules_without_complete_ticket_support": 26,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 26,
+            "tasks": 3584,
+            "answered": 2072,
+            "correct": 1844
+          }
+        },
+        "partial/block_vote": {
+          "device_rule_coverage": 0.78125,
+          "joint_answer_coverage": 0.59375,
+          "joint_accuracy_abstention_counts_as_wrong": 0.5133928571428571,
+          "joint_accuracy_when_answered": 0.8646616541353384,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 200,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 2128,
+            "correct": 1840
+          }
+        }
+      }
+    },
+    {
+      "rule_id": 1,
+      "metrics": {
+        "complete/field_vote": {
+          "device_rule_coverage": 1.0,
+          "joint_answer_coverage": 1.0,
+          "joint_accuracy_abstention_counts_as_wrong": 1.0,
+          "joint_accuracy_when_answered": 1.0,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 256,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3584,
+            "correct": 3584
+          }
+        },
+        "complete/block_vote": {
+          "device_rule_coverage": 1.0,
+          "joint_answer_coverage": 1.0,
+          "joint_accuracy_abstention_counts_as_wrong": 1.0,
+          "joint_accuracy_when_answered": 1.0,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 256,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3584,
+            "correct": 3584
+          }
+        },
+        "partial/field_vote": {
+          "device_rule_coverage": 0.9609375,
+          "joint_answer_coverage": 0.921875,
+          "joint_accuracy_abstention_counts_as_wrong": 0.9151785714285714,
+          "joint_accuracy_when_answered": 0.9927360774818402,
+          "no_complete_ticket_support_rate": 0.0040650406504065045,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0040650406504065045,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 246,
+            "device_rules_without_complete_ticket_support": 1,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 1,
+            "tasks": 3584,
+            "answered": 3304,
+            "correct": 3280
+          }
+        },
+        "partial/block_vote": {
+          "device_rule_coverage": 0.984375,
+          "joint_answer_coverage": 0.96875,
+          "joint_accuracy_abstention_counts_as_wrong": 0.96875,
+          "joint_accuracy_when_answered": 1.0,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 252,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3472,
+            "correct": 3472
+          }
+        }
+      }
+    },
+    {
+      "rule_id": 2,
+      "metrics": {
+        "complete/field_vote": {
+          "device_rule_coverage": 0.9140625,
+          "joint_answer_coverage": 0.828125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.8203125,
+          "joint_accuracy_when_answered": 0.9905660377358491,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 234,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 2560,
+            "answered": 2120,
+            "correct": 2100
+          }
+        },
+        "complete/block_vote": {
+          "device_rule_coverage": 0.99609375,
+          "joint_answer_coverage": 0.9921875,
+          "joint_accuracy_abstention_counts_as_wrong": 0.9875,
+          "joint_accuracy_when_answered": 0.9952755905511811,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 255,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 2560,
+            "answered": 2540,
+            "correct": 2528
+          }
+        },
+        "partial/field_vote": {
+          "device_rule_coverage": 0.7890625,
+          "joint_answer_coverage": 0.6171875,
+          "joint_accuracy_abstention_counts_as_wrong": 0.5765625,
+          "joint_accuracy_when_answered": 0.9341772151898734,
+          "no_complete_ticket_support_rate": 0.06930693069306931,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.06930693069306931,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 202,
+            "device_rules_without_complete_ticket_support": 14,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 14,
+            "tasks": 2560,
+            "answered": 1580,
+            "correct": 1476
+          }
+        },
+        "partial/block_vote": {
+          "device_rule_coverage": 0.86328125,
+          "joint_answer_coverage": 0.7578125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.725,
+          "joint_accuracy_when_answered": 0.9567010309278351,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 221,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 2560,
+            "answered": 1940,
+            "correct": 1856
+          }
+        }
+      }
+    },
+    {
+      "rule_id": 3,
+      "metrics": {
+        "complete/field_vote": {
+          "device_rule_coverage": 0.90625,
+          "joint_answer_coverage": 0.8125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.8091517857142857,
+          "joint_accuracy_when_answered": 0.9958791208791209,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 232,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 2912,
+            "correct": 2900
+          }
+        },
+        "complete/block_vote": {
+          "device_rule_coverage": 0.97265625,
+          "joint_answer_coverage": 0.9453125,
+          "joint_accuracy_abstention_counts_as_wrong": 0.9453125,
+          "joint_accuracy_when_answered": 1.0,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 249,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 3388,
+            "correct": 3388
+          }
+        },
+        "partial/field_vote": {
+          "device_rule_coverage": 0.77734375,
+          "joint_answer_coverage": 0.59375,
+          "joint_accuracy_abstention_counts_as_wrong": 0.5189732142857143,
+          "joint_accuracy_when_answered": 0.8740601503759399,
+          "no_complete_ticket_support_rate": 0.08040201005025126,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.08040201005025126,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 199,
+            "device_rules_without_complete_ticket_support": 16,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 16,
+            "tasks": 3584,
+            "answered": 2128,
+            "correct": 1860
+          }
+        },
+        "partial/block_vote": {
+          "device_rule_coverage": 0.75390625,
+          "joint_answer_coverage": 0.5859375,
+          "joint_accuracy_abstention_counts_as_wrong": 0.48549107142857145,
+          "joint_accuracy_when_answered": 0.8285714285714286,
+          "no_complete_ticket_support_rate": 0.0,
+          "no_compatible_ticket_rate": 0.0,
+          "partial_but_no_complete_support_rate": 0.0,
+          "counts": {
+            "device_slots": 256,
+            "device_rules_published": 193,
+            "device_rules_without_complete_ticket_support": 0,
+            "device_rules_without_any_compatible_ticket": 0,
+            "device_rules_with_partial_but_no_complete_support": 0,
+            "tasks": 3584,
+            "answered": 2100,
+            "correct": 1740
+          }
+        }
+      }
+    }
+  ]
+}

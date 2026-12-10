@@ -1,0 +1,386 @@
+{
+  "1": {
+    "query": 11,
+    "method": "no_keywords"
+  },
+  "2": {
+    "query": 0,
+    "method": "fact_quotes"
+  },
+  "3": {
+    "query": 12,
+    "method": "fact_quotes"
+  },
+  "4": {
+    "query": 24,
+    "method": "clean_keywords"
+  },
+  "5": {
+    "query": 29,
+    "method": "clean_keywords"
+  },
+  "6": {
+    "query": 2,
+    "method": "no_keywords"
+  },
+  "7": {
+    "query": 1,
+    "method": "clean_keywords"
+  },
+  "8": {
+    "query": 1,
+    "method": "no_keywords"
+  },
+  "9": {
+    "query": 27,
+    "method": "fact_quotes"
+  },
+  "10": {
+    "query": 31,
+    "method": "no_keywords"
+  },
+  "11": {
+    "query": 0,
+    "method": "no_keywords"
+  },
+  "12": {
+    "query": 16,
+    "method": "fact_quotes"
+  },
+  "13": {
+    "query": 27,
+    "method": "clean_keywords"
+  },
+  "14": {
+    "query": 8,
+    "method": "no_keywords"
+  },
+  "15": {
+    "query": 28,
+    "method": "no_keywords"
+  },
+  "16": {
+    "query": 25,
+    "method": "no_keywords"
+  },
+  "17": {
+    "query": 21,
+    "method": "clean_keywords"
+  },
+  "18": {
+    "query": 8,
+    "method": "clean_keywords"
+  },
+  "19": {
+    "query": 6,
+    "method": "fact_quotes"
+  },
+  "20": {
+    "query": 4,
+    "method": "no_keywords"
+  },
+  "21": {
+    "query": 10,
+    "method": "no_keywords"
+  },
+  "22": {
+    "query": 30,
+    "method": "fact_quotes"
+  },
+  "23": {
+    "query": 17,
+    "method": "no_keywords"
+  },
+  "24": {
+    "query": 16,
+    "method": "clean_keywords"
+  },
+  "25": {
+    "query": 4,
+    "method": "clean_keywords"
+  },
+  "26": {
+    "query": 28,
+    "method": "clean_keywords"
+  },
+  "27": {
+    "query": 15,
+    "method": "no_keywords"
+  },
+  "28": {
+    "query": 6,
+    "method": "no_keywords"
+  },
+  "29": {
+    "query": 6,
+    "method": "clean_keywords"
+  },
+  "30": {
+    "query": 9,
+    "method": "clean_keywords"
+  },
+  "31": {
+    "query": 23,
+    "method": "clean_keywords"
+  },
+  "32": {
+    "query": 12,
+    "method": "clean_keywords"
+  },
+  "33": {
+    "query": 24,
+    "method": "no_keywords"
+  },
+  "34": {
+    "query": 2,
+    "method": "fact_quotes"
+  },
+  "35": {
+    "query": 24,
+    "method": "fact_quotes"
+  },
+  "36": {
+    "query": 9,
+    "method": "no_keywords"
+  },
+  "37": {
+    "query": 29,
+    "method": "no_keywords"
+  },
+  "38": {
+    "query": 21,
+    "method": "no_keywords"
+  },
+  "39": {
+    "query": 7,
+    "method": "no_keywords"
+  },
+  "40": {
+    "query": 28,
+    "method": "fact_quotes"
+  },
+  "41": {
+    "query": 22,
+    "method": "no_keywords"
+  },
+  "42": {
+    "query": 18,
+    "method": "fact_quotes"
+  },
+  "43": {
+    "query": 15,
+    "method": "clean_keywords"
+  },
+  "44": {
+    "query": 19,
+    "method": "fact_quotes"
+  },
+  "45": {
+    "query": 11,
+    "method": "fact_quotes"
+  },
+  "46": {
+    "query": 2,
+    "method": "clean_keywords"
+  },
+  "47": {
+    "query": 26,
+    "method": "fact_quotes"
+  },
+  "48": {
+    "query": 1,
+    "method": "fact_quotes"
+  },
+  "49": {
+    "query": 8,
+    "method": "fact_quotes"
+  },
+  "50": {
+    "query": 25,
+    "method": "fact_quotes"
+  },
+  "51": {
+    "query": 7,
+    "method": "clean_keywords"
+  },
+  "52": {
+    "query": 18,
+    "method": "no_keywords"
+  },
+  "53": {
+    "query": 3,
+    "method": "clean_keywords"
+  },
+  "54": {
+    "query": 26,
+    "method": "no_keywords"
+  },
+  "55": {
+    "query": 21,
+    "method": "fact_quotes"
+  },
+  "56": {
+    "query": 9,
+    "method": "fact_quotes"
+  },
+  "57": {
+    "query": 22,
+    "method": "fact_quotes"
+  },
+  "58": {
+    "query": 18,
+    "method": "clean_keywords"
+  },
+  "59": {
+    "query": 17,
+    "method": "clean_keywords"
+  },
+  "60": {
+    "query": 23,
+    "method": "no_keywords"
+  },
+  "61": {
+    "query": 14,
+    "method": "no_keywords"
+  },
+  "62": {
+    "query": 19,
+    "method": "clean_keywords"
+  },
+  "63": {
+    "query": 5,
+    "method": "fact_quotes"
+  },
+  "64": {
+    "query": 13,
+    "method": "no_keywords"
+  },
+  "65": {
+    "query": 13,
+    "method": "fact_quotes"
+  },
+  "66": {
+    "query": 17,
+    "method": "fact_quotes"
+  },
+  "67": {
+    "query": 26,
+    "method": "clean_keywords"
+  },
+  "68": {
+    "query": 13,
+    "method": "clean_keywords"
+  },
+  "69": {
+    "query": 29,
+    "method": "fact_quotes"
+  },
+  "70": {
+    "query": 0,
+    "method": "clean_keywords"
+  },
+  "71": {
+    "query": 23,
+    "method": "fact_quotes"
+  },
+  "72": {
+    "query": 25,
+    "method": "clean_keywords"
+  },
+  "73": {
+    "query": 30,
+    "method": "no_keywords"
+  },
+  "74": {
+    "query": 3,
+    "method": "fact_quotes"
+  },
+  "75": {
+    "query": 4,
+    "method": "fact_quotes"
+  },
+  "76": {
+    "query": 14,
+    "method": "clean_keywords"
+  },
+  "77": {
+    "query": 31,
+    "method": "fact_quotes"
+  },
+  "78": {
+    "query": 10,
+    "method": "fact_quotes"
+  },
+  "79": {
+    "query": 20,
+    "method": "clean_keywords"
+  },
+  "80": {
+    "query": 19,
+    "method": "no_keywords"
+  },
+  "81": {
+    "query": 27,
+    "method": "no_keywords"
+  },
+  "82": {
+    "query": 7,
+    "method": "fact_quotes"
+  },
+  "83": {
+    "query": 12,
+    "method": "no_keywords"
+  },
+  "84": {
+    "query": 30,
+    "method": "clean_keywords"
+  },
+  "85": {
+    "query": 5,
+    "method": "no_keywords"
+  },
+  "86": {
+    "query": 16,
+    "method": "no_keywords"
+  },
+  "87": {
+    "query": 20,
+    "method": "no_keywords"
+  },
+  "88": {
+    "query": 3,
+    "method": "no_keywords"
+  },
+  "89": {
+    "query": 20,
+    "method": "fact_quotes"
+  },
+  "90": {
+    "query": 10,
+    "method": "clean_keywords"
+  },
+  "91": {
+    "query": 31,
+    "method": "clean_keywords"
+  },
+  "92": {
+    "query": 5,
+    "method": "clean_keywords"
+  },
+  "93": {
+    "query": 14,
+    "method": "fact_quotes"
+  },
+  "94": {
+    "query": 15,
+    "method": "fact_quotes"
+  },
+  "95": {
+    "query": 22,
+    "method": "clean_keywords"
+  },
+  "96": {
+    "query": 11,
+    "method": "clean_keywords"
+  }
+}

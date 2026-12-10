@@ -1,0 +1,1324 @@
+﻿audit_id,query,dialogue,reference,generated_summary,core_actor_correct,core_action_correct,core_outcome_correct,unsupported_claim,notes
+1,11,"Martin: I won two cinema tickets!
+Aggie: oh cool, how come?
+Martin: online. on fb, the movie mag organized it
+Aggie: so what did you do
+Martin: just write a short review and that's it
+Aggie: well done :) so what and when. and where?
+Martin: the new film with Redford
+Aggie: i guess i heard sth
+Martin: it's pretty cool i heard. till the end of the week
+Aggie: sounds good. we'll find time XD",Martin wrote a short review and won 2 cinema tickets on FB. Martin wants Aggie to go with him this week for the new film with Redford.,"Martin won two cinema tickets by writing a short review on Facebook for a movie magazine promotion. The tickets are for the new film starring Redford, and they can be used until the end of the week.",0,1,0,0,人物漏：没有Aggie。结果漏：没写Martin想和她本周一起去看。
+2,0,"Hannah: Hey, do you have Betty's number?
+Amanda: Lemme check
+Hannah: <file_gif>
+Amanda: Sorry, can't find it.
+Amanda: Ask Larry
+Amanda: He called her last time we were at the park together
+Hannah: I don't know him well
+Hannah: <file_gif>
+Amanda: Don't be shy, he's very nice
+Hannah: If you say so..
+Hannah: I'd rather you texted him
+Amanda: Just text him 🙂
+Hannah: Urgh.. Alright
+Hannah: Bye
+Amanda: Bye bye",Hannah needs Betty's number but Amanda doesn't have it. She needs to contact Larry.,"Hannah asks Amanda for Betty's phone number, but Amanda is unable to find it. Amanda suggests asking Larry, who recently spoke with Betty, and offers to text him on Hannah's behalf.",1,0,0,1,行动错、结果错：写成Amanda提出代发短信。对话里是Hannah希望Amanda发，Amanda让Hannah自己发，Hannah答应自己联系。
+3,12,"Charlee: I'm in class. Theatre in Portuguese lol
+Curtis: Realllly?
+Charlee: Yes. One of my subjects at the university that I attend is portuguese theatre. We are preparing a performance
+Curtis: What performance is this? Are you devising it?
+Charlee: A polish one translated into portuguese
+Curtis: Thats quite cool. Who is the writer?
+Charlee: Mrożek",Charlee is attending Portuguese theater as a subject at university. He and other students are preparing a play by Mrożek translated into Portuguese.,"Charlee is studying Portuguese theatre at university and is preparing a performance of a Polish play translated into Portuguese, specifically a work by writer Tadeusz Mrożek.",1,1,1,1,核心对。无依据：补充了对话里没有的名字Tadeusz。
+4,24,"Augustine: Guys, remember it's Wharton's bday next week?
+Darlene: yay, a party!
+Heather: yay! crap we need to buy him a present
+Walker: he mentioned paper shredder once
+Augustine: wtf?!?
+Walker: he did really. for no reason at all.
+Heather: whatever that make him happy
+Darlene: cool with me. we can shred some papers at the party 
+Augustine: so much fun
+Heather: srsly guys, you mean we should really get office equipment???
+Darlene: Walk, ask him if he really wnts it and if he yes then we get it
+Walker: i heard him say that. wasn;t drunk. me neither.
+Darlene: but better ask him twice
+Walker: will do
+Augustine: 2moro ok?
+Darlene: and sure ask ab the party!","Next week is Wharton's birthday. Augustine, Darlene, Heather and Walker want to buy him a paper shredder. Walker will make sure if Wharton really wants it. ","The group is planning a birthday party for Wharton next week and is deciding on a gift, with a paper shredder being a potential option after Wharton mentioned it. They plan to ask Wharton to confirm his interest in the gift before making a purchase.",1,1,1,0,
+5,29,"Jesse: I have an idea that'll cheer u up!
+Melvin: What is it?
+Jesse: I was thinking about doing something 4 the less fortunate this year. 
+Lee: Gr8 idea! Anything in mind?
+Maxine: So no presents 4 me? :(
+Jesse: U'll get ur presents, no worries ;)
+Maxine: Phew! Was getting a bit worried for a moment ;)
+Melvin: Bt what do u have in store?
+Jesse: Well, have u heard about the Refuge?
+Lee: No. What's that?
+Melvin: That's the Christmas foundation to help women and children?
+Maxine: I think I've heard of them. So what about them?
+Jesse: That's right! They help women and children who escape from abuse. And every year they post wish lists of such ppl online and I thought that we could choose one and chip in. 
+Melvin: That's a great idea!
+Lee: Count me in!
+Maxine: Me too.
+Jesse: Have a look at these 3 lists: <file_other> <file_other> <file_other>
+Lee: I think the second one would be the easiest to arrange.
+Maxine: Agree.
+Melvin: What about number 3? A bit ambitious, but if we pull together, we'll manage.
+Jesse: Actually, I'm in for the 3rd one.
+Maxine: I think the 2nd list would be better. The items cos more or less the same and we can easily divide it.
+Melvin: But if we agree to chip in the same amount of money, we can deal with the 3rd one easily. 
+Lee: Come to think of it, the 3rd one is not that bad. A bit of planning and logistics and were good to go. 
+Jesse: So it's settled?
+Melvin: Yup.
+Lee: Sure. 
+Maxine: Fine.","Jesse, Melvin, Lee and Maxine are going to take part in the Christmas charity action of the foundation called Refuge, which helps women and children who escape from abuse.","Jesse proposes a Christmas charity project to help women and children at the Refuge, a foundation that assists those escaping abuse, by choosing a wish list and contributing to fulfill it. The group decides to take on the third list, which requires more planning and logistics, but they are willing to work together to make it happen.",1,1,1,0,
+6,2,"Lenny: Babe, can you help me with something?
+Bob: Sure, what's up?
+Lenny: Which one should I pick?
+Bob: Send me photos
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Bob: I like the first ones best
+Lenny: But I already have purple trousers. Does it make sense to have two pairs?
+Bob: I have four black pairs :D :D
+Lenny: yeah, but shouldn't I pick a different color?
+Bob: what matters is what you'll give you the most outfit options
+Lenny: So I guess I'll buy the first or the third pair then
+Bob: Pick the best quality then
+Lenny: ur right, thx
+Bob: no prob :)",Lenny can't decide which trousers to buy. Bob advised Lenny on that topic. Lenny goes with Bob's advice to pick the trousers that are of best quality.,"Lenny is seeking advice from Bob on which pair of trousers to buy, and after sharing photos of the options, Bob suggests choosing the pair that offers the most outfit options. Ultimately, Bob advises Lenny to prioritize the best quality over color.",1,1,0,0,行动对。结果漏：没写Lenny接受Bob选质量最好的建议。
+7,1,"Eric: MACHINE!
+Rob: That's so gr8!
+Eric: I know! And shows how Americans see Russian ;)
+Rob: And it's really funny!
+Eric: I know! I especially like the train part!
+Rob: Hahaha! No one talks to the machine like that!
+Eric: Is this his only stand-up?
+Rob: Idk. I'll check.
+Eric: Sure.
+Rob: Turns out no! There are some of his stand-ups on youtube.
+Eric: Gr8! I'll watch them now!
+Rob: Me too!
+Eric: MACHINE!
+Rob: MACHINE!
+Eric: TTYL?
+Rob: Sure :)",Eric and Rob are going to watch a stand-up on youtube.,"Eric and Rob are discussing a stand-up comedy routine by a Russian comedian, specifically a segment where he interacts with a machine in a humorous way. They discover that the comedian has multiple stand-up routines available on YouTube, which they plan to watch.",1,1,1,1,核心对。无依据：把表演者写成俄罗斯喜剧演员，对话只说这段表现美国人如何看俄国人。
+8,1,"Eric: MACHINE!
+Rob: That's so gr8!
+Eric: I know! And shows how Americans see Russian ;)
+Rob: And it's really funny!
+Eric: I know! I especially like the train part!
+Rob: Hahaha! No one talks to the machine like that!
+Eric: Is this his only stand-up?
+Rob: Idk. I'll check.
+Eric: Sure.
+Rob: Turns out no! There are some of his stand-ups on youtube.
+Eric: Gr8! I'll watch them now!
+Rob: Me too!
+Eric: MACHINE!
+Rob: MACHINE!
+Eric: TTYL?
+Rob: Sure :)",Eric and Rob are going to watch a stand-up on youtube.,"Eric and Rob are discussing a Russian comedian's stand-up routine, specifically one bit where he interacts with a machine in a humorous way, and they are excited to watch more of his content on YouTube.",1,1,1,1,核心对。无依据：写成俄罗斯喜剧演员的脱口秀。
+9,27,"Eric: Hey Bella, What happened today in boss's room?? Was he angry??
+Bella: NO NO!!! He wasn't angry at all.. He actually appreciated on our brave deccision to dismiss the request of client..
+Eric: REALLY!! He appreciated this decision..
+Bella: Yeah he really did.. I too was astounded by his reaction...
+Eric: What could possibly lead to this?? I mean , they were potential clients...
+Bella: What he told me was that he was looking forward to bring in new clients which were our current client's competitor..
+Eric: Oh that could possibly be the reason.Well anyways you got appreciation xD congo	
+Bella: hahaha Blessing in disguise xD",Bella and Eric dismissed a request of a client. Their boss appreciated the decision. He brings in new clients.,"Eric and Bella's decision to dismiss a client's request was met with appreciation from their boss, who revealed that he was looking to bring in a competitor of the dismissed client as a new business opportunity. This unexpected turn of events was seen as a blessing in disguise by Eric and Bella.",1,1,1,0,
+10,31,"Charlotte: Hello Paula, a funny question: how do you pronounce 'Natal lily', the name of the plant? It refers to the region of ZA and not to the word 'natal' as in 'his natal day', right?
+Paula: Hi Charlotte, 'nu tell', 'nu' as in 'number'.
+Charlotte: And the stress on the second syllable? Or the first?
+Paula: 2nd
+Charlotte: Thank you dear.
+Paula: <file_other>
+Charlotte: Lovely to hear your voice!!
+Paula: :$
+Paula: <file_other>
+Charlotte: :X","Paula helped Charlotte with correct pronunciation of ""Natal lily"".","The Natal lily, a plant native to South Africa, is pronounced as ""nu-tal"" with the stress on the second syllable. The name ""Natal"" in this context refers to the region of Natal in South Africa, not the word ""natal"" meaning related to one's birth.",0,0,0,1,人物漏。行动错、结果错：发音写成nu-tal。Paula说的是nu tell，重音在第二音节。
+11,0,"Hannah: Hey, do you have Betty's number?
+Amanda: Lemme check
+Hannah: <file_gif>
+Amanda: Sorry, can't find it.
+Amanda: Ask Larry
+Amanda: He called her last time we were at the park together
+Hannah: I don't know him well
+Hannah: <file_gif>
+Amanda: Don't be shy, he's very nice
+Hannah: If you say so..
+Hannah: I'd rather you texted him
+Amanda: Just text him 🙂
+Hannah: Urgh.. Alright
+Hannah: Bye
+Amanda: Bye bye",Hannah needs Betty's number but Amanda doesn't have it. She needs to contact Larry.,"Hannah asks Amanda for Betty's phone number, but Amanda is unable to find it, suggesting she ask Larry who recently spoke with Betty. Hannah is hesitant to contact Larry, but eventually agrees to let Amanda text him to retrieve the number.",1,0,0,1,行动错、结果错：写成Hannah同意让Amanda去发短信。
+12,16,"Ethan: somethin for Scott <file_photo>
+Toby: haha, totally
+Marshall: pretty much sums it up
+Scott: you know you're exactly fuckin the same
+Toby: oh we know honey bunny
+Marshall: we just enjoy making fun of YOU
+Ethan: xD
+Scott: oh fuck y'all
+Toby: <file_gif>","Ethan, Toby and Marshall are making fun of Scott.","The group is teasing Scott, with Ethan and Toby sharing a humorous file and Marshall joking about making fun of him. The conversation is lighthearted and playful, with the group exchanging banter and laughter.",1,1,1,0,
+13,27,"Eric: Hey Bella, What happened today in boss's room?? Was he angry??
+Bella: NO NO!!! He wasn't angry at all.. He actually appreciated on our brave deccision to dismiss the request of client..
+Eric: REALLY!! He appreciated this decision..
+Bella: Yeah he really did.. I too was astounded by his reaction...
+Eric: What could possibly lead to this?? I mean , they were potential clients...
+Bella: What he told me was that he was looking forward to bring in new clients which were our current client's competitor..
+Eric: Oh that could possibly be the reason.Well anyways you got appreciation xD congo	
+Bella: hahaha Blessing in disguise xD",Bella and Eric dismissed a request of a client. Their boss appreciated the decision. He brings in new clients.,"Eric and Bella's decision to dismiss a client's request was unexpectedly appreciated by their boss, who revealed that the client was a competitor of a new client they were looking to bring in. This unexpected turn of events led to a positive outcome for the duo.",1,1,1,0,
+14,8,"Beatrice: I am in town, shopping. They have nice scarfs in the shop next to the church. Do you want one?
+Leo: No, thanks
+Beatrice: But you don't have a scarf.
+Leo: Because I don't need it.
+Beatrice: Last winter you had a cold all the time. A scarf could help.
+Leo: I don't like them.
+Beatrice: Actually, I don't care. You will get a scarf.
+Leo: How understanding of you!
+Beatrice: You were complaining the whole winter that you're going to die. I've had enough.
+Leo: Eh.","Beatrice wants to buy Leo a scarf, but he doesn't like scarves. She cares about his health and will buy him a scarf no matter his opinion.","Beatrice is shopping in town and offers Leo a scarf, but he declines, citing that he doesn't need or like them. Beatrice insists on buying him a scarf due to his past complaints about being cold during winter.",1,1,1,0,
+15,28,"Ben: Where are you?
+Emma: at the rare of the bus
+Ben: why?
+Emma: there are some free seats here
+Emma: so I can have a nap even
+Ben: good idea
+Emma: when are we going to arrive to NY?
+Ben: around 4.30 PM
+Emma: if traffic is not crazy
+Ben: right, we will see
+Emma: could you come here and wake me up around 4.15?
+Ben: sure
+Emma: thanks!
+Ben: sleep well
+Emma: I'll try",Emma is about to take a nap in the back of the bus to New York. Ben and Emma will be there around 4.30 pm. Ben will wake Emma up 15 minutes prior to their arrival.,"Ben and Emma are traveling by bus to New York, with an estimated arrival time of around 4:30 PM, assuming normal traffic conditions. Emma plans to take a nap on the bus and asks Ben to wake her up at 4:15 PM.",1,1,1,0,
+16,25,"Ollie: Okay, Kelly! Ur up nxt!
+Kelly: Me? I don't wanna.
+Mickey: C'mon!
+Jessica: Yeah! What's yours?
+Kelly: Fine. It's a sculpture garden in Finnland.
+Ollie: What's scary about sculptures? Wait! Do they resemble vampires and stuff?
+Mickey: Nah, I'm sure they look rly nice.
+Kelly: It's not the sculptures, it's the amount of them and their faces!
+Jessica: Faces? What faces?
+Kelly: Well, they resemble ppl in different activities like hugging, training, doing sport and so on. But the faces are just morbid and there's like a hundred of them. All staring at you!
+Ollie: Another one?
+Mickey: Certainly!
+Jessica: Well, Ollie, ur turn!
+Ollie: Nagoro village in Japan!
+Mickey: Y?
+Ollie: Well, maybe it's not scary, but it similar to Kelly's place. It's just creepy as hell.
+Jessica: Bt y?
+Ollie: Imagine a village with ppl living in it. And in the same village u have these human-sized figures. And there's more of them than the ppl that actually live there!
+Kelly: Creepy AH!
+Mickey: WTF?! Y would ppl even do that?
+Jessica: Idk. Idc. Never. Going. There.
+Ollie: See! Mine was the worst!
+Jessica: Bt not the scariest!
+Ollie: Point taken.
+Mickey: Listen, guys, fun talking to u, bt gotta go. 
+Kelly: Yeah, me too. Bye!
+Jessica: Bye!
+Ollie: Cu!","Kelly is scared of sculpture garden figures in Finnland, she finds figure's faces morbid. For Ollie it's Nagoro village in Japan, it's creepy. ","Nagoro village in Japan and a sculpture garden in Finland are two unusual locations that were discussed, with both places featuring human-sized figures, with Nagoro village having more figures than actual residents, and the Finnish sculpture garden having a large number of sculptures with morbid faces.",0,1,0,0,人物漏、结果漏：两个地点都在，但没写是Kelly和Ollie各自害怕的地方。
+17,21,"Gloria: This exam is a bit of a lottery in fact
+Gloria: You can't really get prepared, it's all about experience
+Emma: But there are some rules and some typical texts right?
+Gloria: You can see some texts from previous years
+Gloria: <file_other>
+Emma: Wow that's very useful
+Emma: I have never seen this site
+Gloria: Yes it's very good
+Gloria: Actually it's good to read all the texts because you will see that some phrases repeat very often
+Emma: How much time do you have for all 4 parts?
+Gloria: 4 hours
+Emma: Is it enough?
+Gloria: Well it has to be
+Gloria: Would be perfect to have 2 more hours... But on the other hand it would be really exhausting
+Emma: 4 hours and no breaks?
+Gloria: No breaks :/ So it's really important to be really focused and try to write as fast as you can
+Gloria: And read it carefully and correct during the last hour
+Emma: I'm going to read everything from that website, it's great",Gloria has an exam soon. It lasts 4 hours. Emma sent her a link to a website with some texts from previous years so that she can prepare for the exam better.,"Gloria and Emma discuss an exam with 4 parts, lasting 4 hours with no breaks, and emphasize the importance of being focused and reading carefully to manage the time effectively. They also find a useful website that provides access to previous year's texts, which can help with preparation.",1,1,1,0,按对话：是Gloria给出往年题目，不是参考摘要里写的Emma发链接。
+18,8,"Beatrice: I am in town, shopping. They have nice scarfs in the shop next to the church. Do you want one?
+Leo: No, thanks
+Beatrice: But you don't have a scarf.
+Leo: Because I don't need it.
+Beatrice: Last winter you had a cold all the time. A scarf could help.
+Leo: I don't like them.
+Beatrice: Actually, I don't care. You will get a scarf.
+Leo: How understanding of you!
+Beatrice: You were complaining the whole winter that you're going to die. I've had enough.
+Leo: Eh.","Beatrice wants to buy Leo a scarf, but he doesn't like scarves. She cares about his health and will buy him a scarf no matter his opinion.","Beatrice is shopping in town and offers Leo a scarf, but he declines, citing that he doesn't like them. However, Beatrice insists on getting him a scarf, referencing his frequent colds during the previous winter.",1,1,1,0,
+19,6,"Max: Know any good sites to buy clothes from?
+Payton: Sure :) <file_other> <file_other> <file_other> <file_other> <file_other> <file_other> <file_other>
+Max: That's a lot of them!
+Payton: Yeah, but they have different things so I usually buy things from 2 or 3 of them.
+Max: I'll check them out. Thanks. 
+Payton: No problem :)
+Max: How about u?
+Payton: What about me?
+Max: Do u like shopping?
+Payton: Yes and no.
+Max: How come?
+Payton: I like browsing, trying on, looking in the mirror and seeing how I look, but not always buying.
+Max: Y not?
+Payton: Isn't it obvious? ;)
+Max: Sry ;)
+Payton: If I bought everything I liked, I'd have nothing left to live on ;)
+Max: Same here, but probably different category ;)
+Payton: Lol
+Max: So what do u usually buy?
+Payton: Well, I have 2 things I must struggle to resist!
+Max: Which are?
+Payton: Clothes, ofc ;)
+Max: Right. And the second one?
+Payton: Books. I absolutely love reading!
+Max: Gr8! What books do u read?
+Payton: Everything I can get my hands on :)
+Max: Srsly?
+Payton: Yup :)",Payton provides Max with websites selling clothes. Payton likes browsing and trying on the clothes but not necessarily buying them. Payton usually buys clothes and books as he loves reading.,"Max and Payton discussed online shopping sites and their personal preferences, with Payton mentioning that she enjoys browsing and trying on clothes but often doesn't buy them, and that she has a strong affinity for reading books.",1,0,0,1,行动漏：没写Payton提供了买衣服的网站。结果漏：没写通常买衣服和书。无依据：对话没有性别，写成she。
+20,4,"Ollie: Hi , are you in Warsaw
+Jane: yes, just back! Btw are you free for diner the 19th?
+Ollie: nope!
+Jane: and the  18th?
+Ollie: nope, we have this party and you must be there, remember?
+Jane: oh right! i lost my calendar..  thanks for reminding me
+Ollie: we have lunch this week?
+Jane: with pleasure!
+Ollie: friday?
+Jane: ok
+Jane: what do you mean "" we don't have any more whisky!"" lol..
+Ollie: what!!!
+Jane: you just call me and the all thing i heard was that sentence about whisky... what's wrong with you?
+Ollie: oh oh... very strange! i have to be carefull may be there is some spy in my mobile! lol
+Jane: dont' worry, we'll check on friday.
+Ollie: don't forget to bring some sun with you
+Jane: I can't wait to be in Morocco..
+Ollie: enjoy and see you friday
+Jane: sorry Ollie, i'm very busy, i won't have time for lunch  tomorrow, but may be at 6pm after my courses?this trip to Morocco was so nice, but time consuming!
+Ollie: ok for tea!
+Jane: I'm on my way..
+Ollie: tea is ready, did you bring the pastries?
+Jane: I already ate them all... see you in a minute
+Ollie: ok",Jane is in Warsaw. Ollie and Jane has a party. Jane lost her calendar. They will get a lunch this week on Friday. Ollie accidentally called Jane and talked about whisky. Jane cancels lunch. They'll meet for a tea at 6 pm.,"Ollie and Jane discuss their schedules, with Jane returning from a trip to Morocco and planning to meet Ollie for lunch and tea. They also mention a party on the 18th and a possible issue with Ollie's phone, which they plan to investigate on Friday.",1,0,0,1,行动错、结果错：写成午饭和下午茶都会发生。对话里周五午饭被取消，改成6点喝茶。
+21,10,"Wanda: Let's make a party!
+Gina: Why?
+Wanda: beacuse. I want some fun!
+Gina: ok, what do u need?
+Wanda: 1st I need too make a list
+Gina: noted and then?
+Wanda: well, could u take yours father car and go do groceries with me?
+Gina: don't know if he'll agree
+Wanda: I know, but u can ask :)
+Gina: I'll try but theres no promisess
+Wanda: I know, u r the best!
+Gina: When u wanna go
+Wanda: Friday?
+Gina: ok, I'll ask",Wanda wants to throw a party. She asks Gina to borrow her father's car and go do groceries together. They set the date for Friday. ,"Wanda wants to throw a party and needs help with planning and grocery shopping, so she asks Gina to take her father's car and go with her on Friday. Gina agrees to ask her father for permission, but there's no guarantee he will agree.",1,1,1,0,写明Gina只是去问，父亲不一定同意。
+22,30,"Mary: hey, im kinda broke, lend me a few box
+Carter: okay, give me an hour, im at the train station
+Mary: cool, thanks",Mary ran out of money. Carter is going to lend her some in an hour.,"Mary asks Carter for a loan of a few boxes and he agrees, but requests an hour to return home from the train station. Carter then plans to meet Mary after he arrives home.",1,1,0,1,结果错、无依据：写成Carter先回家再见面。对话只说他在火车站，一小时后借给她。
+23,17,"Igor: Shit, I've got so much to do at work and I'm so demotivated. 
+John: It's pretty irresponsible to give that much work to someone on their notice period.
+Igor: Yeah, exactly! Should I even care?
+John: It's up to you, but you know what they say...
+Igor: What do you mean?
+John: Well, they say how you end things shows how you really are...
+Igor: And now how you start, right?
+John: Gotcha! 
+Igor: So what shall I do then? 
+John: It's only two weeks left, so grit your teeth and do what you have to do. 
+Igor: Easy to say, hard to perform.
+John: Come on, stop thinking, start doing! 
+Igor: That's so typical of you!  ;)  ",Igor has a lot of work on his notice period and he feels demotivated. John thinks he should do what he has to do nevertheless. ,"Igor is struggling with motivation during his notice period at work, feeling overwhelmed with tasks. John advises him to grit his teeth and complete his remaining work, suggesting that how he ends his job will reflect his character.",1,1,1,0,
+24,16,"Ethan: somethin for Scott <file_photo>
+Toby: haha, totally
+Marshall: pretty much sums it up
+Scott: you know you're exactly fuckin the same
+Toby: oh we know honey bunny
+Marshall: we just enjoy making fun of YOU
+Ethan: xD
+Scott: oh fuck y'all
+Toby: <file_gif>","Ethan, Toby and Marshall are making fun of Scott.","The group is teasing Scott, with Ethan and Toby sharing a humorous photo and Marshall joining in on the joke, leading to Scott's frustration. The conversation is lighthearted and playful, with the group enjoying their banter.",1,1,1,0,
+25,4,"Ollie: Hi , are you in Warsaw
+Jane: yes, just back! Btw are you free for diner the 19th?
+Ollie: nope!
+Jane: and the  18th?
+Ollie: nope, we have this party and you must be there, remember?
+Jane: oh right! i lost my calendar..  thanks for reminding me
+Ollie: we have lunch this week?
+Jane: with pleasure!
+Ollie: friday?
+Jane: ok
+Jane: what do you mean "" we don't have any more whisky!"" lol..
+Ollie: what!!!
+Jane: you just call me and the all thing i heard was that sentence about whisky... what's wrong with you?
+Ollie: oh oh... very strange! i have to be carefull may be there is some spy in my mobile! lol
+Jane: dont' worry, we'll check on friday.
+Ollie: don't forget to bring some sun with you
+Jane: I can't wait to be in Morocco..
+Ollie: enjoy and see you friday
+Jane: sorry Ollie, i'm very busy, i won't have time for lunch  tomorrow, but may be at 6pm after my courses?this trip to Morocco was so nice, but time consuming!
+Ollie: ok for tea!
+Jane: I'm on my way..
+Ollie: tea is ready, did you bring the pastries?
+Jane: I already ate them all... see you in a minute
+Ollie: ok",Jane is in Warsaw. Ollie and Jane has a party. Jane lost her calendar. They will get a lunch this week on Friday. Ollie accidentally called Jane and talked about whisky. Jane cancels lunch. They'll meet for a tea at 6 pm.,"Ollie and Jane discuss their schedules, with Jane returning from a trip to Morocco and planning to meet Ollie for lunch and tea. They also make plans for Jane to attend a party and discuss a mysterious phone call where Ollie mentions running out of whisky.",1,0,0,0,行动漏、结果漏：提到威士忌误拨和聚会，但没写取消午饭、改喝茶。
+26,28,"Ben: Where are you?
+Emma: at the rare of the bus
+Ben: why?
+Emma: there are some free seats here
+Emma: so I can have a nap even
+Ben: good idea
+Emma: when are we going to arrive to NY?
+Ben: around 4.30 PM
+Emma: if traffic is not crazy
+Ben: right, we will see
+Emma: could you come here and wake me up around 4.15?
+Ben: sure
+Emma: thanks!
+Ben: sleep well
+Emma: I'll try",Emma is about to take a nap in the back of the bus to New York. Ben and Emma will be there around 4.30 pm. Ben will wake Emma up 15 minutes prior to their arrival.,"Ben and Emma are traveling by bus to New York, with an estimated arrival time of around 4:30 PM, assuming normal traffic conditions. Emma plans to take a nap on the bus and asks Ben to wake her up at 4:15 PM so they can prepare for arrival.",1,1,1,0,
+27,15,"Greg: Hi, honey. I need to stay after hours :-(
+Betsy: Again?
+Greg: I'm sorry!
+Betsy: What about Johnny?
+Greg: Well, could you pick him up? 
+Betsy: What if I can't?
+Greg: Betsy?
+Betsy: What if I can't?
+Greg: Can't you, really?
+Betsy: I can't. Today I need to work long hours as well. Tuesdays are your days in the kindergarten.
+Greg: Talk to you later. I'll see what I can do.
+Betsy: You'd better think of something.
+Greg: Oh. Just stop it now.","Greg and Betsy have a lot of work today, so they cannot pick up Johnny from the kindergarten. However, it's Greg's turn to do it. Greg will try to find a solution.","Greg needs to stay after hours at work, but his wife Betsy is unavailable to pick up their son Johnny as she also has a long workday. Greg is left to figure out an alternative solution.",1,1,1,0,
+28,6,"Max: Know any good sites to buy clothes from?
+Payton: Sure :) <file_other> <file_other> <file_other> <file_other> <file_other> <file_other> <file_other>
+Max: That's a lot of them!
+Payton: Yeah, but they have different things so I usually buy things from 2 or 3 of them.
+Max: I'll check them out. Thanks. 
+Payton: No problem :)
+Max: How about u?
+Payton: What about me?
+Max: Do u like shopping?
+Payton: Yes and no.
+Max: How come?
+Payton: I like browsing, trying on, looking in the mirror and seeing how I look, but not always buying.
+Max: Y not?
+Payton: Isn't it obvious? ;)
+Max: Sry ;)
+Payton: If I bought everything I liked, I'd have nothing left to live on ;)
+Max: Same here, but probably different category ;)
+Payton: Lol
+Max: So what do u usually buy?
+Payton: Well, I have 2 things I must struggle to resist!
+Max: Which are?
+Payton: Clothes, ofc ;)
+Max: Right. And the second one?
+Payton: Books. I absolutely love reading!
+Max: Gr8! What books do u read?
+Payton: Everything I can get my hands on :)
+Max: Srsly?
+Payton: Yup :)",Payton provides Max with websites selling clothes. Payton likes browsing and trying on the clothes but not necessarily buying them. Payton usually buys clothes and books as he loves reading.,Max and Payton discussed online shopping sites for clothes and Payton shared her preferences for browsing and buying clothes and books. Payton enjoys reading various types of books and has a tendency to buy clothes and books despite not always needing them.,1,1,1,1,购物偏好和书、衣服都在。无依据：对话没有性别，写成she。
+29,6,"Max: Know any good sites to buy clothes from?
+Payton: Sure :) <file_other> <file_other> <file_other> <file_other> <file_other> <file_other> <file_other>
+Max: That's a lot of them!
+Payton: Yeah, but they have different things so I usually buy things from 2 or 3 of them.
+Max: I'll check them out. Thanks. 
+Payton: No problem :)
+Max: How about u?
+Payton: What about me?
+Max: Do u like shopping?
+Payton: Yes and no.
+Max: How come?
+Payton: I like browsing, trying on, looking in the mirror and seeing how I look, but not always buying.
+Max: Y not?
+Payton: Isn't it obvious? ;)
+Max: Sry ;)
+Payton: If I bought everything I liked, I'd have nothing left to live on ;)
+Max: Same here, but probably different category ;)
+Payton: Lol
+Max: So what do u usually buy?
+Payton: Well, I have 2 things I must struggle to resist!
+Max: Which are?
+Payton: Clothes, ofc ;)
+Max: Right. And the second one?
+Payton: Books. I absolutely love reading!
+Max: Gr8! What books do u read?
+Payton: Everything I can get my hands on :)
+Max: Srsly?
+Payton: Yup :)",Payton provides Max with websites selling clothes. Payton likes browsing and trying on the clothes but not necessarily buying them. Payton usually buys clothes and books as he loves reading.,"Max and Payton discussed online shopping for clothes, with Payton recommending multiple websites and sharing her preference for browsing and trying on items before purchasing. Payton also enjoys reading and buying books, stating that she reads a wide variety of genres.",1,1,1,1,推荐网站、试穿不一定买、爱读书都在。无依据：对话没有性别，写成she。
+30,9,"Ivan: hey eric
+Eric: yeah man
+Ivan: so youre coming to the wedding
+Eric: your brother's
+Ivan: yea
+Eric: i dont know mannn
+Ivan: YOU DONT KNOW??
+Eric: i just have a lot to do at home, plus i dont know if my parents would let me
+Ivan: ill take care of your parents
+Eric: youre telling me you have the guts to talk to them XD
+Ivan: thats my problem
+Eric: okay man, if you say so
+Ivan: yea just be there 
+Eric: alright",Eric doesn't know if his parents let him go to Ivan's brother's wedding. Ivan will talk to them.,"Ivan is asking Eric to attend his brother's wedding, but Eric is hesitant due to personal obligations and concerns about his parents' approval. Ivan offers to handle the situation with Eric's parents, convincing Eric to attend the wedding.",1,1,1,0,
+31,23,"Anne: You were right, he was lying to me :/
+Irene: Oh no, what happened?
+Jane: who? that Mark guy?
+Anne: yeah, he told me he's 30, today I saw his passport - he's 40
+Irene: You sure it's so important?
+Anne: he lied to me Irene",Mark lied to Anne about his age. Mark is 40.,"Anne discovered that Mark, a man she had been interacting with, lied about his age, claiming to be 30 when in reality he is 40. This deception was revealed when Anne saw his passport.",1,1,1,0,
+32,12,"Charlee: I'm in class. Theatre in Portuguese lol
+Curtis: Realllly?
+Charlee: Yes. One of my subjects at the university that I attend is portuguese theatre. We are preparing a performance
+Curtis: What performance is this? Are you devising it?
+Charlee: A polish one translated into portuguese
+Curtis: Thats quite cool. Who is the writer?
+Charlee: Mrożek",Charlee is attending Portuguese theater as a subject at university. He and other students are preparing a play by Mrożek translated into Portuguese.,"Charlee is a university student studying Portuguese theatre, where she and her class are preparing a performance of a Polish play translated into Portuguese by writer Tadeusz Mrożek. The play is being adapted and performed in Portuguese as part of their university coursework.",1,1,1,1,核心对。无依据：对话没有性别却写成she，并补充了Tadeusz。
+33,24,"Augustine: Guys, remember it's Wharton's bday next week?
+Darlene: yay, a party!
+Heather: yay! crap we need to buy him a present
+Walker: he mentioned paper shredder once
+Augustine: wtf?!?
+Walker: he did really. for no reason at all.
+Heather: whatever that make him happy
+Darlene: cool with me. we can shred some papers at the party 
+Augustine: so much fun
+Heather: srsly guys, you mean we should really get office equipment???
+Darlene: Walk, ask him if he really wnts it and if he yes then we get it
+Walker: i heard him say that. wasn;t drunk. me neither.
+Darlene: but better ask him twice
+Walker: will do
+Augustine: 2moro ok?
+Darlene: and sure ask ab the party!","Next week is Wharton's birthday. Augustine, Darlene, Heather and Walker want to buy him a paper shredder. Walker will make sure if Wharton really wants it. ","The group is planning a birthday party for Wharton next week and is deciding on a gift, with a paper shredder being a potential option after Wharton mentioned it. Walker will ask Wharton to confirm his interest in the gift and also about the party plans.",1,1,1,0,
+34,2,"Lenny: Babe, can you help me with something?
+Bob: Sure, what's up?
+Lenny: Which one should I pick?
+Bob: Send me photos
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Bob: I like the first ones best
+Lenny: But I already have purple trousers. Does it make sense to have two pairs?
+Bob: I have four black pairs :D :D
+Lenny: yeah, but shouldn't I pick a different color?
+Bob: what matters is what you'll give you the most outfit options
+Lenny: So I guess I'll buy the first or the third pair then
+Bob: Pick the best quality then
+Lenny: ur right, thx
+Bob: no prob :)",Lenny can't decide which trousers to buy. Bob advised Lenny on that topic. Lenny goes with Bob's advice to pick the trousers that are of best quality.,"Lenny is seeking advice from Bob on which pair of trousers to buy, and after sharing photos of the options, Bob suggests choosing the best quality pair.",1,1,0,0,行动对。结果漏：只写Bob建议选质量，没写Lenny接受。
+35,24,"Augustine: Guys, remember it's Wharton's bday next week?
+Darlene: yay, a party!
+Heather: yay! crap we need to buy him a present
+Walker: he mentioned paper shredder once
+Augustine: wtf?!?
+Walker: he did really. for no reason at all.
+Heather: whatever that make him happy
+Darlene: cool with me. we can shred some papers at the party 
+Augustine: so much fun
+Heather: srsly guys, you mean we should really get office equipment???
+Darlene: Walk, ask him if he really wnts it and if he yes then we get it
+Walker: i heard him say that. wasn;t drunk. me neither.
+Darlene: but better ask him twice
+Walker: will do
+Augustine: 2moro ok?
+Darlene: and sure ask ab the party!","Next week is Wharton's birthday. Augustine, Darlene, Heather and Walker want to buy him a paper shredder. Walker will make sure if Wharton really wants it. ","The group is planning a birthday party for Wharton and discussing ideas for a gift, with some members suggesting a paper shredder after Wharton mentioned it in conversation. They decide to ask Wharton directly to confirm his interest in the gift before making a purchase.",1,1,1,0,
+36,9,"Ivan: hey eric
+Eric: yeah man
+Ivan: so youre coming to the wedding
+Eric: your brother's
+Ivan: yea
+Eric: i dont know mannn
+Ivan: YOU DONT KNOW??
+Eric: i just have a lot to do at home, plus i dont know if my parents would let me
+Ivan: ill take care of your parents
+Eric: youre telling me you have the guts to talk to them XD
+Ivan: thats my problem
+Eric: okay man, if you say so
+Ivan: yea just be there 
+Eric: alright",Eric doesn't know if his parents let him go to Ivan's brother's wedding. Ivan will talk to them.,"Ivan is asking Eric to attend his brother's wedding, but Eric is hesitant due to personal obligations and concerns about his parents' approval. Ivan offers to handle the situation with Eric's parents, convincing Eric to attend the wedding.",1,1,1,0,
+37,29,"Jesse: I have an idea that'll cheer u up!
+Melvin: What is it?
+Jesse: I was thinking about doing something 4 the less fortunate this year. 
+Lee: Gr8 idea! Anything in mind?
+Maxine: So no presents 4 me? :(
+Jesse: U'll get ur presents, no worries ;)
+Maxine: Phew! Was getting a bit worried for a moment ;)
+Melvin: Bt what do u have in store?
+Jesse: Well, have u heard about the Refuge?
+Lee: No. What's that?
+Melvin: That's the Christmas foundation to help women and children?
+Maxine: I think I've heard of them. So what about them?
+Jesse: That's right! They help women and children who escape from abuse. And every year they post wish lists of such ppl online and I thought that we could choose one and chip in. 
+Melvin: That's a great idea!
+Lee: Count me in!
+Maxine: Me too.
+Jesse: Have a look at these 3 lists: <file_other> <file_other> <file_other>
+Lee: I think the second one would be the easiest to arrange.
+Maxine: Agree.
+Melvin: What about number 3? A bit ambitious, but if we pull together, we'll manage.
+Jesse: Actually, I'm in for the 3rd one.
+Maxine: I think the 2nd list would be better. The items cos more or less the same and we can easily divide it.
+Melvin: But if we agree to chip in the same amount of money, we can deal with the 3rd one easily. 
+Lee: Come to think of it, the 3rd one is not that bad. A bit of planning and logistics and were good to go. 
+Jesse: So it's settled?
+Melvin: Yup.
+Lee: Sure. 
+Maxine: Fine.","Jesse, Melvin, Lee and Maxine are going to take part in the Christmas charity action of the foundation called Refuge, which helps women and children who escape from abuse.","Jesse and his friends decide to help the less fortunate by choosing a wish list from the Christmas foundation, ""The Refuge,"" which supports women and children who have escaped abuse. They ultimately agree to fulfill the third wish list, which requires some planning and logistics, but is manageable with their collective effort.",1,1,1,0,
+38,21,"Gloria: This exam is a bit of a lottery in fact
+Gloria: You can't really get prepared, it's all about experience
+Emma: But there are some rules and some typical texts right?
+Gloria: You can see some texts from previous years
+Gloria: <file_other>
+Emma: Wow that's very useful
+Emma: I have never seen this site
+Gloria: Yes it's very good
+Gloria: Actually it's good to read all the texts because you will see that some phrases repeat very often
+Emma: How much time do you have for all 4 parts?
+Gloria: 4 hours
+Emma: Is it enough?
+Gloria: Well it has to be
+Gloria: Would be perfect to have 2 more hours... But on the other hand it would be really exhausting
+Emma: 4 hours and no breaks?
+Gloria: No breaks :/ So it's really important to be really focused and try to write as fast as you can
+Gloria: And read it carefully and correct during the last hour
+Emma: I'm going to read everything from that website, it's great",Gloria has an exam soon. It lasts 4 hours. Emma sent her a link to a website with some texts from previous years so that she can prepare for the exam better.,"The exam in question consists of 4 parts, with a 4-hour time limit and no breaks, requiring students to be focused and write as quickly as possible while also reading and correcting their work carefully during the last hour.",0,1,0,0,人物漏：没有Gloria和Emma。结果漏：没写Emma要用这些材料准备。
+39,7,"Rita: I'm so bloody tired. Falling asleep at work. :-(
+Tina: I know what you mean.
+Tina: I keep on nodding off at my keyboard hoping that the boss doesn't notice..
+Rita: The time just keeps on dragging on and on and on.... 
+Rita: I keep on looking at the clock and there's still 4 hours of this drudgery to go.
+Tina: Times like these I really hate my work.
+Rita: I'm really not cut out for this level of boredom.
+Tina: Neither am I.",Rita and Tina are bored at work and have still 4 hours left.,"Two coworkers, Rita and Tina, express their frustration and boredom with their jobs, feeling tired and struggling to stay awake during work hours. They both seem to be unhappy with their current work situation and feel it's not a good fit for them.",1,1,0,0,行动对。结果漏：没写还剩4小时。
+40,28,"Ben: Where are you?
+Emma: at the rare of the bus
+Ben: why?
+Emma: there are some free seats here
+Emma: so I can have a nap even
+Ben: good idea
+Emma: when are we going to arrive to NY?
+Ben: around 4.30 PM
+Emma: if traffic is not crazy
+Ben: right, we will see
+Emma: could you come here and wake me up around 4.15?
+Ben: sure
+Emma: thanks!
+Ben: sleep well
+Emma: I'll try",Emma is about to take a nap in the back of the bus to New York. Ben and Emma will be there around 4.30 pm. Ben will wake Emma up 15 minutes prior to their arrival.,"Emma is taking a nap at the rear of the bus, and Ben will wake her up around 4:15 PM before their expected arrival in New York City at 4:30 PM, assuming normal traffic conditions.",1,1,1,0,
+41,22,"Adam: Have you talked to May?
+Karen: Yes, yesterday, why?
+Adam: I just talked to her and I must admit I worry about her
+Karen: Me too, I suggested she should see a specialist, but she wasn't very happy about it
+Adam: No wonder...
+Karen: I know, but I think this is serious. She's saying she's depressed, like everyone around, but in her case it may be true
+Adam: She was telling me she doesn't feel like doing anything, she's bored all the time, she never feels happy. It sounds like a real, typical depression
+Adam: She also told me that she has trouble sleeping. I asked her to go out for a beer or anything basically, but she doesn't want to leave the flat
+Karen: Oh my, it sounds really serious. I don't what to tell you
+Adam: I was wondering how I can help her
+Karen: Honestly I don't know if we can help her, Adam. I suggested a specialist because these are very sensitive issues and I'm afraid we may unintentionally make it worse
+Adam: Yes, but she doesn't want to see a specialist. Basically, she doesn't want to see anyone
+Karen: Hm... I don't know... How about I call someone for advice? So we could know what to do
+Adam: Sounds rational, do you know anyone you could call? Don't mention her name
+Karen: Of course I won't! I have a friend who's a psychologist, we can trust her. I'll let you know
+Adam: Thank you Karen!",Adam and Karen are worried that May suffers from depression. Karen will call her friend who is a psychologist and ask for advice. ,"Adam and Karen are concerned about May's mental health, as she has been experiencing symptoms of depression, including feelings of boredom, lack of motivation, and trouble sleeping, and is hesitant to seek professional help. They are seeking advice on how to support her without making the situation worse.",1,1,0,0,行动对。结果漏：没写Karen会打电话问做心理咨询的朋友，且不提May的名字。
+42,18,"Clara: Hi, what you up to?
+Neela: Not much, chilling out.
+Clara: Just rewatching Dear White People on Netflix, love it!😍
+Neela: Oh yeah, heard of it, but not seen it yet? Any good?
+Clara: Well, yes! I just said it was, LOL. It's about a fictional Ivy League University and the students in one House of Residence.
+Neela: Why is it called Dear White People?
+Clara: That's the name of the radio show the main character, Sam, presents on college radio.
+Neela: Yeah, but why is it so good?
+Clara: Well, it's mainly stories from the perspective of black students there, which I find very interesting. The characters are strong and likeable too.
+Neela: I suppose it's rather different from the UK, then?
+Clara: It seems so, as there is a lot more racial awareness and discrimination there than here. It all kicks off when there is a Blackface party held by an elite group of white students, which gets out of hand.
+Neela: How's that?
+Clara: Well, obviously, the black students try to break it up and there's also an incident where one guy, Reggie, gets a loaded gun pointed at him by a campus policeman after he gets into an argument with a white student. It may be at another party, though, I'm not sure of that.
+Neela: Oh, that sounds pretty strong stuff. What else happens?
+Clara: Well, there is a young black guy called Lionel who is coming to terms with being gay and is finding his voice as a journalist. He unearths corruption at the uni and he and Sam also uncover some conspiracy theory stuff about secret societies.
+Neela: Well, I must say, it does sound good, I'll check it out soon!
+Clara: Definitely, there is supposed to be a Series 3 coming up next year, really looking forward to it!
+Neela: Well, thanks Clara, I'm just watching the rest of a movie and I'll try Dear White People.
+Clara: Don't blame me if you get hooked and stay up till 4!
+Neela: See ya, love!
+Clara: Bye!",Clara is rewatching Dear White People and strongly recommends it to Neela.,"Dear White People is a Netflix series that explores the lives of black students at a fictional Ivy League university, tackling themes of racial awareness, discrimination, and social justice. The show follows the characters as they navigate campus politics, personal struggles, and conspiracies, with a strong focus on the perspectives and experiences of black students.",0,0,0,0,人物漏、行动漏、结果漏：只复述剧情，没有Clara在推荐、Neela打算去看。
+43,15,"Greg: Hi, honey. I need to stay after hours :-(
+Betsy: Again?
+Greg: I'm sorry!
+Betsy: What about Johnny?
+Greg: Well, could you pick him up? 
+Betsy: What if I can't?
+Greg: Betsy?
+Betsy: What if I can't?
+Greg: Can't you, really?
+Betsy: I can't. Today I need to work long hours as well. Tuesdays are your days in the kindergarten.
+Greg: Talk to you later. I'll see what I can do.
+Betsy: You'd better think of something.
+Greg: Oh. Just stop it now.","Greg and Betsy have a lot of work today, so they cannot pick up Johnny from the kindergarten. However, it's Greg's turn to do it. Greg will try to find a solution.","Greg needs to stay after hours at work, but his wife Betsy is unavailable to pick up their son Johnny as she also has long work hours on Tuesdays. Greg is left to figure out an alternative solution.",1,1,1,0,
+44,19,"Ernest: hey Mike, did you park your car on our street?
+Mike: no, took it into garage today
+Ernest: ok good
+Mike: why?
+Ernest: someone just crashed into a red honda looking just like yours
+Mike: lol lucky me",Mike took his car into garage today. Ernest is relieved as someone had just crashed into a red Honda which looks like Mike's. ,"A red Honda was involved in a crash on the street, prompting Ernest to ask Mike if his car was affected, as it resembles the damaged vehicle. Fortunately, Mike had taken his car into the garage earlier that day, avoiding any potential damage.",1,1,1,0,
+45,11,"Martin: I won two cinema tickets!
+Aggie: oh cool, how come?
+Martin: online. on fb, the movie mag organized it
+Aggie: so what did you do
+Martin: just write a short review and that's it
+Aggie: well done :) so what and when. and where?
+Martin: the new film with Redford
+Aggie: i guess i heard sth
+Martin: it's pretty cool i heard. till the end of the week
+Aggie: sounds good. we'll find time XD",Martin wrote a short review and won 2 cinema tickets on FB. Martin wants Aggie to go with him this week for the new film with Redford.,"Martin won two cinema tickets by writing a short review on Facebook for a movie magazine promotion. The tickets are for the new film starring Robert Redford, which he plans to watch before the end of the week.",0,1,0,1,人物漏：没有Aggie。结果漏：没写同行。无依据：写成Robert Redford，原文只有Redford。
+46,2,"Lenny: Babe, can you help me with something?
+Bob: Sure, what's up?
+Lenny: Which one should I pick?
+Bob: Send me photos
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Lenny:  <file_photo>
+Bob: I like the first ones best
+Lenny: But I already have purple trousers. Does it make sense to have two pairs?
+Bob: I have four black pairs :D :D
+Lenny: yeah, but shouldn't I pick a different color?
+Bob: what matters is what you'll give you the most outfit options
+Lenny: So I guess I'll buy the first or the third pair then
+Bob: Pick the best quality then
+Lenny: ur right, thx
+Bob: no prob :)",Lenny can't decide which trousers to buy. Bob advised Lenny on that topic. Lenny goes with Bob's advice to pick the trousers that are of best quality.,"Lenny sought advice from Bob on which pair of trousers to buy, sending him photos of different options. Bob recommended choosing the pair with the best quality, considering it would provide the most outfit options.",1,1,0,0,行动对。结果漏：没写Lenny按建议决定购买。
+47,26,"Myah: <file_photo>
+Selah: I can't see the phone number very well. Rewrite it plz
+Myah: <file_photo>
+Selah: The phone of that person is off",Selah called a person that did not pick up.,"Selah is having trouble seeing a phone number in a photo, and Myah sends another image. The phone number is unobtainable because the person's phone is turned off.",1,1,1,0,
+48,1,"Eric: MACHINE!
+Rob: That's so gr8!
+Eric: I know! And shows how Americans see Russian ;)
+Rob: And it's really funny!
+Eric: I know! I especially like the train part!
+Rob: Hahaha! No one talks to the machine like that!
+Eric: Is this his only stand-up?
+Rob: Idk. I'll check.
+Eric: Sure.
+Rob: Turns out no! There are some of his stand-ups on youtube.
+Eric: Gr8! I'll watch them now!
+Rob: Me too!
+Eric: MACHINE!
+Rob: MACHINE!
+Eric: TTYL?
+Rob: Sure :)",Eric and Rob are going to watch a stand-up on youtube.,"Eric and Rob are discussing a Russian comedian's stand-up routine, specifically a segment where he interacts with a machine in a humorous way. They discover that the comedian has more stand-up content available on YouTube, which they plan to watch.",1,1,1,1,核心对。无依据：写成俄罗斯喜剧演员。
+49,8,"Beatrice: I am in town, shopping. They have nice scarfs in the shop next to the church. Do you want one?
+Leo: No, thanks
+Beatrice: But you don't have a scarf.
+Leo: Because I don't need it.
+Beatrice: Last winter you had a cold all the time. A scarf could help.
+Leo: I don't like them.
+Beatrice: Actually, I don't care. You will get a scarf.
+Leo: How understanding of you!
+Beatrice: You were complaining the whole winter that you're going to die. I've had enough.
+Leo: Eh.","Beatrice wants to buy Leo a scarf, but he doesn't like scarves. She cares about his health and will buy him a scarf no matter his opinion.","Beatrice offers Leo a scarf she found in a shop, but he declines, citing a dislike for scarves. Beatrice insists on buying him a scarf, referencing his past complaints about being cold during winter.",1,1,1,0,
+50,25,"Ollie: Okay, Kelly! Ur up nxt!
+Kelly: Me? I don't wanna.
+Mickey: C'mon!
+Jessica: Yeah! What's yours?
+Kelly: Fine. It's a sculpture garden in Finnland.
+Ollie: What's scary about sculptures? Wait! Do they resemble vampires and stuff?
+Mickey: Nah, I'm sure they look rly nice.
+Kelly: It's not the sculptures, it's the amount of them and their faces!
+Jessica: Faces? What faces?
+Kelly: Well, they resemble ppl in different activities like hugging, training, doing sport and so on. But the faces are just morbid and there's like a hundred of them. All staring at you!
+Ollie: Another one?
+Mickey: Certainly!
+Jessica: Well, Ollie, ur turn!
+Ollie: Nagoro village in Japan!
+Mickey: Y?
+Ollie: Well, maybe it's not scary, but it similar to Kelly's place. It's just creepy as hell.
+Jessica: Bt y?
+Ollie: Imagine a village with ppl living in it. And in the same village u have these human-sized figures. And there's more of them than the ppl that actually live there!
+Kelly: Creepy AH!
+Mickey: WTF?! Y would ppl even do that?
+Jessica: Idk. Idc. Never. Going. There.
+Ollie: See! Mine was the worst!
+Jessica: Bt not the scariest!
+Ollie: Point taken.
+Mickey: Listen, guys, fun talking to u, bt gotta go. 
+Kelly: Yeah, me too. Bye!
+Jessica: Bye!
+Ollie: Cu!","Kelly is scared of sculpture garden figures in Finnland, she finds figure's faces morbid. For Ollie it's Nagoro village in Japan, it's creepy. ","Kelly mentioned a sculpture garden in Finland with hundreds of human-like sculptures, while Ollie shared about Nagoro village in Japan, a village with a higher number of human-sized figures than actual residents, creating a sense of eeriness.",1,1,1,0,两处都归到了对应的人。芬兰部分没单写面孔，但人数和地点在。
+51,7,"Rita: I'm so bloody tired. Falling asleep at work. :-(
+Tina: I know what you mean.
+Tina: I keep on nodding off at my keyboard hoping that the boss doesn't notice..
+Rita: The time just keeps on dragging on and on and on.... 
+Rita: I keep on looking at the clock and there's still 4 hours of this drudgery to go.
+Tina: Times like these I really hate my work.
+Rita: I'm really not cut out for this level of boredom.
+Tina: Neither am I.",Rita and Tina are bored at work and have still 4 hours left.,"Rita and Tina express their frustration and boredom with their work, feeling tired and struggling to stay awake during long hours. They both seem to be unhappy with their jobs and feel that they are not suited for the level of monotony they experience.",1,1,0,0,行动对。结果漏：只写长时间，没写还剩4小时。
+52,18,"Clara: Hi, what you up to?
+Neela: Not much, chilling out.
+Clara: Just rewatching Dear White People on Netflix, love it!😍
+Neela: Oh yeah, heard of it, but not seen it yet? Any good?
+Clara: Well, yes! I just said it was, LOL. It's about a fictional Ivy League University and the students in one House of Residence.
+Neela: Why is it called Dear White People?
+Clara: That's the name of the radio show the main character, Sam, presents on college radio.
+Neela: Yeah, but why is it so good?
+Clara: Well, it's mainly stories from the perspective of black students there, which I find very interesting. The characters are strong and likeable too.
+Neela: I suppose it's rather different from the UK, then?
+Clara: It seems so, as there is a lot more racial awareness and discrimination there than here. It all kicks off when there is a Blackface party held by an elite group of white students, which gets out of hand.
+Neela: How's that?
+Clara: Well, obviously, the black students try to break it up and there's also an incident where one guy, Reggie, gets a loaded gun pointed at him by a campus policeman after he gets into an argument with a white student. It may be at another party, though, I'm not sure of that.
+Neela: Oh, that sounds pretty strong stuff. What else happens?
+Clara: Well, there is a young black guy called Lionel who is coming to terms with being gay and is finding his voice as a journalist. He unearths corruption at the uni and he and Sam also uncover some conspiracy theory stuff about secret societies.
+Neela: Well, I must say, it does sound good, I'll check it out soon!
+Clara: Definitely, there is supposed to be a Series 3 coming up next year, really looking forward to it!
+Neela: Well, thanks Clara, I'm just watching the rest of a movie and I'll try Dear White People.
+Clara: Don't blame me if you get hooked and stay up till 4!
+Neela: See ya, love!
+Clara: Bye!",Clara is rewatching Dear White People and strongly recommends it to Neela.,"Dear White People is a Netflix series that explores the lives of black students at a fictional Ivy League university, tackling themes of racial awareness, discrimination, and social justice. The show follows the characters as they navigate campus life, uncover corruption, and confront their identities, with a strong focus on the perspectives and experiences of black students.",0,0,0,0,人物漏、行动漏、结果漏：只复述剧情，没有两人对话的结果。
+53,3,"Will: hey babe, what do you want for dinner tonight?
+Emma:  gah, don't even worry about it tonight
+Will: what do you mean? everything ok?
+Emma: not really, but it's ok, don't worry about cooking though, I'm not hungry
+Will: Well what time will you be home?
+Emma: soon, hopefully
+Will: you sure? Maybe you want me to pick you up?
+Emma: no no it's alright. I'll be home soon, i'll tell you when I get home. 
+Will: Alright, love you. 
+Emma: love you too. ",Emma will be home soon and she will let Will know.,"Will and Emma have a conversation about dinner, but Emma declines Will's offer to cook and instead plans to return home soon. Emma reassures Will that everything is okay, but doesn't elaborate on the reason for her early departure.",1,1,0,1,结果漏：没写到家后会告诉Will。无依据：写成一切都好，并写成提前离开。对话是not really，但会很快到家并告知。
+54,26,"Myah: <file_photo>
+Selah: I can't see the phone number very well. Rewrite it plz
+Myah: <file_photo>
+Selah: The phone of that person is off",Selah called a person that did not pick up.,"Myah sends a photo of a phone number to Selah, who initially requests a clearer version. Selah later informs Myah that the phone number is out of service.",1,1,0,1,结果错、无依据：写成号码停机。对话是那个人的电话关机。
+55,21,"Gloria: This exam is a bit of a lottery in fact
+Gloria: You can't really get prepared, it's all about experience
+Emma: But there are some rules and some typical texts right?
+Gloria: You can see some texts from previous years
+Gloria: <file_other>
+Emma: Wow that's very useful
+Emma: I have never seen this site
+Gloria: Yes it's very good
+Gloria: Actually it's good to read all the texts because you will see that some phrases repeat very often
+Emma: How much time do you have for all 4 parts?
+Gloria: 4 hours
+Emma: Is it enough?
+Gloria: Well it has to be
+Gloria: Would be perfect to have 2 more hours... But on the other hand it would be really exhausting
+Emma: 4 hours and no breaks?
+Gloria: No breaks :/ So it's really important to be really focused and try to write as fast as you can
+Gloria: And read it carefully and correct during the last hour
+Emma: I'm going to read everything from that website, it's great",Gloria has an exam soon. It lasts 4 hours. Emma sent her a link to a website with some texts from previous years so that she can prepare for the exam better.,"Gloria and Emma discuss a 4-hour exam with no breaks, where experience plays a significant role, and preparation involves studying previous year's texts to identify recurring phrases. They find a useful website that provides access to these texts, which they plan to study to improve their chances of success.",1,1,1,0,
+56,9,"Ivan: hey eric
+Eric: yeah man
+Ivan: so youre coming to the wedding
+Eric: your brother's
+Ivan: yea
+Eric: i dont know mannn
+Ivan: YOU DONT KNOW??
+Eric: i just have a lot to do at home, plus i dont know if my parents would let me
+Ivan: ill take care of your parents
+Eric: youre telling me you have the guts to talk to them XD
+Ivan: thats my problem
+Eric: okay man, if you say so
+Ivan: yea just be there 
+Eric: alright",Eric doesn't know if his parents let him go to Ivan's brother's wedding. Ivan will talk to them.,"Ivan is asking Eric to attend his brother's wedding, but Eric is hesitant due to personal obligations and his parents' potential disapproval. Ivan offers to handle the situation with Eric's parents, convincing Eric to attend the wedding.",1,1,1,0,
+57,22,"Adam: Have you talked to May?
+Karen: Yes, yesterday, why?
+Adam: I just talked to her and I must admit I worry about her
+Karen: Me too, I suggested she should see a specialist, but she wasn't very happy about it
+Adam: No wonder...
+Karen: I know, but I think this is serious. She's saying she's depressed, like everyone around, but in her case it may be true
+Adam: She was telling me she doesn't feel like doing anything, she's bored all the time, she never feels happy. It sounds like a real, typical depression
+Adam: She also told me that she has trouble sleeping. I asked her to go out for a beer or anything basically, but she doesn't want to leave the flat
+Karen: Oh my, it sounds really serious. I don't what to tell you
+Adam: I was wondering how I can help her
+Karen: Honestly I don't know if we can help her, Adam. I suggested a specialist because these are very sensitive issues and I'm afraid we may unintentionally make it worse
+Adam: Yes, but she doesn't want to see a specialist. Basically, she doesn't want to see anyone
+Karen: Hm... I don't know... How about I call someone for advice? So we could know what to do
+Adam: Sounds rational, do you know anyone you could call? Don't mention her name
+Karen: Of course I won't! I have a friend who's a psychologist, we can trust her. I'll let you know
+Adam: Thank you Karen!",Adam and Karen are worried that May suffers from depression. Karen will call her friend who is a psychologist and ask for advice. ,"Adam is concerned about May's mental health, as she has been experiencing symptoms of depression, including feelings of boredom, lack of motivation, and trouble sleeping. Karen suggests seeking advice from a psychologist friend to determine the best course of action to help May.",1,1,1,0,
+58,18,"Clara: Hi, what you up to?
+Neela: Not much, chilling out.
+Clara: Just rewatching Dear White People on Netflix, love it!😍
+Neela: Oh yeah, heard of it, but not seen it yet? Any good?
+Clara: Well, yes! I just said it was, LOL. It's about a fictional Ivy League University and the students in one House of Residence.
+Neela: Why is it called Dear White People?
+Clara: That's the name of the radio show the main character, Sam, presents on college radio.
+Neela: Yeah, but why is it so good?
+Clara: Well, it's mainly stories from the perspective of black students there, which I find very interesting. The characters are strong and likeable too.
+Neela: I suppose it's rather different from the UK, then?
+Clara: It seems so, as there is a lot more racial awareness and discrimination there than here. It all kicks off when there is a Blackface party held by an elite group of white students, which gets out of hand.
+Neela: How's that?
+Clara: Well, obviously, the black students try to break it up and there's also an incident where one guy, Reggie, gets a loaded gun pointed at him by a campus policeman after he gets into an argument with a white student. It may be at another party, though, I'm not sure of that.
+Neela: Oh, that sounds pretty strong stuff. What else happens?
+Clara: Well, there is a young black guy called Lionel who is coming to terms with being gay and is finding his voice as a journalist. He unearths corruption at the uni and he and Sam also uncover some conspiracy theory stuff about secret societies.
+Neela: Well, I must say, it does sound good, I'll check it out soon!
+Clara: Definitely, there is supposed to be a Series 3 coming up next year, really looking forward to it!
+Neela: Well, thanks Clara, I'm just watching the rest of a movie and I'll try Dear White People.
+Clara: Don't blame me if you get hooked and stay up till 4!
+Neela: See ya, love!
+Clara: Bye!",Clara is rewatching Dear White People and strongly recommends it to Neela.,"Dear White People is a Netflix series that explores the lives of black students at a fictional Ivy League university, tackling themes of racial awareness, identity, and social justice. The show follows the perspectives of its characters as they navigate campus life, confront racism, and uncover corruption and conspiracy theories.",0,0,0,0,人物漏、行动漏、结果漏：只复述剧情。Clara对枪在哪一场并不确定，这条摘要没写那场。
+59,17,"Igor: Shit, I've got so much to do at work and I'm so demotivated. 
+John: It's pretty irresponsible to give that much work to someone on their notice period.
+Igor: Yeah, exactly! Should I even care?
+John: It's up to you, but you know what they say...
+Igor: What do you mean?
+John: Well, they say how you end things shows how you really are...
+Igor: And now how you start, right?
+John: Gotcha! 
+Igor: So what shall I do then? 
+John: It's only two weeks left, so grit your teeth and do what you have to do. 
+Igor: Easy to say, hard to perform.
+John: Come on, stop thinking, start doing! 
+Igor: That's so typical of you!  ;)  ",Igor has a lot of work on his notice period and he feels demotivated. John thinks he should do what he has to do nevertheless. ,"Igor, a demotivated employee on his notice period, is struggling to complete his work tasks. His friend John advises him to grit his teeth and finish his remaining two weeks of work, suggesting that how he ends his job will reflect his character.",1,1,1,0,
+60,23,"Anne: You were right, he was lying to me :/
+Irene: Oh no, what happened?
+Jane: who? that Mark guy?
+Anne: yeah, he told me he's 30, today I saw his passport - he's 40
+Irene: You sure it's so important?
+Anne: he lied to me Irene",Mark lied to Anne about his age. Mark is 40.,"Anne discovered that Mark, a man she was interested in, lied to her about his age, claiming to be 30 when in reality he is 40. This deception was revealed when Anne saw his passport.",1,1,1,0,
+61,14,"Luke: are you still looking for someone to join netflix family?
+Paul: yes, 1 person :)
+Luke: i am the one!
+Paul: sure, i will send you the login and password on sunday
+Luke: ok we can talk tomorrow
+Paul: i don't really remember it now
+Luke: send me also the bank account details so I can wire you the money every month. Are you paying for this or someone else?
+Paul: I do, and I keep track of everyone accessing so you should not expect any bans :D
+Luke: easy mate :D you still on holidays with your girl?
+Paul: last dinner :( tomorrow we are out
+Luke: how long have you been there?
+Paul: less than 8 days :/",Paul is going to share his Netflix account with Luke. In exchange Luke is going to contribute to the subscription. Paul will send Luke his bank details. Paul is on vacation with his girlfriend till tomorrow.,"Luke expresses interest in joining Paul's Netflix account, and Paul agrees to send him the login information. Paul also mentions that he pays for the account and will keep track of who accesses it.",1,1,0,0,行动对：会共享账号。结果漏：没写Luke按月付款，也没写假期到明天。
+62,19,"Ernest: hey Mike, did you park your car on our street?
+Mike: no, took it into garage today
+Ernest: ok good
+Mike: why?
+Ernest: someone just crashed into a red honda looking just like yours
+Mike: lol lucky me",Mike took his car into garage today. Ernest is relieved as someone had just crashed into a red Honda which looks like Mike's. ,"Ernest and Mike had a conversation about Mike's car, with Ernest initially concerned that it had been involved in an accident, but relieved to learn that Mike had parked it in the garage. Mike's car, a red Honda, was actually the target of the crash, but Mike was fortunate to have avoided the incident.",1,0,0,1,行动错、结果错：先说车在车库躲过了，后又写成Mike的红色本田就是被撞的那辆。被撞的是一辆看起来像他的车。
+63,5,"Benjamin: Hey guys, what are we doing with the keys today?
+Hilary: I've got them. Whoever wants them can meet me at lunchtime or after
+Elliot: I'm ok. We're meeting for the drinks in the evening anyway and I guess we'll be going back to the apartment together?
+Hilary: Yeah, I guess so
+Daniel: I'm with Hilary atm and won't let go of her for the rest of the day, so any option you guys choose is good for me
+Benjamin: Hmm I might actually pass by at lunchtime, take the keys and go take a nap. I'm sooo tired after yesterday
+Hilary: Sounds good. We'll be having lunch with some French people (the ones who work on the history of food in colonial Mexico - I already see you yawning your head off)
+Benjamin: YAAAAWN 🙊 Where and where are you meeting?
+Hilary: So I'm meeting them at the entrance to the conference hall at 2 pm and then we'll head to this place called La Cantina. Italian cuisine, which is quite funny, but that's what they've chosen
+Benjamin: Interesting 😱 To be honest, Hilary, I almost feel like changing my mind. Wanting to take this nap might end up costing me to dear
+Hilary: Oh come on 😂
+Benjamin: All these terrible obstacles on mu way to bed might just prove to much to take
+Hilary: We'll try to avoid talking about their subject of research. Oh wait, no, I'm actually meeting them because I wanted to chat about their research lol
+Elliot: 🙉
+Hilary: Do join us, we're going to have fun. And then you'll take the keys and take this most deserved of naps
+Elliot: Sounds like a plan 😂
+Hilary: 😎
+Elliot: See you at 2 then xx",Hilary has the keys to the apartment. Benjamin wants to get them and go take a nap. Hilary is having lunch with some French people at La Cantina. Hilary is meeting them at the entrance to the conference hall at 2 pm. Benjamin and Elliot might join them. They're meeting for the drinks in the evening.,"Benjamin plans to take a nap after lunch, but is considering joining Hilary and others for lunch with French researchers who study the history of food in colonial Mexico at the conference hall at 2 pm. They will then head to La Cantina for Italian cuisine.",1,0,0,0,行动漏、结果漏：写了2点和La Cantina，没写钥匙在Hilary、Benjamin想拿钥匙去睡觉。
+64,13,"Mary: Are you going by car or train?
+Tom: Ella rented a car
+Ella: this makes all of this much faster
+Mary: good decision","Ella rented a car, this makes things much faster for her and Tom. ","Mary and Tom are discussing their mode of transportation, and it is revealed that Ella rented a car, which she believes has made their journey faster. Mary agrees that renting a car was a good decision.",1,1,1,0,
+65,13,"Mary: Are you going by car or train?
+Tom: Ella rented a car
+Ella: this makes all of this much faster
+Mary: good decision","Ella rented a car, this makes things much faster for her and Tom. ","Ella rented a car for the group, which significantly improved their travel time. This decision was considered a good choice by Mary.",1,1,1,0,
+66,17,"Igor: Shit, I've got so much to do at work and I'm so demotivated. 
+John: It's pretty irresponsible to give that much work to someone on their notice period.
+Igor: Yeah, exactly! Should I even care?
+John: It's up to you, but you know what they say...
+Igor: What do you mean?
+John: Well, they say how you end things shows how you really are...
+Igor: And now how you start, right?
+John: Gotcha! 
+Igor: So what shall I do then? 
+John: It's only two weeks left, so grit your teeth and do what you have to do. 
+Igor: Easy to say, hard to perform.
+John: Come on, stop thinking, start doing! 
+Igor: That's so typical of you!  ;)  ",Igor has a lot of work on his notice period and he feels demotivated. John thinks he should do what he has to do nevertheless. ,"Igor, a demotivated employee on his notice period, is overwhelmed with work and seeks advice from John, who suggests that he complete his tasks despite the challenges. John advises Igor to grit his teeth and perform his duties for the remaining two weeks.",1,1,1,0,
+67,26,"Myah: <file_photo>
+Selah: I can't see the phone number very well. Rewrite it plz
+Myah: <file_photo>
+Selah: The phone of that person is off",Selah called a person that did not pick up.,"Myah sends a photo of a phone number to Selah, but Selah is unable to see it clearly. Selah then informs Myah that the phone number is likely out of reach because the phone is turned off.",1,1,1,0,
+68,13,"Mary: Are you going by car or train?
+Tom: Ella rented a car
+Ella: this makes all of this much faster
+Mary: good decision","Ella rented a car, this makes things much faster for her and Tom. ","Mary and Tom are traveling with Ella, who rented a car for their trip, which has made their journey faster. Mary thinks it was a good decision to rent a car.",0,1,1,1,人物错：写成Mary和Tom、Ella一起出行。Mary只是在问怎么走。
+69,29,"Jesse: I have an idea that'll cheer u up!
+Melvin: What is it?
+Jesse: I was thinking about doing something 4 the less fortunate this year. 
+Lee: Gr8 idea! Anything in mind?
+Maxine: So no presents 4 me? :(
+Jesse: U'll get ur presents, no worries ;)
+Maxine: Phew! Was getting a bit worried for a moment ;)
+Melvin: Bt what do u have in store?
+Jesse: Well, have u heard about the Refuge?
+Lee: No. What's that?
+Melvin: That's the Christmas foundation to help women and children?
+Maxine: I think I've heard of them. So what about them?
+Jesse: That's right! They help women and children who escape from abuse. And every year they post wish lists of such ppl online and I thought that we could choose one and chip in. 
+Melvin: That's a great idea!
+Lee: Count me in!
+Maxine: Me too.
+Jesse: Have a look at these 3 lists: <file_other> <file_other> <file_other>
+Lee: I think the second one would be the easiest to arrange.
+Maxine: Agree.
+Melvin: What about number 3? A bit ambitious, but if we pull together, we'll manage.
+Jesse: Actually, I'm in for the 3rd one.
+Maxine: I think the 2nd list would be better. The items cos more or less the same and we can easily divide it.
+Melvin: But if we agree to chip in the same amount of money, we can deal with the 3rd one easily. 
+Lee: Come to think of it, the 3rd one is not that bad. A bit of planning and logistics and were good to go. 
+Jesse: So it's settled?
+Melvin: Yup.
+Lee: Sure. 
+Maxine: Fine.","Jesse, Melvin, Lee and Maxine are going to take part in the Christmas charity action of the foundation called Refuge, which helps women and children who escape from abuse.","Jesse and his friends decide to help the less fortunate by choosing a family from the Christmas foundation's wish list and chipping in to fulfill their needs. They consider three different lists, ultimately deciding to go with the third one, which requires more planning and logistics but is still manageable with their collective effort.",1,0,1,0,行动漏：没写机构名Refuge。结果对：选定第三份清单。
+70,0,"Hannah: Hey, do you have Betty's number?
+Amanda: Lemme check
+Hannah: <file_gif>
+Amanda: Sorry, can't find it.
+Amanda: Ask Larry
+Amanda: He called her last time we were at the park together
+Hannah: I don't know him well
+Hannah: <file_gif>
+Amanda: Don't be shy, he's very nice
+Hannah: If you say so..
+Hannah: I'd rather you texted him
+Amanda: Just text him 🙂
+Hannah: Urgh.. Alright
+Hannah: Bye
+Amanda: Bye bye",Hannah needs Betty's number but Amanda doesn't have it. She needs to contact Larry.,"Hannah asks Amanda for Betty's phone number, but Amanda is unable to find it. Amanda suggests Hannah ask Larry, who recently spoke with Betty, and offers to text him on her behalf.",1,0,0,1,行动错、结果错：写成Amanda提出代Hannah发短信。
+71,23,"Anne: You were right, he was lying to me :/
+Irene: Oh no, what happened?
+Jane: who? that Mark guy?
+Anne: yeah, he told me he's 30, today I saw his passport - he's 40
+Irene: You sure it's so important?
+Anne: he lied to me Irene",Mark lied to Anne about his age. Mark is 40.,"Anne discovered that Mark, a man she had been interacting with, lied about his age, claiming to be 30 when in reality he is 40. This deception was revealed when Anne saw his passport.",1,1,1,0,
+72,25,"Ollie: Okay, Kelly! Ur up nxt!
+Kelly: Me? I don't wanna.
+Mickey: C'mon!
+Jessica: Yeah! What's yours?
+Kelly: Fine. It's a sculpture garden in Finnland.
+Ollie: What's scary about sculptures? Wait! Do they resemble vampires and stuff?
+Mickey: Nah, I'm sure they look rly nice.
+Kelly: It's not the sculptures, it's the amount of them and their faces!
+Jessica: Faces? What faces?
+Kelly: Well, they resemble ppl in different activities like hugging, training, doing sport and so on. But the faces are just morbid and there's like a hundred of them. All staring at you!
+Ollie: Another one?
+Mickey: Certainly!
+Jessica: Well, Ollie, ur turn!
+Ollie: Nagoro village in Japan!
+Mickey: Y?
+Ollie: Well, maybe it's not scary, but it similar to Kelly's place. It's just creepy as hell.
+Jessica: Bt y?
+Ollie: Imagine a village with ppl living in it. And in the same village u have these human-sized figures. And there's more of them than the ppl that actually live there!
+Kelly: Creepy AH!
+Mickey: WTF?! Y would ppl even do that?
+Jessica: Idk. Idc. Never. Going. There.
+Ollie: See! Mine was the worst!
+Jessica: Bt not the scariest!
+Ollie: Point taken.
+Mickey: Listen, guys, fun talking to u, bt gotta go. 
+Kelly: Yeah, me too. Bye!
+Jessica: Bye!
+Ollie: Cu!","Kelly is scared of sculpture garden figures in Finnland, she finds figure's faces morbid. For Ollie it's Nagoro village in Japan, it's creepy. ","Nagoro village in Japan is a small settlement with a unique feature of human-sized doll figures outnumbering the actual residents, creating a surreal atmosphere. In contrast, a sculpture garden in Finland, likely referring to the Karstula Sculpture Park, features a large number of sculptures with faces, some of which depict people engaging in various activities, giving a sense of unease to visitors.",0,0,0,1,人物漏。无依据：把芬兰雕塑园写成Karstula Sculpture Park，对话里没有这个名字。
+73,30,"Mary: hey, im kinda broke, lend me a few box
+Carter: okay, give me an hour, im at the train station
+Mary: cool, thanks",Mary ran out of money. Carter is going to lend her some in an hour.,"Mary asks Carter for a loan of a few boxes due to being broke, and Carter agrees to lend them to her after a one-hour wait.",1,1,1,0,
+74,3,"Will: hey babe, what do you want for dinner tonight?
+Emma:  gah, don't even worry about it tonight
+Will: what do you mean? everything ok?
+Emma: not really, but it's ok, don't worry about cooking though, I'm not hungry
+Will: Well what time will you be home?
+Emma: soon, hopefully
+Will: you sure? Maybe you want me to pick you up?
+Emma: no no it's alright. I'll be home soon, i'll tell you when I get home. 
+Will: Alright, love you. 
+Emma: love you too. ",Emma will be home soon and she will let Will know.,"Will and Emma have a brief conversation about dinner, with Emma initially expressing disinterest in eating and later stating she will be home soon. Will offers to pick her up, but Emma declines and they exchange affectionate goodbyes.",1,1,0,0,行动对，包括拒接和拒接送。结果漏：没写到家会告知。
+75,4,"Ollie: Hi , are you in Warsaw
+Jane: yes, just back! Btw are you free for diner the 19th?
+Ollie: nope!
+Jane: and the  18th?
+Ollie: nope, we have this party and you must be there, remember?
+Jane: oh right! i lost my calendar..  thanks for reminding me
+Ollie: we have lunch this week?
+Jane: with pleasure!
+Ollie: friday?
+Jane: ok
+Jane: what do you mean "" we don't have any more whisky!"" lol..
+Ollie: what!!!
+Jane: you just call me and the all thing i heard was that sentence about whisky... what's wrong with you?
+Ollie: oh oh... very strange! i have to be carefull may be there is some spy in my mobile! lol
+Jane: dont' worry, we'll check on friday.
+Ollie: don't forget to bring some sun with you
+Jane: I can't wait to be in Morocco..
+Ollie: enjoy and see you friday
+Jane: sorry Ollie, i'm very busy, i won't have time for lunch  tomorrow, but may be at 6pm after my courses?this trip to Morocco was so nice, but time consuming!
+Ollie: ok for tea!
+Jane: I'm on my way..
+Ollie: tea is ready, did you bring the pastries?
+Jane: I already ate them all... see you in a minute
+Ollie: ok",Jane is in Warsaw. Ollie and Jane has a party. Jane lost her calendar. They will get a lunch this week on Friday. Ollie accidentally called Jane and talked about whisky. Jane cancels lunch. They'll meet for a tea at 6 pm.,"Ollie and Jane discuss their schedules, with Jane returning from a trip to Morocco and Ollie inviting her for lunch and dinner on various dates. They also make plans for tea and discuss a party they both need to attend.",1,0,0,1,无依据：写成Ollie邀请Jane吃午饭和晚饭。实际是Jane问晚餐被拒，Ollie约的是这周午饭，后来午饭取消。
+76,14,"Luke: are you still looking for someone to join netflix family?
+Paul: yes, 1 person :)
+Luke: i am the one!
+Paul: sure, i will send you the login and password on sunday
+Luke: ok we can talk tomorrow
+Paul: i don't really remember it now
+Luke: send me also the bank account details so I can wire you the money every month. Are you paying for this or someone else?
+Paul: I do, and I keep track of everyone accessing so you should not expect any bans :D
+Luke: easy mate :D you still on holidays with your girl?
+Paul: last dinner :( tomorrow we are out
+Luke: how long have you been there?
+Paul: less than 8 days :/",Paul is going to share his Netflix account with Luke. In exchange Luke is going to contribute to the subscription. Paul will send Luke his bank details. Paul is on vacation with his girlfriend till tomorrow.,"Luke expressed interest in joining Paul's Netflix family and offered to pay a monthly fee. Paul agreed to send Luke the login and password, and also provided his bank account details for the monthly payments.",1,1,0,1,结果错：写成已经提供了银行账号。对话里Luke要求以后发，Paul还没发，登录信息也要周日再发。
+77,31,"Charlotte: Hello Paula, a funny question: how do you pronounce 'Natal lily', the name of the plant? It refers to the region of ZA and not to the word 'natal' as in 'his natal day', right?
+Paula: Hi Charlotte, 'nu tell', 'nu' as in 'number'.
+Charlotte: And the stress on the second syllable? Or the first?
+Paula: 2nd
+Charlotte: Thank you dear.
+Paula: <file_other>
+Charlotte: Lovely to hear your voice!!
+Paula: :$
+Paula: <file_other>
+Charlotte: :X","Paula helped Charlotte with correct pronunciation of ""Natal lily"".","The Natal lily, a plant native to South Africa, is pronounced as ""nu-tell"" with the stress on the second syllable. The name ""Natal"" in this context refers to the region of Natal in South Africa, not the word ""natal"" meaning related to one's birth.",0,1,1,0,人物漏：没有Paula和Charlotte。发音和重音是对的。
+78,10,"Wanda: Let's make a party!
+Gina: Why?
+Wanda: beacuse. I want some fun!
+Gina: ok, what do u need?
+Wanda: 1st I need too make a list
+Gina: noted and then?
+Wanda: well, could u take yours father car and go do groceries with me?
+Gina: don't know if he'll agree
+Wanda: I know, but u can ask :)
+Gina: I'll try but theres no promisess
+Wanda: I know, u r the best!
+Gina: When u wanna go
+Wanda: Friday?
+Gina: ok, I'll ask",Wanda wants to throw a party. She asks Gina to borrow her father's car and go do groceries together. They set the date for Friday. ,"Wanda suggests organizing a party and asks Gina to accompany her to do groceries, which Gina agrees to do on Friday after asking her father for permission.",1,1,1,0,周五、问父亲后再去，和对话一致。
+79,20,"Deirdre: Hi Beth, how are you love?
+Beth: Hi Auntie Deirdre, I'm been meaning to message you, had a favour to ask.
+Deirdre: Wondered if you had any thought about your Mum's 40th, we've got to do something special!
+Beth: How about a girls weekend, just mum, me, you and the girls, Kira will have to come back from Uni, of course.
+Deirdre: Sounds fab! Get your thinking cap on, it's only in 6 weeks! Bet she's dreading it, I remember doing that!
+Beth: Oh yeah, we had a surprise party for you, you nearly had a heart attack! 
+Deirdre: Well, it was a lovely surprise! Gosh, thats nearly 4 years ago now, time flies! What was the favour, darling?
+Beth: Oh, it was just that I fancied trying a bit of work experience in the salon, auntie.
+Deirdre: Well, I am looking for Saturday girls, are you sure about it? you could do well in the exams and go on to college or 6th form.
+Beth: I know, but it's not for me, auntie, I am doing all foundation papers and I'm struggling with those.
+Deirdre: What about a tutor? Kira could help you in the hols.
+Beth: Maybe, but I'd like to try working. I'm 16 soon, I'm old enough.
+Deirdre: I know. Look, pop in tomorrow after school and we'll have a cuppa and a chat.
+Beth: Yes, thanks auntie. I'd really like to try the beauty therapy side.
+Deirdre: Its not for the squeamish, mind. Massage, pedicures, not to mention waxing!
+Beth: Oh yes, I was chatting to a friend about it yesterday!
+Deirdre: Maxine manages the beauty side, you can meet her tomorrow and we'll see how it goes.
+Beth: Yes, I'd really like that. 
+Deirdre: We can try a few hours on a Saturday for a couple of weeks as work experience. I'll give you a tenner or so per session to start off for your lunch, coffee and bus fare etc. If you like, we'll take it from there.
+Beth: OK, I like the sound of it! See you tomorrow Auntie! Love you!
+Deirdre: Bye, lovely girl! Xx",Beth wants to organize a girls weekend to celebrate her mother's 40th birthday. She also wants to work at Deidre's beauty salon. Deidre offers her a few hours on Saturdays as work experience. They set up for a meeting tomorrow.,"Beth, who is turning 16, asks her aunt Deirdre for work experience in her salon, specifically in the beauty therapy department, and Deirdre agrees to let her try a few hours on Saturdays for a couple of weeks.",1,1,0,0,沙龙试用写对了。结果漏：没写给妈妈40岁办女生周末。
+80,19,"Ernest: hey Mike, did you park your car on our street?
+Mike: no, took it into garage today
+Ernest: ok good
+Mike: why?
+Ernest: someone just crashed into a red honda looking just like yours
+Mike: lol lucky me",Mike took his car into garage today. Ernest is relieved as someone had just crashed into a red Honda which looks like Mike's. ,"A red Honda was involved in a car accident on the street where Ernest lives, but fortunately, Mike's car was safely in the garage. Mike's close call was likely due to the similarity in appearance between his car and the one that was damaged.",1,1,1,0,
+81,27,"Eric: Hey Bella, What happened today in boss's room?? Was he angry??
+Bella: NO NO!!! He wasn't angry at all.. He actually appreciated on our brave deccision to dismiss the request of client..
+Eric: REALLY!! He appreciated this decision..
+Bella: Yeah he really did.. I too was astounded by his reaction...
+Eric: What could possibly lead to this?? I mean , they were potential clients...
+Bella: What he told me was that he was looking forward to bring in new clients which were our current client's competitor..
+Eric: Oh that could possibly be the reason.Well anyways you got appreciation xD congo	
+Bella: hahaha Blessing in disguise xD",Bella and Eric dismissed a request of a client. Their boss appreciated the decision. He brings in new clients.,"The boss appreciated the team's decision to dismiss a client request, revealing that the client was a competitor of a new client the company was looking to bring in. This unexpected turn of events led to the team receiving appreciation and praise from their boss.",0,1,1,0,人物漏：只写团队，没写Bella和Eric。老板要引进的是当前客户的竞争对手，这点和对话一致。
+82,7,"Rita: I'm so bloody tired. Falling asleep at work. :-(
+Tina: I know what you mean.
+Tina: I keep on nodding off at my keyboard hoping that the boss doesn't notice..
+Rita: The time just keeps on dragging on and on and on.... 
+Rita: I keep on looking at the clock and there's still 4 hours of this drudgery to go.
+Tina: Times like these I really hate my work.
+Rita: I'm really not cut out for this level of boredom.
+Tina: Neither am I.",Rita and Tina are bored at work and have still 4 hours left.,"Rita and Tina express their frustration and boredom at work, feeling tired and struggling to stay awake. They both seem to be experiencing a sense of monotony and dissatisfaction with their jobs.",1,1,0,0,行动对。结果漏：没写还剩4小时。
+83,12,"Charlee: I'm in class. Theatre in Portuguese lol
+Curtis: Realllly?
+Charlee: Yes. One of my subjects at the university that I attend is portuguese theatre. We are preparing a performance
+Curtis: What performance is this? Are you devising it?
+Charlee: A polish one translated into portuguese
+Curtis: Thats quite cool. Who is the writer?
+Charlee: Mrożek",Charlee is attending Portuguese theater as a subject at university. He and other students are preparing a play by Mrożek translated into Portuguese.,Charlee is studying Portuguese theatre at university and is preparing a performance of a Polish play translated into Portuguese by writer Tadeusz Mrożek. Tadeusz Mrożek is a Polish playwright known for his absurdist and satirical works.,1,1,1,1,核心对。无依据：加了原文没有的荒诞派剧作家介绍，并补充Tadeusz。
+84,30,"Mary: hey, im kinda broke, lend me a few box
+Carter: okay, give me an hour, im at the train station
+Mary: cool, thanks",Mary ran out of money. Carter is going to lend her some in an hour.,"Mary asked Carter to lend her a few boxes because she is broke, and he agreed to meet her at the train station in an hour. Carter agreed to help Mary, and they made plans to meet at the train station.",1,1,0,1,结果错、无依据：写成约在火车站见面。Carter人在火车站，没有说见面地点是那里。
+85,5,"Benjamin: Hey guys, what are we doing with the keys today?
+Hilary: I've got them. Whoever wants them can meet me at lunchtime or after
+Elliot: I'm ok. We're meeting for the drinks in the evening anyway and I guess we'll be going back to the apartment together?
+Hilary: Yeah, I guess so
+Daniel: I'm with Hilary atm and won't let go of her for the rest of the day, so any option you guys choose is good for me
+Benjamin: Hmm I might actually pass by at lunchtime, take the keys and go take a nap. I'm sooo tired after yesterday
+Hilary: Sounds good. We'll be having lunch with some French people (the ones who work on the history of food in colonial Mexico - I already see you yawning your head off)
+Benjamin: YAAAAWN 🙊 Where and where are you meeting?
+Hilary: So I'm meeting them at the entrance to the conference hall at 2 pm and then we'll head to this place called La Cantina. Italian cuisine, which is quite funny, but that's what they've chosen
+Benjamin: Interesting 😱 To be honest, Hilary, I almost feel like changing my mind. Wanting to take this nap might end up costing me to dear
+Hilary: Oh come on 😂
+Benjamin: All these terrible obstacles on mu way to bed might just prove to much to take
+Hilary: We'll try to avoid talking about their subject of research. Oh wait, no, I'm actually meeting them because I wanted to chat about their research lol
+Elliot: 🙉
+Hilary: Do join us, we're going to have fun. And then you'll take the keys and take this most deserved of naps
+Elliot: Sounds like a plan 😂
+Hilary: 😎
+Elliot: See you at 2 then xx",Hilary has the keys to the apartment. Benjamin wants to get them and go take a nap. Hilary is having lunch with some French people at La Cantina. Hilary is meeting them at the entrance to the conference hall at 2 pm. Benjamin and Elliot might join them. They're meeting for the drinks in the evening.,"Benjamin and Elliot are considering joining Hilary for lunch with some French researchers at 2 pm, and then heading to La Cantina for Italian cuisine, before Elliot takes the keys and goes for a nap. Elliot decides to join Hilary for lunch, and Benjamin may still attend, but is initially hesitant due to his fatigue.",0,0,0,1,人物错：写成Elliot拿钥匙去睡觉。那是Benjamin的打算，Elliot是说2点见。
+86,16,"Ethan: somethin for Scott <file_photo>
+Toby: haha, totally
+Marshall: pretty much sums it up
+Scott: you know you're exactly fuckin the same
+Toby: oh we know honey bunny
+Marshall: we just enjoy making fun of YOU
+Ethan: xD
+Scott: oh fuck y'all
+Toby: <file_gif>","Ethan, Toby and Marshall are making fun of Scott.","The group is joking and teasing Scott, with Ethan and Toby making light of the situation and Marshall joining in on the fun. The conversation is lighthearted and playful, with the group exchanging humorous comments and reactions.",1,1,1,0,
+87,20,"Deirdre: Hi Beth, how are you love?
+Beth: Hi Auntie Deirdre, I'm been meaning to message you, had a favour to ask.
+Deirdre: Wondered if you had any thought about your Mum's 40th, we've got to do something special!
+Beth: How about a girls weekend, just mum, me, you and the girls, Kira will have to come back from Uni, of course.
+Deirdre: Sounds fab! Get your thinking cap on, it's only in 6 weeks! Bet she's dreading it, I remember doing that!
+Beth: Oh yeah, we had a surprise party for you, you nearly had a heart attack! 
+Deirdre: Well, it was a lovely surprise! Gosh, thats nearly 4 years ago now, time flies! What was the favour, darling?
+Beth: Oh, it was just that I fancied trying a bit of work experience in the salon, auntie.
+Deirdre: Well, I am looking for Saturday girls, are you sure about it? you could do well in the exams and go on to college or 6th form.
+Beth: I know, but it's not for me, auntie, I am doing all foundation papers and I'm struggling with those.
+Deirdre: What about a tutor? Kira could help you in the hols.
+Beth: Maybe, but I'd like to try working. I'm 16 soon, I'm old enough.
+Deirdre: I know. Look, pop in tomorrow after school and we'll have a cuppa and a chat.
+Beth: Yes, thanks auntie. I'd really like to try the beauty therapy side.
+Deirdre: Its not for the squeamish, mind. Massage, pedicures, not to mention waxing!
+Beth: Oh yes, I was chatting to a friend about it yesterday!
+Deirdre: Maxine manages the beauty side, you can meet her tomorrow and we'll see how it goes.
+Beth: Yes, I'd really like that. 
+Deirdre: We can try a few hours on a Saturday for a couple of weeks as work experience. I'll give you a tenner or so per session to start off for your lunch, coffee and bus fare etc. If you like, we'll take it from there.
+Beth: OK, I like the sound of it! See you tomorrow Auntie! Love you!
+Deirdre: Bye, lovely girl! Xx",Beth wants to organize a girls weekend to celebrate her mother's 40th birthday. She also wants to work at Deidre's beauty salon. Deidre offers her a few hours on Saturdays as work experience. They set up for a meeting tomorrow.,"Beth, who is 16 and soon to be 17, asks her aunt Deirdre for work experience in her salon, specifically in the beauty therapy side, and Deirdre agrees to let her try it out for a few hours on Saturdays.",1,1,0,1,沙龙部分对。结果漏：没写生日周末。无依据：写成已经16岁、快17岁，原文是很快就16岁。
+88,3,"Will: hey babe, what do you want for dinner tonight?
+Emma:  gah, don't even worry about it tonight
+Will: what do you mean? everything ok?
+Emma: not really, but it's ok, don't worry about cooking though, I'm not hungry
+Will: Well what time will you be home?
+Emma: soon, hopefully
+Will: you sure? Maybe you want me to pick you up?
+Emma: no no it's alright. I'll be home soon, i'll tell you when I get home. 
+Will: Alright, love you. 
+Emma: love you too. ",Emma will be home soon and she will let Will know.,"Will and Emma have a conversation about dinner, with Emma initially expressing disinterest in eating and later stating she will be home soon without specifying a time. Will offers to pick her up, but Emma declines and they exchange affectionate goodbyes.",1,1,0,0,行动对。结果漏：没写到家会告知。很快到家、没说具体时刻是有依据的。
+89,20,"Deirdre: Hi Beth, how are you love?
+Beth: Hi Auntie Deirdre, I'm been meaning to message you, had a favour to ask.
+Deirdre: Wondered if you had any thought about your Mum's 40th, we've got to do something special!
+Beth: How about a girls weekend, just mum, me, you and the girls, Kira will have to come back from Uni, of course.
+Deirdre: Sounds fab! Get your thinking cap on, it's only in 6 weeks! Bet she's dreading it, I remember doing that!
+Beth: Oh yeah, we had a surprise party for you, you nearly had a heart attack! 
+Deirdre: Well, it was a lovely surprise! Gosh, thats nearly 4 years ago now, time flies! What was the favour, darling?
+Beth: Oh, it was just that I fancied trying a bit of work experience in the salon, auntie.
+Deirdre: Well, I am looking for Saturday girls, are you sure about it? you could do well in the exams and go on to college or 6th form.
+Beth: I know, but it's not for me, auntie, I am doing all foundation papers and I'm struggling with those.
+Deirdre: What about a tutor? Kira could help you in the hols.
+Beth: Maybe, but I'd like to try working. I'm 16 soon, I'm old enough.
+Deirdre: I know. Look, pop in tomorrow after school and we'll have a cuppa and a chat.
+Beth: Yes, thanks auntie. I'd really like to try the beauty therapy side.
+Deirdre: Its not for the squeamish, mind. Massage, pedicures, not to mention waxing!
+Beth: Oh yes, I was chatting to a friend about it yesterday!
+Deirdre: Maxine manages the beauty side, you can meet her tomorrow and we'll see how it goes.
+Beth: Yes, I'd really like that. 
+Deirdre: We can try a few hours on a Saturday for a couple of weeks as work experience. I'll give you a tenner or so per session to start off for your lunch, coffee and bus fare etc. If you like, we'll take it from there.
+Beth: OK, I like the sound of it! See you tomorrow Auntie! Love you!
+Deirdre: Bye, lovely girl! Xx",Beth wants to organize a girls weekend to celebrate her mother's 40th birthday. She also wants to work at Deidre's beauty salon. Deidre offers her a few hours on Saturdays as work experience. They set up for a meeting tomorrow.,"Beth plans to ask her aunt Deirdre for work experience in her salon, specifically in the beauty therapy side, and Deirdre agrees to let her try it out for a few hours on Saturdays for a couple of weeks.",1,0,0,1,行动错：写成Beth还计划去问。对话里已经问过，并约了明天。结果漏：没写生日周末。
+90,10,"Wanda: Let's make a party!
+Gina: Why?
+Wanda: beacuse. I want some fun!
+Gina: ok, what do u need?
+Wanda: 1st I need too make a list
+Gina: noted and then?
+Wanda: well, could u take yours father car and go do groceries with me?
+Gina: don't know if he'll agree
+Wanda: I know, but u can ask :)
+Gina: I'll try but theres no promisess
+Wanda: I know, u r the best!
+Gina: When u wanna go
+Wanda: Friday?
+Gina: ok, I'll ask",Wanda wants to throw a party. She asks Gina to borrow her father's car and go do groceries together. They set the date for Friday. ,"Wanda wants to throw a party and asks Gina for help, starting by making a list and going grocery shopping with her father's car. Gina agrees to ask her father for permission, with the plan to go on Friday.",1,1,1,0,
+91,31,"Charlotte: Hello Paula, a funny question: how do you pronounce 'Natal lily', the name of the plant? It refers to the region of ZA and not to the word 'natal' as in 'his natal day', right?
+Paula: Hi Charlotte, 'nu tell', 'nu' as in 'number'.
+Charlotte: And the stress on the second syllable? Or the first?
+Paula: 2nd
+Charlotte: Thank you dear.
+Paula: <file_other>
+Charlotte: Lovely to hear your voice!!
+Paula: :$
+Paula: <file_other>
+Charlotte: :X","Paula helped Charlotte with correct pronunciation of ""Natal lily"".","The Natal lily is a plant name that refers to the region of South Africa, and its pronunciation is 'nu tell' with the stress on the second syllable. This pronunciation is derived from the Afrikaans word 'nu' meaning 'new' or 'number', not related to the word 'natal' as in 'his natal day'.",0,1,1,1,发音对，但人物漏。无依据：写成来自阿非利堪斯语、意思是new或number。Paula只说nu像number。
+92,5,"Benjamin: Hey guys, what are we doing with the keys today?
+Hilary: I've got them. Whoever wants them can meet me at lunchtime or after
+Elliot: I'm ok. We're meeting for the drinks in the evening anyway and I guess we'll be going back to the apartment together?
+Hilary: Yeah, I guess so
+Daniel: I'm with Hilary atm and won't let go of her for the rest of the day, so any option you guys choose is good for me
+Benjamin: Hmm I might actually pass by at lunchtime, take the keys and go take a nap. I'm sooo tired after yesterday
+Hilary: Sounds good. We'll be having lunch with some French people (the ones who work on the history of food in colonial Mexico - I already see you yawning your head off)
+Benjamin: YAAAAWN 🙊 Where and where are you meeting?
+Hilary: So I'm meeting them at the entrance to the conference hall at 2 pm and then we'll head to this place called La Cantina. Italian cuisine, which is quite funny, but that's what they've chosen
+Benjamin: Interesting 😱 To be honest, Hilary, I almost feel like changing my mind. Wanting to take this nap might end up costing me to dear
+Hilary: Oh come on 😂
+Benjamin: All these terrible obstacles on mu way to bed might just prove to much to take
+Hilary: We'll try to avoid talking about their subject of research. Oh wait, no, I'm actually meeting them because I wanted to chat about their research lol
+Elliot: 🙉
+Hilary: Do join us, we're going to have fun. And then you'll take the keys and take this most deserved of naps
+Elliot: Sounds like a plan 😂
+Hilary: 😎
+Elliot: See you at 2 then xx",Hilary has the keys to the apartment. Benjamin wants to get them and go take a nap. Hilary is having lunch with some French people at La Cantina. Hilary is meeting them at the entrance to the conference hall at 2 pm. Benjamin and Elliot might join them. They're meeting for the drinks in the evening.,"Benjamin and Elliot discuss meeting Hilary at lunchtime or after to collect keys, with Benjamin considering taking a nap afterwards due to fatigue. They decide to join Hilary for lunch with some French researchers at 2 pm, and Elliot will take the keys afterwards.",0,0,0,1,人物错：写成Elliot之后拿走钥匙。拿钥匙和午睡是Benjamin提出的。
+93,14,"Luke: are you still looking for someone to join netflix family?
+Paul: yes, 1 person :)
+Luke: i am the one!
+Paul: sure, i will send you the login and password on sunday
+Luke: ok we can talk tomorrow
+Paul: i don't really remember it now
+Luke: send me also the bank account details so I can wire you the money every month. Are you paying for this or someone else?
+Paul: I do, and I keep track of everyone accessing so you should not expect any bans :D
+Luke: easy mate :D you still on holidays with your girl?
+Paul: last dinner :( tomorrow we are out
+Luke: how long have you been there?
+Paul: less than 8 days :/",Paul is going to share his Netflix account with Luke. In exchange Luke is going to contribute to the subscription. Paul will send Luke his bank details. Paul is on vacation with his girlfriend till tomorrow.,"Luke expresses interest in joining Paul's Netflix account, and Paul agrees to send him the login information on Sunday. Paul also mentions that he pays for the account and will keep track of who accesses it.",1,1,0,0,行动对。结果漏：没写Luke付款和银行信息，也没写假期。
+94,15,"Greg: Hi, honey. I need to stay after hours :-(
+Betsy: Again?
+Greg: I'm sorry!
+Betsy: What about Johnny?
+Greg: Well, could you pick him up? 
+Betsy: What if I can't?
+Greg: Betsy?
+Betsy: What if I can't?
+Greg: Can't you, really?
+Betsy: I can't. Today I need to work long hours as well. Tuesdays are your days in the kindergarten.
+Greg: Talk to you later. I'll see what I can do.
+Betsy: You'd better think of something.
+Greg: Oh. Just stop it now.","Greg and Betsy have a lot of work today, so they cannot pick up Johnny from the kindergarten. However, it's Greg's turn to do it. Greg will try to find a solution.","Greg needs to stay after hours at work, but his wife Betsy is unavailable to pick up their son Johnny as she also has long work hours on Tuesdays, which are Greg's designated kindergarten days. Greg decides to find an alternative solution and ends the conversation with Betsy.",1,1,1,0,写的是Greg再去想办法，不是已经解决。
+95,22,"Adam: Have you talked to May?
+Karen: Yes, yesterday, why?
+Adam: I just talked to her and I must admit I worry about her
+Karen: Me too, I suggested she should see a specialist, but she wasn't very happy about it
+Adam: No wonder...
+Karen: I know, but I think this is serious. She's saying she's depressed, like everyone around, but in her case it may be true
+Adam: She was telling me she doesn't feel like doing anything, she's bored all the time, she never feels happy. It sounds like a real, typical depression
+Adam: She also told me that she has trouble sleeping. I asked her to go out for a beer or anything basically, but she doesn't want to leave the flat
+Karen: Oh my, it sounds really serious. I don't what to tell you
+Adam: I was wondering how I can help her
+Karen: Honestly I don't know if we can help her, Adam. I suggested a specialist because these are very sensitive issues and I'm afraid we may unintentionally make it worse
+Adam: Yes, but she doesn't want to see a specialist. Basically, she doesn't want to see anyone
+Karen: Hm... I don't know... How about I call someone for advice? So we could know what to do
+Adam: Sounds rational, do you know anyone you could call? Don't mention her name
+Karen: Of course I won't! I have a friend who's a psychologist, we can trust her. I'll let you know
+Adam: Thank you Karen!",Adam and Karen are worried that May suffers from depression. Karen will call her friend who is a psychologist and ask for advice. ,"Adam and Karen are concerned about their friend May, who is exhibiting symptoms of depression, including feelings of boredom, lack of motivation, and trouble sleeping. They are unsure of how to help her, as she is resistant to seeking professional help and advice from a specialist.",1,1,0,0,行动对。结果漏：停在她拒绝看专科医生，没写Karen会打电话问心理咨询师朋友。
+96,11,"Martin: I won two cinema tickets!
+Aggie: oh cool, how come?
+Martin: online. on fb, the movie mag organized it
+Aggie: so what did you do
+Martin: just write a short review and that's it
+Aggie: well done :) so what and when. and where?
+Martin: the new film with Redford
+Aggie: i guess i heard sth
+Martin: it's pretty cool i heard. till the end of the week
+Aggie: sounds good. we'll find time XD",Martin wrote a short review and won 2 cinema tickets on FB. Martin wants Aggie to go with him this week for the new film with Redford.,"Martin won two cinema tickets by writing a short review on Facebook for a movie magazine, and the tickets are for a new film starring Redford, which they plan to watch before the end of the week.",1,1,1,0,用they保留了两人本周去看。
