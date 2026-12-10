@@ -1,0 +1,390 @@
+{
+  "cache": "outputs/esa_replacement/replacement_eval.npz",
+  "queries_per_session": 64,
+  "simulated_sessions": 200,
+  "worlds": 128,
+  "teachers": 32,
+  "public_candidates": 100,
+  "disagreement_queries": 60,
+  "mia_target": 0.6,
+  "pac_session_mi_upper_bound_nats": 0.02013551355068882,
+  "pac_per_charged_query_nats": 0.00031461739922951284,
+  "gaussian_dp_sigma": 10.725617424374695,
+  "gaussian_dp_session_membership_upper_bound": 0.5999999999999999,
+  "attack_observation": "internal noisy vectors, not just released texts",
+  "interval_scope": "Monte Carlo uncertainty on the fixed cached queries",
+  "results": {
+    "public_centroid": {
+      "all": {
+        "rouge1": 42.72655687527731,
+        "rouge2": 16.093173695844598,
+        "rougeL": 32.64136393554509
+      },
+      "disputed": {
+        "rouge1": 43.51267048468193,
+        "rouge2": 16.73864976813396,
+        "rougeL": 33.17662615329027
+      }
+    },
+    "nonprivate_world_esa": {
+      "all": {
+        "rouge1": 44.66791797883343,
+        "rouge2": 17.13132351904642,
+        "rougeL": 34.11314439942362
+      },
+      "disputed": {
+        "rouge1": 45.41057355689506,
+        "rouge2": 17.690829150751235,
+        "rougeL": 34.38605990490566
+      }
+    },
+    "consensus_then_public": {
+      "all": {
+        "rouge1": 42.88863384863362,
+        "rouge2": 16.238655347842723,
+        "rougeL": 32.979300257284194
+      },
+      "disputed": {
+        "rouge1": 43.51267048468193,
+        "rouge2": 16.73864976813396,
+        "rougeL": 33.17662615329027
+      }
+    },
+    "gaussian_dp_esa": {
+      "all": {
+        "rouge1": 33.02912991422636,
+        "rouge2": 10.871180738584371,
+        "rougeL": 25.062600348464915
+      },
+      "disputed": {
+        "rouge1": 33.29621601963105,
+        "rouge2": 11.140932604080687,
+        "rougeL": 25.18429094372938
+      },
+      "internal_attack_mean": 0.5042822215521794,
+      "internal_attack_worst_teacher": 0.506083152705887
+    },
+    "pac_mean_embedding": {
+      "all": {
+        "rouge1": 35.49546426173765,
+        "rouge2": 12.660023661053858,
+        "rougeL": 27.345272023711004
+      },
+      "disputed": {
+        "rouge1": 35.78280840562657,
+        "rouge2": 13.00266707506962,
+        "rougeL": 27.488575140216078
+      },
+      "internal_attack_mean": 0.5168710223662255,
+      "internal_attack_worst_teacher": 0.5221267704269139,
+      "mean_charged_queries_per_session": 64.0,
+      "mean_accounted_nats": 0.020135513550688825
+    },
+    "pac_select_first": {
+      "all": {
+        "rouge1": 44.67745881702285,
+        "rouge2": 17.460885293476167,
+        "rougeL": 34.57617347064661
+      },
+      "disputed": {
+        "rouge1": 45.42075045096377,
+        "rouge2": 18.042361710142966,
+        "rougeL": 34.87995758087685
+      },
+      "internal_attack_mean": 0.5111314489965753,
+      "internal_attack_worst_teacher": 0.5138827902132296,
+      "mean_charged_queries_per_session": 60.0,
+      "mean_accounted_nats": 0.01887704395377077
+    }
+  },
+  "comparisons": {
+    "pac_select_first_minus_gaussian_dp_esa": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 11.648328902796493,
+          "simulation_ci95_pp": [
+            11.372248948580092,
+            11.910774038543968
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 6.589704554891796,
+          "simulation_ci95_pp": [
+            6.391867810774057,
+            6.785311240047304
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 9.513573122181697,
+          "simulation_ci95_pp": [
+            9.286206314503943,
+            9.751178640296349
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 12.124534431332723,
+          "simulation_ci95_pp": [
+            11.825098441106576,
+            12.413526584495559
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 6.901429106062277,
+          "simulation_ci95_pp": [
+            6.680066554221943,
+            7.111365171259966
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 9.695666637147465,
+          "simulation_ci95_pp": [
+            9.436616883618992,
+            9.946564074061271
+          ]
+        }
+      }
+    },
+    "pac_mean_embedding_minus_gaussian_dp_esa": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 2.4663343475112924,
+          "simulation_ci95_pp": [
+            2.1283127256610896,
+            2.814791660803894
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 1.7888429224694846,
+          "simulation_ci95_pp": [
+            1.5489905247741262,
+            2.02571878440649
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 2.2826716752460925,
+          "simulation_ci95_pp": [
+            1.9637527521284937,
+            2.6038958766490388
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 2.486592385995512,
+          "simulation_ci95_pp": [
+            2.130454572759335,
+            2.860897380689857
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 1.8617344709889339,
+          "simulation_ci95_pp": [
+            1.6180707191947536,
+            2.1181155824960047
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 2.3042841964866967,
+          "simulation_ci95_pp": [
+            1.9828058306694345,
+            2.6385094399191447
+          ]
+        }
+      }
+    },
+    "pac_select_first_minus_pac_mean_embedding": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 9.1819945552852,
+          "simulation_ci95_pp": [
+            8.920009168242906,
+            9.455127693550093
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 4.800861632422311,
+          "simulation_ci95_pp": [
+            4.612226839147479,
+            4.997634255754383
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 7.230901446935604,
+          "simulation_ci95_pp": [
+            6.998241700174185,
+            7.473344960151371
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 9.63794204533721,
+          "simulation_ci95_pp": [
+            9.360272440915764,
+            9.928347185364302
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 5.039694635073344,
+          "simulation_ci95_pp": [
+            4.834768888687251,
+            5.239856537892876
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 7.391382440660771,
+          "simulation_ci95_pp": [
+            7.128844946757498,
+            7.641137770432589
+          ]
+        }
+      }
+    },
+    "pac_select_first_minus_consensus_then_public": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 1.7888249683892354,
+          "simulation_ci95_pp": [
+            1.701186943022185,
+            1.8779958928731504
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 1.222229945633444,
+          "simulation_ci95_pp": [
+            1.1315827978902233,
+            1.3106036953726288
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.5968732133624142,
+          "simulation_ci95_pp": [
+            1.5065148797410075,
+            1.687033444989356
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 1.9080799662818515,
+          "simulation_ci95_pp": [
+            1.8078664220093437,
+            2.0074632024516648
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 1.303711942009007,
+          "simulation_ci95_pp": [
+            1.2047770995297464,
+            1.404944147639521
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.7033314275865752,
+          "simulation_ci95_pp": [
+            1.6090370179448885,
+            1.8061614948883649
+          ]
+        }
+      }
+    },
+    "nonprivate_world_esa_minus_public_centroid": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 1.941361103556119,
+          "simulation_ci95_pp": [
+            1.8720421465463006,
+            2.0095156716182827
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 1.0381498232018203,
+          "simulation_ci95_pp": [
+            0.9682162333123415,
+            1.1153182099191326
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.471780463878531,
+          "simulation_ci95_pp": [
+            1.4118625462433556,
+            1.5340728892260813
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 1.8979030722131331,
+          "simulation_ci95_pp": [
+            1.8265065303010257,
+            1.9732934386531515
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 0.9521793826172749,
+          "simulation_ci95_pp": [
+            0.8749937269460251,
+            1.0320444681739898
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.2094337516153852,
+          "simulation_ci95_pp": [
+            1.147428430664974,
+            1.2744982010389987
+          ]
+        }
+      }
+    },
+    "nonprivate_world_esa_minus_consensus_then_public": {
+      "all": {
+        "rouge1": {
+          "difference_pp": 1.7792841301998124,
+          "simulation_ci95_pp": [
+            1.715015795500949,
+            1.8503780858358367
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 0.8926681712036952,
+          "simulation_ci95_pp": [
+            0.8207883677870995,
+            0.9663490874212585
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.1338441421394236,
+          "simulation_ci95_pp": [
+            1.075181478392915,
+            1.1933824272069615
+          ]
+        }
+      },
+      "disputed": {
+        "rouge1": {
+          "difference_pp": 1.8979030722131331,
+          "simulation_ci95_pp": [
+            1.8196818541145576,
+            1.9778161194144446
+          ]
+        },
+        "rouge2": {
+          "difference_pp": 0.9521793826172749,
+          "simulation_ci95_pp": [
+            0.8702096344856542,
+            1.0362874126480892
+          ]
+        },
+        "rougeL": {
+          "difference_pp": 1.2094337516153852,
+          "simulation_ci95_pp": [
+            1.1407297723491987,
+            1.2766453477988633
+          ]
+        }
+      }
+    }
+  }
+}
