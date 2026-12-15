@@ -1,0 +1,55 @@
+round: 24
+pilot: true
+n_classes: 10
+class_sample_seed: 42
+seed: 42
+rule_fraction: 0.5
+teachers: 8
+demos_per_teacher: 10
+primary_aggregation: majority_voting
+tie_break: lowest_index
+bootstrap: 10000
+model: /home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct
+device: cuda
+batch_size: 4
+max_input_tokens: 4096
+max_new_tokens: 16
+length_normalize: true
+demo_selection: balanced_random
+generation_control: true
+pac_dp: false
+test_split_opened: false
+round23_output: outputs/banking77/round23
+output: outputs/banking77/round24
+
+target_hours: 10
+max_hours: 11
+analysis_reserve_hours: 0.5
+no_new_gpu_after_hours: 10.5
+no_start_extension_after_hours: 9.0
+
+independent_queries: 150
+independent_seed_pairs:
+  - {shard_seed: 101, mapping_seed: 1001, name: seed101}
+  - {shard_seed: 202, mapping_seed: 2002, name: seed202}
+  - {shard_seed: 303, mapping_seed: 3003, name: seed303}
+min_independent_seeds: 2
+
+run_m3_extra_public_demos: true
+run_m8_mapping_instruction: false
+m3_extra_demos: 10
+
+optional_rule_025: true
+optional_third_seed: true
+
+smoke:
+  independent_queries: 4
+  teachers: 4
+  independent_seed_pairs:
+    - {shard_seed: 101, mapping_seed: 1001, name: seed101}
+  run_m3_extra_public_demos: false
+  run_m8_mapping_instruction: false
+  optional_rule_025: false
+  optional_third_seed: false
+  target_hours: 1
+  max_hours: 1

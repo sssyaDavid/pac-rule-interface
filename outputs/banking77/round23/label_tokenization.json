@@ -1,0 +1,180 @@
+{
+  "natural": {
+    "balance_not_updated_after_cheque_or_cash_deposit": {
+      "token_ids": [
+        22298,
+        8072,
+        34592,
+        20434,
+        84627,
+        593,
+        8908,
+        65463,
+        86898
+      ],
+      "n_tokens": 9
+    },
+    "beneficiary_not_allowed": {
+      "token_ids": [
+        68244,
+        27911,
+        8072,
+        43255
+      ],
+      "n_tokens": 4
+    },
+    "card_payment_fee_charged": {
+      "token_ids": [
+        5057,
+        27794,
+        35405,
+        4231,
+        93349
+      ],
+      "n_tokens": 5
+    },
+    "exchange_charge": {
+      "token_ids": [
+        40668,
+        47108
+      ],
+      "n_tokens": 2
+    },
+    "pending_card_payment": {
+      "token_ids": [
+        29310,
+        17315,
+        27794
+      ],
+      "n_tokens": 3
+    },
+    "request_refund": {
+      "token_ids": [
+        2079,
+        7949,
+        1263
+      ],
+      "n_tokens": 3
+    },
+    "reverted_card_payment?": {
+      "token_ids": [
+        265,
+        22361,
+        17315,
+        27794,
+        30
+      ],
+      "n_tokens": 5
+    },
+    "topping_up_by_card": {
+      "token_ids": [
+        3565,
+        10194,
+        8401,
+        3795,
+        17315
+      ],
+      "n_tokens": 5
+    },
+    "verify_top_up": {
+      "token_ids": [
+        12728,
+        10643,
+        8401
+      ],
+      "n_tokens": 3
+    },
+    "visa_or_mastercard": {
+      "token_ids": [
+        94633,
+        8908,
+        25601,
+        5057
+      ],
+      "n_tokens": 4
+    }
+  },
+  "opaque": {
+    "CODE_09": {
+      "token_ids": [
+        15211,
+        62,
+        2545
+      ],
+      "n_tokens": 3
+    },
+    "CODE_03": {
+      "token_ids": [
+        15211,
+        62,
+        2839
+      ],
+      "n_tokens": 3
+    },
+    "CODE_05": {
+      "token_ids": [
+        15211,
+        62,
+        2304
+      ],
+      "n_tokens": 3
+    },
+    "CODE_01": {
+      "token_ids": [
+        15211,
+        62,
+        1721
+      ],
+      "n_tokens": 3
+    },
+    "CODE_02": {
+      "token_ids": [
+        15211,
+        62,
+        2437
+      ],
+      "n_tokens": 3
+    },
+    "CODE_00": {
+      "token_ids": [
+        15211,
+        62,
+        410
+      ],
+      "n_tokens": 3
+    },
+    "CODE_07": {
+      "token_ids": [
+        15211,
+        62,
+        2589
+      ],
+      "n_tokens": 3
+    },
+    "CODE_04": {
+      "token_ids": [
+        15211,
+        62,
+        2371
+      ],
+      "n_tokens": 3
+    },
+    "CODE_06": {
+      "token_ids": [
+        15211,
+        62,
+        2705
+      ],
+      "n_tokens": 3
+    },
+    "CODE_08": {
+      "token_ids": [
+        15211,
+        62,
+        2318
+      ],
+      "n_tokens": 3
+    }
+  },
+  "length_normalize": true
+}

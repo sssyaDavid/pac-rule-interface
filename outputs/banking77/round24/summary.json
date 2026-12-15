@@ -1,0 +1,662 @@
+{
+  "round": 24,
+  "settings": [
+    {
+      "tag": "round23_cache_D05",
+      "queries": 100,
+      "teachers": 8,
+      "worlds_50": 70,
+      "accuracy": {
+        "M1": 0.69,
+        "M2": 0.21,
+        "M3": 0.11,
+        "M4": 0.22,
+        "M5": 0.25,
+        "M6": 0.23557142857142857,
+        "M7": 0.51,
+        "M8": null,
+        "M9": 0.21,
+        "M10": 0.23,
+        "mean_prob": 0.26,
+        "mean_logit": 0.26,
+        "conf_weighted": 0.27
+      },
+      "comparisons": {
+        "M5_minus_M2": {
+          "mean_difference_pp": 4.0,
+          "ci_low_pp": 1.0,
+          "ci_high_pp": 8.0,
+          "wins": 4,
+          "ties": 96,
+          "losses": 0,
+          "queries": 100,
+          "bootstrap_p_value": 0.023797620237976203,
+          "holm_p": 0.047595240475952406
+        },
+        "M5_minus_M4": {
+          "mean_difference_pp": 3.0,
+          "ci_low_pp": 0.0,
+          "ci_high_pp": 6.0,
+          "wins": 3,
+          "ties": 97,
+          "losses": 0,
+          "queries": 100,
+          "bootstrap_p_value": 0.06519348065193481,
+          "holm_p": 0.06519348065193481
+        },
+        "M5_minus_M3": {
+          "mean_difference_pp": 14.000000000000002,
+          "ci_low_pp": 10.0,
+          "ci_high_pp": 18.0,
+          "wins": 14,
+          "ties": 86,
+          "losses": 0,
+          "queries": 100,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.0011998800119988001
+        },
+        "M6_minus_M2": {
+          "mean_difference_pp": 2.557142857142857,
+          "ci_low_pp": 0.3714285714285714,
+          "ci_high_pp": 5.371428571428571,
+          "wins": 6,
+          "ties": 93,
+          "losses": 1,
+          "queries": 100,
+          "bootstrap_p_value": 0.0115988401159884,
+          "holm_p": 0.0463953604639536
+        },
+        "M6_minus_M9": {
+          "mean_difference_pp": 2.557142857142857,
+          "ci_low_pp": 0.3714285714285714,
+          "ci_high_pp": 5.371428571428571,
+          "wins": 6,
+          "ties": 93,
+          "losses": 1,
+          "queries": 100,
+          "bootstrap_p_value": 0.0115988401159884,
+          "holm_p": 0.0463953604639536
+        },
+        "M7_minus_M5": {
+          "mean_difference_pp": 26.0,
+          "ci_low_pp": 21.0,
+          "ci_high_pp": 31.0,
+          "wins": 26,
+          "ties": 74,
+          "losses": 0,
+          "queries": 100,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.0011998800119988001
+        }
+      },
+      "consensus_rate": 0.79,
+      "disputed_queries": 21,
+      "updated_M5": 0.0,
+      "updated_M2": 0.0,
+      "unchanged_M5": 0.5,
+      "unchanged_M2": 0.42,
+      "disputed_M6": 0.1693877551020408,
+      "disputed_M9": 0.047619047619047616,
+      "consensus_M6": 0.25316455696202533,
+      "mechanism": [
+        {
+          "tag": "round23_cache_D05",
+          "private_ratio": 0,
+          "accuracy": 0.21,
+          "worlds": 1
+        },
+        {
+          "tag": "round23_cache_D05",
+          "private_ratio": 25,
+          "accuracy": 0.23035714285714284,
+          "worlds": 28
+        },
+        {
+          "tag": "round23_cache_D05",
+          "private_ratio": 50,
+          "accuracy": 0.23557142857142857,
+          "worlds": 70
+        },
+        {
+          "tag": "round23_cache_D05",
+          "private_ratio": 75,
+          "accuracy": 0.24,
+          "worlds": 28
+        },
+        {
+          "tag": "round23_cache_D05",
+          "private_ratio": 100,
+          "accuracy": 0.25,
+          "worlds": 1
+        }
+      ],
+      "gates": {
+        "G1_private_vs_public_old": "PASS",
+        "G2_replacement_vs_public_old": "PASS",
+        "G4_mechanism_headroom": "PASS",
+        "G5_confounding_vs_M4_M7": "INCONCLUSIVE"
+      }
+    },
+    {
+      "tag": "seed101",
+      "queries": 150,
+      "teachers": 8,
+      "worlds_50": 70,
+      "accuracy": {
+        "M1": 0.7,
+        "M2": 0.31333333333333335,
+        "M3": null,
+        "M4": 0.26,
+        "M5": 0.2866666666666667,
+        "M6": 0.29638095238095236,
+        "M7": 0.5,
+        "M8": null,
+        "M9": 0.31333333333333335,
+        "M10": 0.3,
+        "mean_prob": 0.2866666666666667,
+        "mean_logit": 0.2866666666666667,
+        "conf_weighted": 0.2866666666666667
+      },
+      "comparisons": {
+        "M5_minus_M2": {
+          "mean_difference_pp": -2.666666666666667,
+          "ci_low_pp": -6.0,
+          "ci_high_pp": 0.0,
+          "wins": 1,
+          "ties": 144,
+          "losses": 5,
+          "queries": 150,
+          "bootstrap_p_value": 0.12318768123187682,
+          "holm_p": 0.3471652834716528
+        },
+        "M5_minus_M4": {
+          "mean_difference_pp": 2.666666666666667,
+          "ci_low_pp": 0.0,
+          "ci_high_pp": 6.0,
+          "wins": 5,
+          "ties": 144,
+          "losses": 1,
+          "queries": 150,
+          "bootstrap_p_value": 0.11698830116988301,
+          "holm_p": 0.3471652834716528
+        },
+        "M6_minus_M2": {
+          "mean_difference_pp": -1.6952380952380954,
+          "ci_low_pp": -3.942857142857143,
+          "ci_high_pp": 0.21904761904761885,
+          "wins": 4,
+          "ties": 136,
+          "losses": 10,
+          "queries": 150,
+          "bootstrap_p_value": 0.0867913208679132,
+          "holm_p": 0.3471652834716528
+        },
+        "M6_minus_M9": {
+          "mean_difference_pp": -1.6952380952380954,
+          "ci_low_pp": -3.942857142857143,
+          "ci_high_pp": 0.21904761904761885,
+          "wins": 4,
+          "ties": 136,
+          "losses": 10,
+          "queries": 150,
+          "bootstrap_p_value": 0.0867913208679132,
+          "holm_p": 0.3471652834716528
+        },
+        "M7_minus_M5": {
+          "mean_difference_pp": 21.333333333333336,
+          "ci_low_pp": 16.666666666666664,
+          "ci_high_pp": 26.0,
+          "wins": 33,
+          "ties": 116,
+          "losses": 1,
+          "queries": 150,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.000999900009999
+        }
+      },
+      "consensus_rate": 0.7866666666666666,
+      "disputed_queries": 32,
+      "updated_M5": 0.0,
+      "updated_M2": 0.0,
+      "unchanged_M5": 0.5733333333333334,
+      "unchanged_M2": 0.6266666666666667,
+      "disputed_M6": 0.23303571428571426,
+      "disputed_M9": 0.3125,
+      "consensus_M6": 0.3135593220338983,
+      "mechanism": [
+        {
+          "tag": "seed101",
+          "private_ratio": 0,
+          "accuracy": 0.31333333333333335,
+          "worlds": 1
+        },
+        {
+          "tag": "seed101",
+          "private_ratio": 25,
+          "accuracy": 0.30476190476190473,
+          "worlds": 28
+        },
+        {
+          "tag": "seed101",
+          "private_ratio": 50,
+          "accuracy": 0.29638095238095236,
+          "worlds": 70
+        },
+        {
+          "tag": "seed101",
+          "private_ratio": 75,
+          "accuracy": 0.2885714285714286,
+          "worlds": 28
+        },
+        {
+          "tag": "seed101",
+          "private_ratio": 100,
+          "accuracy": 0.2866666666666667,
+          "worlds": 1
+        }
+      ],
+      "gates": {
+        "G1_private_vs_public_old": "INCONCLUSIVE",
+        "G2_replacement_vs_public_old": "INCONCLUSIVE",
+        "G4_mechanism_headroom": "INCONCLUSIVE",
+        "G5_confounding_vs_M4_M7": "INCONCLUSIVE"
+      }
+    },
+    {
+      "tag": "seed101_rule025",
+      "queries": 80,
+      "teachers": 8,
+      "worlds_50": 70,
+      "accuracy": {
+        "M1": 0.725,
+        "M2": 0.2625,
+        "M3": null,
+        "M4": 0.225,
+        "M5": 0.25,
+        "M6": 0.2532142857142857,
+        "M7": 0.4875,
+        "M8": null,
+        "M9": 0.2625,
+        "M10": 0.25,
+        "mean_prob": 0.25,
+        "mean_logit": 0.25,
+        "conf_weighted": 0.25
+      },
+      "comparisons": {
+        "M5_minus_M2": {
+          "mean_difference_pp": -1.25,
+          "ci_low_pp": -3.75,
+          "ci_high_pp": 0.0,
+          "wins": 0,
+          "ties": 79,
+          "losses": 1,
+          "queries": 80,
+          "bootstrap_p_value": 0.684931506849315,
+          "holm_p": 1.0
+        },
+        "M5_minus_M4": {
+          "mean_difference_pp": 2.5,
+          "ci_low_pp": 0.0,
+          "ci_high_pp": 6.25,
+          "wins": 2,
+          "ties": 78,
+          "losses": 0,
+          "queries": 80,
+          "bootstrap_p_value": 0.23317668233176683,
+          "holm_p": 0.9327067293270673
+        },
+        "M6_minus_M2": {
+          "mean_difference_pp": -0.9285714285714288,
+          "ci_low_pp": -3.571428571428571,
+          "ci_high_pp": 0.9285714285714286,
+          "wins": 3,
+          "ties": 73,
+          "losses": 4,
+          "queries": 80,
+          "bootstrap_p_value": 0.4781521847815218,
+          "holm_p": 1.0
+        },
+        "M6_minus_M9": {
+          "mean_difference_pp": -0.9285714285714288,
+          "ci_low_pp": -3.571428571428571,
+          "ci_high_pp": 0.9285714285714286,
+          "wins": 3,
+          "ties": 73,
+          "losses": 4,
+          "queries": 80,
+          "bootstrap_p_value": 0.4781521847815218,
+          "holm_p": 1.0
+        },
+        "M7_minus_M5": {
+          "mean_difference_pp": 23.75,
+          "ci_low_pp": 16.25,
+          "ci_high_pp": 31.25,
+          "wins": 20,
+          "ties": 59,
+          "losses": 1,
+          "queries": 80,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.000999900009999
+        }
+      },
+      "consensus_rate": 0.7625,
+      "disputed_queries": 19,
+      "updated_M5": 0.0,
+      "updated_M2": 0.0,
+      "unchanged_M5": 0.35714285714285715,
+      "unchanged_M2": 0.375,
+      "disputed_M6": 0.17142857142857143,
+      "disputed_M9": 0.21052631578947367,
+      "consensus_M6": 0.2786885245901639,
+      "mechanism": [
+        {
+          "tag": "seed101_rule025",
+          "private_ratio": 0,
+          "accuracy": 0.2625,
+          "worlds": 1
+        },
+        {
+          "tag": "seed101_rule025",
+          "private_ratio": 25,
+          "accuracy": 0.25982142857142854,
+          "worlds": 28
+        },
+        {
+          "tag": "seed101_rule025",
+          "private_ratio": 50,
+          "accuracy": 0.2532142857142857,
+          "worlds": 70
+        },
+        {
+          "tag": "seed101_rule025",
+          "private_ratio": 75,
+          "accuracy": 0.2517857142857143,
+          "worlds": 28
+        },
+        {
+          "tag": "seed101_rule025",
+          "private_ratio": 100,
+          "accuracy": 0.25,
+          "worlds": 1
+        }
+      ],
+      "gates": {
+        "G1_private_vs_public_old": "INCONCLUSIVE",
+        "G2_replacement_vs_public_old": "INCONCLUSIVE",
+        "G4_mechanism_headroom": "INCONCLUSIVE",
+        "G5_confounding_vs_M4_M7": "INCONCLUSIVE"
+      }
+    },
+    {
+      "tag": "seed202",
+      "queries": 150,
+      "teachers": 8,
+      "worlds_50": 70,
+      "accuracy": {
+        "M1": 0.7066666666666667,
+        "M2": 0.21333333333333335,
+        "M3": null,
+        "M4": 0.18666666666666668,
+        "M5": 0.21333333333333335,
+        "M6": 0.21133333333333332,
+        "M7": 0.3933333333333333,
+        "M8": null,
+        "M9": 0.21333333333333335,
+        "M10": 0.21333333333333335,
+        "mean_prob": 0.21333333333333335,
+        "mean_logit": 0.21333333333333335,
+        "conf_weighted": 0.21333333333333335
+      },
+      "comparisons": {
+        "M5_minus_M2": {
+          "mean_difference_pp": 0.0,
+          "ci_low_pp": -2.0,
+          "ci_high_pp": 2.0,
+          "wins": 1,
+          "ties": 148,
+          "losses": 1,
+          "queries": 150,
+          "bootstrap_p_value": 1.0,
+          "holm_p": 1.0
+        },
+        "M5_minus_M4": {
+          "mean_difference_pp": 2.666666666666667,
+          "ci_low_pp": 0.6666666666666667,
+          "ci_high_pp": 5.333333333333334,
+          "wins": 4,
+          "ties": 146,
+          "losses": 0,
+          "queries": 150,
+          "bootstrap_p_value": 0.029997000299970003,
+          "holm_p": 0.11998800119988001
+        },
+        "M6_minus_M2": {
+          "mean_difference_pp": -0.19999999999999993,
+          "ci_low_pp": -1.657142857142857,
+          "ci_high_pp": 1.2288095238095205,
+          "wins": 4,
+          "ties": 143,
+          "losses": 3,
+          "queries": 150,
+          "bootstrap_p_value": 0.793920607939206,
+          "holm_p": 1.0
+        },
+        "M6_minus_M9": {
+          "mean_difference_pp": -0.19999999999999993,
+          "ci_low_pp": -1.657142857142857,
+          "ci_high_pp": 1.2288095238095205,
+          "wins": 4,
+          "ties": 143,
+          "losses": 3,
+          "queries": 150,
+          "bootstrap_p_value": 0.793920607939206,
+          "holm_p": 1.0
+        },
+        "M7_minus_M5": {
+          "mean_difference_pp": 18.0,
+          "ci_low_pp": 13.333333333333334,
+          "ci_high_pp": 22.0,
+          "wins": 33,
+          "ties": 111,
+          "losses": 6,
+          "queries": 150,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.000999900009999
+        }
+      },
+      "consensus_rate": 0.7866666666666666,
+      "disputed_queries": 32,
+      "updated_M5": 0.0,
+      "updated_M2": 0.0,
+      "unchanged_M5": 0.4266666666666667,
+      "unchanged_M2": 0.4266666666666667,
+      "disputed_M6": 0.084375,
+      "disputed_M9": 0.09375,
+      "consensus_M6": 0.2457627118644068,
+      "mechanism": [
+        {
+          "tag": "seed202",
+          "private_ratio": 0,
+          "accuracy": 0.21333333333333335,
+          "worlds": 1
+        },
+        {
+          "tag": "seed202",
+          "private_ratio": 25,
+          "accuracy": 0.2169047619047619,
+          "worlds": 28
+        },
+        {
+          "tag": "seed202",
+          "private_ratio": 50,
+          "accuracy": 0.21133333333333332,
+          "worlds": 70
+        },
+        {
+          "tag": "seed202",
+          "private_ratio": 75,
+          "accuracy": 0.21119047619047618,
+          "worlds": 28
+        },
+        {
+          "tag": "seed202",
+          "private_ratio": 100,
+          "accuracy": 0.21333333333333335,
+          "worlds": 1
+        }
+      ],
+      "gates": {
+        "G1_private_vs_public_old": "INCONCLUSIVE",
+        "G2_replacement_vs_public_old": "INCONCLUSIVE",
+        "G4_mechanism_headroom": "INCONCLUSIVE",
+        "G5_confounding_vs_M4_M7": "INCONCLUSIVE"
+      }
+    },
+    {
+      "tag": "seed303",
+      "queries": 150,
+      "teachers": 8,
+      "worlds_50": 70,
+      "accuracy": {
+        "M1": 0.7266666666666667,
+        "M2": 0.18,
+        "M3": null,
+        "M4": 0.24,
+        "M5": 0.24666666666666667,
+        "M6": 0.22276190476190474,
+        "M7": 0.37333333333333335,
+        "M8": null,
+        "M9": 0.20666666666666667,
+        "M10": 0.21333333333333335,
+        "mean_prob": 0.26666666666666666,
+        "mean_logit": 0.25333333333333335,
+        "conf_weighted": 0.26666666666666666
+      },
+      "comparisons": {
+        "M5_minus_M2": {
+          "mean_difference_pp": 6.666666666666667,
+          "ci_low_pp": 2.0,
+          "ci_high_pp": 11.333333333333332,
+          "wins": 15,
+          "ties": 130,
+          "losses": 5,
+          "queries": 150,
+          "bootstrap_p_value": 0.010198980101989802,
+          "holm_p": 0.04079592040795921
+        },
+        "M5_minus_M4": {
+          "mean_difference_pp": 0.6666666666666667,
+          "ci_low_pp": -3.3333333333333335,
+          "ci_high_pp": 4.666666666666667,
+          "wins": 6,
+          "ties": 139,
+          "losses": 5,
+          "queries": 150,
+          "bootstrap_p_value": 0.8885111488851115,
+          "holm_p": 0.8885111488851115
+        },
+        "M6_minus_M2": {
+          "mean_difference_pp": 4.276190476190475,
+          "ci_low_pp": 0.914285714285714,
+          "ci_high_pp": 7.561904761904762,
+          "wins": 20,
+          "ties": 122,
+          "losses": 8,
+          "queries": 150,
+          "bootstrap_p_value": 0.0103989601039896,
+          "holm_p": 0.04079592040795921
+        },
+        "M6_minus_M9": {
+          "mean_difference_pp": 1.6095238095238094,
+          "ci_low_pp": -1.3238095238095242,
+          "ci_high_pp": 4.590476190476189,
+          "wins": 16,
+          "ties": 126,
+          "losses": 8,
+          "queries": 150,
+          "bootstrap_p_value": 0.28677132286771323,
+          "holm_p": 0.5735426457354265
+        },
+        "M7_minus_M5": {
+          "mean_difference_pp": 12.666666666666668,
+          "ci_low_pp": 6.666666666666667,
+          "ci_high_pp": 18.666666666666668,
+          "wins": 34,
+          "ties": 101,
+          "losses": 15,
+          "queries": 150,
+          "bootstrap_p_value": 0.00019998000199980003,
+          "holm_p": 0.000999900009999
+        }
+      },
+      "consensus_rate": 0.78,
+      "disputed_queries": 33,
+      "updated_M5": 0.17333333333333334,
+      "updated_M2": 0.04,
+      "unchanged_M5": 0.32,
+      "unchanged_M2": 0.32,
+      "disputed_M6": 0.3155844155844155,
+      "disputed_M9": 0.24242424242424243,
+      "consensus_M6": 0.19658119658119658,
+      "mechanism": [
+        {
+          "tag": "seed303",
+          "private_ratio": 0,
+          "accuracy": 0.18,
+          "worlds": 1
+        },
+        {
+          "tag": "seed303",
+          "private_ratio": 25,
+          "accuracy": 0.19452380952380952,
+          "worlds": 28
+        },
+        {
+          "tag": "seed303",
+          "private_ratio": 50,
+          "accuracy": 0.22276190476190474,
+          "worlds": 70
+        },
+        {
+          "tag": "seed303",
+          "private_ratio": 75,
+          "accuracy": 0.23833333333333334,
+          "worlds": 28
+        },
+        {
+          "tag": "seed303",
+          "private_ratio": 100,
+          "accuracy": 0.24666666666666667,
+          "worlds": 1
+        }
+      ],
+      "gates": {
+        "G1_private_vs_public_old": "PASS",
+        "G2_replacement_vs_public_old": "PASS",
+        "G4_mechanism_headroom": "INCONCLUSIVE",
+        "G5_confounding_vs_M4_M7": "INCONCLUSIVE"
+      }
+    }
+  ],
+  "cross_seed": {
+    "n_seeds": 4,
+    "mean_private_gain_pp": 0.6875,
+    "mean_replacement_gain_pp": 0.3630952380952378,
+    "seeds_g1_pass": 1
+  },
+  "independent_seeds_completed": 4,
+  "phase1_audit_ok": true,
+  "phase1_private_gain_pp": 4.000000000000001,
+  "pac_recommendation": "若独立 seed 上 G1/G2 稳定且 G5 排除 mapping/data-volume 混杂，可考虑进入 Select-first PAC；否则继续规则适应对照或扩大独立验证，不自动启动 PAC/DP。",
+  "remaining_tasks": {
+    "tasks": [],
+    "skipped": []
+  },
+  "bootstrap": 10000,
+  "analysis_seconds": 15.949971766211092,
+  "pac_dp": false,
+  "test_split_opened": false,
+  "figure_notes": [
+    "figures_written"
+  ]
+}

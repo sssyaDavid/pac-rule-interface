@@ -1,0 +1,43 @@
+{
+  "round": 23,
+  "pilot": true,
+  "n_classes": 10,
+  "class_sample_seed": 42,
+  "queries": 100,
+  "teachers": 8,
+  "demos_per_teacher": 10,
+  "seed": 42,
+  "model": "/home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct",
+  "length_normalize": true,
+  "demo_selection": "balanced_random",
+  "run_bm25_extension": false,
+  "generation_control": true,
+  "settings": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "c_public_per_class": [
+    1,
+    2,
+    4
+  ],
+  "d_rule_fractions": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "worlds": "enumerate_balanced_half_private",
+  "primary_aggregation": "majority_voting",
+  "tie_break": "lowest_index",
+  "pac_dp": false,
+  "test_split_opened": false,
+  "smoke": false,
+  "output": "/home/sleep/tianyu/pac-rule-interface/outputs/banking77/round23",
+  "batch_size": 4,
+  "device": "cuda",
+  "bootstrap": 10000,
+  "mock_inference": false,
+  "config_fingerprint": "ed4436ad6c9835f90f6df57fc7156cad706fb5bb289f8f6505b7ba84e00eb6c2"
+}

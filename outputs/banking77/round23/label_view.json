@@ -1,0 +1,51 @@
+{
+  "seed": 49,
+  "names": [
+    "balance_not_updated_after_cheque_or_cash_deposit",
+    "beneficiary_not_allowed",
+    "card_payment_fee_charged",
+    "exchange_charge",
+    "pending_card_payment",
+    "request_refund",
+    "reverted_card_payment?",
+    "topping_up_by_card",
+    "verify_top_up",
+    "visa_or_mastercard"
+  ],
+  "codes": [
+    "CODE_09",
+    "CODE_03",
+    "CODE_05",
+    "CODE_01",
+    "CODE_02",
+    "CODE_00",
+    "CODE_07",
+    "CODE_04",
+    "CODE_06",
+    "CODE_08"
+  ],
+  "name_to_id": {
+    "balance_not_updated_after_cheque_or_cash_deposit": 0,
+    "beneficiary_not_allowed": 1,
+    "card_payment_fee_charged": 2,
+    "exchange_charge": 3,
+    "pending_card_payment": 4,
+    "request_refund": 5,
+    "reverted_card_payment?": 6,
+    "topping_up_by_card": 7,
+    "verify_top_up": 8,
+    "visa_or_mastercard": 9
+  },
+  "code_to_id": {
+    "CODE_09": 0,
+    "CODE_03": 1,
+    "CODE_05": 2,
+    "CODE_01": 3,
+    "CODE_02": 4,
+    "CODE_00": 5,
+    "CODE_07": 6,
+    "CODE_04": 7,
+    "CODE_06": 8,
+    "CODE_08": 9
+  }
+}

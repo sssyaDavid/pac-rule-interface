@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 19102.38978371583,
+  "peak_cuda_memory_bytes": 21414697472,
+  "smoke": false,
+  "device": "cuda",
+  "mock_inference": false,
+  "llama_generation_performed": true,
+  "analysis_seconds": 21.500415166839957,
+  "llama_generation_performed_by_analysis": false,
+  "worlds_evaluated_on_cpu": true
+}

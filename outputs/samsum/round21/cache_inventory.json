@@ -1,0 +1,97 @@
+[
+  {
+    "dataset": "SAMSum development used by Round 16",
+    "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement_study",
+    "queries": 64,
+    "query_indices": [
+      0,
+      63
+    ],
+    "split_status": "development (SAMSum test indices 0-63, already used for tuning)",
+    "private_teachers": 32,
+    "public_replacement_teachers": 32,
+    "candidates": 100,
+    "embedding_dimension": 384,
+    "schemas": [
+      [
+        32,
+        32,
+        100,
+        384
+      ]
+    ],
+    "text_cache_files": 128,
+    "embedding_cache_files": 256,
+    "worlds": 128,
+    "world_masks_persisted": false,
+    "world_masks_reconstructed_from_seed": 42,
+    "fixed_teacher_slots_across_queries": true,
+    "references_available": true,
+    "group_ids_available": false,
+    "candidate_anchor": "candidate 0 is the first sampled public-few-shot candidate; the cache does not contain zero-shot inside this pool"
+  },
+  {
+    "dataset": "DialogSum validation used by Round 20",
+    "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_dialogsum_g1",
+    "queries": 100,
+    "split_status": "development (validation); final test remains unopened",
+    "private_teachers": 32,
+    "public_replacement_teachers": 32,
+    "candidates": 100,
+    "embedding_dimension": 384,
+    "text_cache_files": 100,
+    "worlds": 512,
+    "world_masks_persisted": true,
+    "world_masks_source": "manifest.json",
+    "private_slots_per_world_min": 7,
+    "private_slots_per_world_max": 25,
+    "exactly_half_private_worlds": 46,
+    "fixed_teacher_groups_across_queries": true,
+    "references_available": true,
+    "group_ids_available": true,
+    "manifest_fingerprint": "012891a0a7f4f38d4b5f921d30f98e76b499bf20ddce588d015cf2f2f157c314",
+    "candidate_anchor": "candidate 0 is the greedy public-few-shot candidate"
+  },
+  {
+    "dataset": "SAMSum Round 17 consolidated development cache",
+    "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/replacement_eval.npz",
+    "used_by_round21": false,
+    "reason": "The Round 16 per-query text and MiniLM caches contain the same 64-query material and are required for text-based aggregation.",
+    "arrays": {
+      "masks": [128, 32],
+      "private": [64, 32, 384],
+      "replacement": [64, 32, 384],
+      "candidates": [64, 100, 384],
+      "rouge": [64, 100, 3]
+    },
+    "sha256": "68b355534535dabaa2aef6d9c7da9e1b21c33979d68b9c16c8feb18258719c58",
+    "world_masks_persisted": true,
+    "provenance_limitation": "The NPZ has no query/group IDs, model or encoder identity, source-data hash, references, or generation configuration."
+  },
+  {
+    "dataset": "SAMSum Round 18/19 sampled test artifacts",
+    "sources": [
+      "/home/sleep/tianyu/DP-ICL/outputs/samsum_table4_llama31_8b",
+      "/home/sleep/tianyu/DP-ICL/outputs/samsum_ksa_table4_llama31_8b"
+    ],
+    "used_by_round21": false,
+    "reason": "Final-test artifacts already used in Rounds 18/19; teacher groups are query-specific and persistent group IDs are absent.",
+    "queries": 100
+  },
+  {
+    "dataset": "SAMSum anchored holdout artifact",
+    "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_llama8b/anchored_holdout64",
+    "used_by_round21": false,
+    "reason": "Frozen holdout/final-test artifact; excluded from development."
+  },
+  {
+    "dataset": "Incomplete calibration and opaque generation caches",
+    "sources": [
+      "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/public_calibration_parts/0000.partial.npz",
+      "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/public_calibration_smoke.npz",
+      "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/public_generation_cache"
+    ],
+    "used_by_round21": false,
+    "reason": "Partial, smoke-only, or not self-describing evaluation data."
+  }
+]

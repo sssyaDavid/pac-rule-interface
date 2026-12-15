@@ -1,0 +1,57 @@
+{
+  "rate_per_min_assumed": 2.5127746079665094,
+  "gpu_budget_hours": 9.5,
+  "gpu_budget_minutes": 570.0,
+  "phases": [
+    {
+      "name": "m3_extras",
+      "records": 100,
+      "weight": 0.35
+    },
+    {
+      "name": "independent:seed101",
+      "records": 150,
+      "weight": 1.15
+    },
+    {
+      "name": "independent:seed202",
+      "records": 150,
+      "weight": 1.15
+    },
+    {
+      "name": "independent:seed303",
+      "records": 150,
+      "weight": 1.15
+    },
+    {
+      "name": "optional_rule_025",
+      "records": 80,
+      "weight": 1.15,
+      "seed": "seed101"
+    }
+  ],
+  "skipped": [],
+  "usable_seed_pairs": [
+    {
+      "shard_seed": 101,
+      "mapping_seed": 1001,
+      "name": "seed101",
+      "queries": 150
+    },
+    {
+      "shard_seed": 202,
+      "mapping_seed": 2002,
+      "name": "seed202",
+      "queries": 150
+    },
+    {
+      "shard_seed": 303,
+      "mapping_seed": 3003,
+      "name": "seed303",
+      "queries": 150
+    }
+  ],
+  "estimated_gpu_hours": 4.274822991529462,
+  "estimated_record_equivalents": 644.5,
+  "remaining_tasks": []
+}

@@ -1,0 +1,22 @@
+{
+  "wall_seconds": 9122.43839418795,
+  "generation_seconds": 8767.587362753227,
+  "embedding_seconds": 270.0585421100259,
+  "bertscore_seconds": 75.29879615269601,
+  "peak_gpu_memory_bytes": 22746920448,
+  "gpu": {
+    "cuda_available": true,
+    "device_name": "NVIDIA RTX 6000 Ada Generation",
+    "max_memory_allocated_bytes": 22746920448,
+    "max_memory_reserved_bytes": 38069600256,
+    "memory_allocated_bytes": 90861056
+  },
+  "queries": 32,
+  "settings": [
+    "A",
+    "B",
+    "C"
+  ],
+  "smoke": false,
+  "candidates": 100
+}

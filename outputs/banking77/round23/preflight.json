@@ -1,0 +1,11 @@
+{
+  "python": "/home/sleep/miniforge3/envs/tianyu/bin/python",
+  "model_path": "/home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct",
+  "model_exists": true,
+  "output": "/home/sleep/tianyu/pac-rule-interface/outputs/banking77/round23",
+  "test_split_opened": false,
+  "cuda_available": true,
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "gpu_memory_allocated": 0,
+  "test_split_rejected": true
+}

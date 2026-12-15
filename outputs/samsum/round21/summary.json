@@ -1,0 +1,221 @@
+{
+  "round": 21,
+  "objective": "Determine whether private demonstrations contain useful information that current noiseless aggregation fails to exploit.",
+  "bootstrap": {
+    "samples": 10000,
+    "unit": "query after averaging over worlds",
+    "confidence_interval": 0.95,
+    "seed": 21073,
+    "multiple_comparison": "Holm-adjusted bootstrap sign p-values for matched private-public comparisons; best-method comparisons remain exploratory."
+  },
+  "datasets": {
+    "dialogsum_dev": {
+      "best_public": {
+        "dataset": "dialogsum_dev",
+        "pool_size": 100,
+        "method": "public_rougeL_mbr",
+        "group": "A",
+        "uses_reference_for_selection": false,
+        "rouge1": 34.253573625718865,
+        "rouge2": 13.206881900048446,
+        "rougeL": 27.045426775079182,
+        "bertscore": 67.9694432914257,
+        "selection_confidence": 0.04998577233158054,
+        "top1_top2_margin": 0.017074632537551225
+      },
+      "best_private": {
+        "dataset": "dialogsum_dev",
+        "pool_size": 100,
+        "method": "private_majority_voting",
+        "group": "B",
+        "uses_reference_for_selection": false,
+        "rouge1": 34.35079870889419,
+        "rouge2": 12.659158843730761,
+        "rougeL": 26.749668728004764,
+        "bertscore": 68.53312715888023,
+        "selection_confidence": 0.3681439089118657,
+        "top1_top2_margin": 3.82
+      },
+      "best_replacement_world": {
+        "dataset": "dialogsum_dev",
+        "pool_size": 100,
+        "method": "replacement_rougeL_mbr",
+        "group": "C",
+        "uses_reference_for_selection": false,
+        "rouge1": 34.11862880190285,
+        "rouge2": 12.959538753387546,
+        "rougeL": 26.971797790706106,
+        "bertscore": 67.91661513398867,
+        "selection_confidence": 0.051752410782501104,
+        "top1_top2_margin": 0.37681895881891253
+      },
+      "candidate_oracle": {
+        "dataset": "dialogsum_dev",
+        "pool_size": 100,
+        "method": "candidate_oracle",
+        "group": "D",
+        "uses_reference_for_selection": true,
+        "rouge1": 43.05193587742241,
+        "rouge2": 20.72546616589278,
+        "rougeL": 37.808919264182244,
+        "bertscore": 71.47946774959564,
+        "selection_confidence": 1.0,
+        "top1_top2_margin": 1.0
+      },
+      "oracle_regret_after_best_method": 10.763492489103061,
+      "best_private_matched_comparison": {
+        "dataset": "dialogsum_dev",
+        "pool_size": 100,
+        "comparison_family": "matched_private_public",
+        "method": "private_majority_voting",
+        "baseline": "public_majority_voting",
+        "mean_difference": 0.13042754897470932,
+        "ci_low": -1.2422760920777833,
+        "ci_high": 1.5294353420212212,
+        "wins": 45,
+        "ties": 6,
+        "losses": 49,
+        "queries": 100,
+        "bootstrap_p_value": 0.8627137286271372,
+        "exploratory": true,
+        "holm_adjusted_p_value": 1.0
+      },
+      "decision_case": "B"
+    },
+    "samsum_dev": {
+      "best_public": {
+        "dataset": "samsum_dev",
+        "pool_size": 100,
+        "method": "public_bertscore_mbr",
+        "group": "A",
+        "uses_reference_for_selection": false,
+        "rouge1": 45.59389078790503,
+        "rouge2": 19.02668991017658,
+        "rougeL": 35.82953389896463,
+        "bertscore": 72.38913057371974,
+        "selection_confidence": 0.020833139103504605,
+        "top1_top2_margin": 0.006077115831431001
+      },
+      "best_private": {
+        "dataset": "samsum_dev",
+        "pool_size": 100,
+        "method": "private_bertscore_mbr",
+        "group": "B",
+        "uses_reference_for_selection": false,
+        "rouge1": 45.996017395527396,
+        "rouge2": 18.33754052946425,
+        "rougeL": 35.082027877921035,
+        "bertscore": 72.15434601530433,
+        "selection_confidence": 0.023547583230484358,
+        "top1_top2_margin": 0.006957762485399144
+      },
+      "best_replacement_world": {
+        "dataset": "samsum_dev",
+        "pool_size": 100,
+        "method": "replacement_bertscore_mbr",
+        "group": "C",
+        "uses_reference_for_selection": false,
+        "rouge1": 45.48064601988546,
+        "rouge2": 18.404133743990243,
+        "rougeL": 35.47705052091378,
+        "bertscore": 72.25385835408815,
+        "selection_confidence": 0.02136069100035912,
+        "top1_top2_margin": 0.20212922954215173
+      },
+      "candidate_oracle": {
+        "dataset": "samsum_dev",
+        "pool_size": 100,
+        "method": "candidate_oracle",
+        "group": "D",
+        "uses_reference_for_selection": true,
+        "rouge1": 58.84925114148523,
+        "rouge2": 32.87681080199517,
+        "rougeL": 53.57629020688299,
+        "bertscore": 77.10193344391882,
+        "selection_confidence": 1.0,
+        "top1_top2_margin": 1.0
+      },
+      "oracle_regret_after_best_method": 17.74675630791836,
+      "best_private_matched_comparison": {
+        "dataset": "samsum_dev",
+        "pool_size": 100,
+        "comparison_family": "matched_private_public",
+        "method": "private_bertscore_mbr",
+        "baseline": "public_bertscore_mbr",
+        "mean_difference": -0.7475060210435954,
+        "ci_low": -2.132003340167952,
+        "ci_high": 0.6073524075796417,
+        "wins": 9,
+        "ties": 38,
+        "losses": 17,
+        "queries": 64,
+        "bootstrap_p_value": 0.27177282271772824,
+        "exploratory": true,
+        "holm_adjusted_p_value": 1.0
+      },
+      "decision_case": "B"
+    }
+  },
+  "cache_inventory": [
+    {
+      "dataset": "SAMSum development used by Round 16",
+      "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement_study",
+      "queries": 64,
+      "query_indices": [
+        0,
+        63
+      ],
+      "split_status": "development (SAMSum test indices 0-63, already used for tuning)",
+      "private_teachers": 32,
+      "public_replacement_teachers": 32,
+      "candidates": 100,
+      "embedding_dimension": 384,
+      "schemas": [
+        [
+          32,
+          32,
+          100,
+          384
+        ]
+      ],
+      "text_cache_files": 128,
+      "embedding_cache_files": 256,
+      "worlds": 128,
+      "world_masks_persisted": false,
+      "world_masks_reconstructed_from_seed": 42,
+      "fixed_teacher_slots_across_queries": true,
+      "references_available": true,
+      "group_ids_available": false,
+      "candidate_anchor": "candidate 0 is the first sampled public-few-shot candidate; the cache does not contain zero-shot inside this pool"
+    },
+    {
+      "dataset": "DialogSum validation used by Round 20",
+      "source": "/home/sleep/tianyu/DP-ICL/outputs/esa_dialogsum_g1",
+      "queries": 100,
+      "split_status": "development (validation); final test remains unopened",
+      "private_teachers": 32,
+      "public_replacement_teachers": 32,
+      "candidates": 100,
+      "embedding_dimension": 384,
+      "text_cache_files": 100,
+      "worlds": 512,
+      "world_masks_persisted": true,
+      "world_masks_source": "manifest.json",
+      "private_slots_per_world_min": 7,
+      "private_slots_per_world_max": 25,
+      "exactly_half_private_worlds": 46,
+      "fixed_teacher_groups_across_queries": true,
+      "references_available": true,
+      "group_ids_available": true,
+      "manifest_fingerprint": "012891a0a7f4f38d4b5f921d30f98e76b499bf20ddce588d015cf2f2f157c314",
+      "candidate_anchor": "candidate 0 is the greedy public-few-shot candidate"
+    }
+  ],
+  "limitations": [
+    "Round 16 SAMSum candidate pool does not include zero-shot as candidate 0; nested pools preserve its first sampled public-few-shot candidate.",
+    "Round 20 DialogSum public pool preserves the greedy public-few-shot candidate, not plain zero-shot.",
+    "Round 20 worlds have balanced column marginals but not balanced rows: private slots range from 7 to 25 and only 46/512 worlds are exactly half private.",
+    "BERTScore uses the local all-MiniLM-L6-v2 model with six layers and no baseline rescaling.",
+    "All method and temperature comparisons are development-only and exploratory."
+  ]
+}

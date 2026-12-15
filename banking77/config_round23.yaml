@@ -1,0 +1,30 @@
+round: 23
+pilot: true
+n_classes: 10
+class_sample_seed: 42
+queries: 100
+teachers: 8
+demos_per_teacher: 10
+seed: 42
+bootstrap: 10000
+model: /home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct
+device: cuda
+batch_size: 4
+max_input_tokens: 4096
+max_new_tokens: 16
+length_normalize: true
+demo_selection: balanced_random
+run_bm25_extension: false
+generation_control: true
+settings: [A, B, C, D]
+c_public_per_class: [1, 2, 4]
+d_rule_fractions: [0.10, 0.25, 0.50]
+worlds: enumerate_balanced_half_private
+primary_aggregation: majority_voting
+tie_break: lowest_index
+pac_dp: false
+test_split_opened: false
+output: outputs/banking77/round23
+smoke:
+  queries: 4
+  teachers: 4

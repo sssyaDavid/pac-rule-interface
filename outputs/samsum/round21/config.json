@@ -1,0 +1,27 @@
+{
+  "samsum_cache": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement_study",
+  "dialogsum_cache": "/home/sleep/tianyu/DP-ICL/outputs/esa_dialogsum_g1",
+  "encoder": "/home/sleep/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "encoder_device": "cpu",
+  "bertscore_device": "cuda",
+  "bertscore_model": "/home/sleep/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "bertscore_layers": 6,
+  "bertscore_batch": 128,
+  "pool_sizes": [
+    10,
+    25,
+    50,
+    100
+  ],
+  "soft_voting_temperatures": [
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "bootstrap": 10000,
+  "seed": 21073,
+  "final_test_used": false,
+  "llama_generation_performed": false
+}

@@ -1,0 +1,44 @@
+{
+  "round": 24,
+  "pilot": true,
+  "n_classes": 10,
+  "class_sample_seed": 42,
+  "rule_fraction": 0.5,
+  "teachers": 8,
+  "demos_per_teacher": 10,
+  "independent_queries": 150,
+  "model": "/home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct",
+  "device": "cuda",
+  "batch_size": 4,
+  "smoke": false,
+  "mock_inference": false,
+  "round23_output": "/home/sleep/tianyu/pac-rule-interface/outputs/banking77/round23",
+  "pac_dp": false,
+  "test_split_opened": false,
+  "usable_seed_pairs": [
+    {
+      "shard_seed": 101,
+      "mapping_seed": 1001,
+      "name": "seed101",
+      "queries": 150
+    },
+    {
+      "shard_seed": 202,
+      "mapping_seed": 2002,
+      "name": "seed202",
+      "queries": 150
+    },
+    {
+      "shard_seed": 303,
+      "mapping_seed": 3003,
+      "name": "seed303",
+      "queries": 150
+    }
+  ],
+  "budget": {
+    "target_hours": 10,
+    "max_hours": 11,
+    "estimated_gpu_hours": 4.274822991529462
+  },
+  "config_fingerprint": "7670318233d1a6f27ab62efaec496300ed37d82a097131e8453103deac921f23"
+}

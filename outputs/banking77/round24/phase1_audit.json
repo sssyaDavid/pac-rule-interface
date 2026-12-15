@@ -1,0 +1,246 @@
+{
+  "round23": "/home/sleep/tianyu/pac-rule-interface/outputs/banking77/round23",
+  "fingerprint_expected": "ed4436ad6c9835f90f6df57fc7156cad706fb5bb289f8f6505b7ba84e00eb6c2",
+  "checks": {
+    "config_fingerprint": "ed4436ad6c9835f90f6df57fc7156cad706fb5bb289f8f6505b7ba84e00eb6c2",
+    "progress_fingerprint": "ed4436ad6c9835f90f6df57fc7156cad706fb5bb289f8f6505b7ba84e00eb6c2",
+    "fingerprint_match": true,
+    "label_tokenization_present": true,
+    "tokenization_natural_labels": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "beneficiary_not_allowed",
+      "card_payment_fee_charged",
+      "exchange_charge",
+      "pending_card_payment",
+      "request_refund",
+      "reverted_card_payment?",
+      "topping_up_by_card",
+      "verify_top_up",
+      "visa_or_mastercard"
+    ],
+    "tokenization_length_normalize": true,
+    "setting_dirs": [
+      "A_natural",
+      "B_opaque",
+      "C_public_1",
+      "C_public_2",
+      "C_public_4",
+      "D_rule_0.1",
+      "D_rule_0.25",
+      "D_rule_0.5"
+    ],
+    "expected_setting_dirs": [
+      "A_natural",
+      "B_opaque",
+      "C_public_1",
+      "C_public_2",
+      "C_public_4",
+      "D_rule_0.1",
+      "D_rule_0.25",
+      "D_rule_0.5"
+    ],
+    "records_per_setting": {
+      "A_natural": 100,
+      "B_opaque": 100,
+      "C_public_1": 100,
+      "C_public_2": 100,
+      "C_public_4": 100,
+      "D_rule_0.1": 100,
+      "D_rule_0.25": 100,
+      "D_rule_0.5": 100
+    },
+    "total_records": 800,
+    "compute_unit": "800 cached query-setting records = 8 jobs x 100 development queries. Each Setting D record stores public/private teachers plus D1/D5/D6/D7.",
+    "unique_fingerprints_in_caches": [
+      "ed4436ad6c9835f90f6df57fc7156cad706fb5bb289f8f6505b7ba84e00eb6c2"
+    ],
+    "shared_query_ids_across_settings": true,
+    "cross_setting_directory_isolation": true,
+    "d_rule_0.5_records": 100,
+    "worlds_50": 70,
+    "worlds_not_resampled_to_128": true,
+    "stored_worlds_50": 70,
+    "remap_matches_seed42": true,
+    "gold_remap_correct": true,
+    "teacher_ids_complete": true,
+    "public_private_demo_overlap_free": true,
+    "d1_equals_zero_shot": true,
+    "d6_equals_public_fewshot_then_map": true,
+    "membership_does_not_change_gold": true,
+    "tie_break_default": "lowest_index",
+    "tie_break_sensitive_queries": 9,
+    "dataset_fingerprint": {
+      "train_filtered": "bbf63c4fb3e3bd6df4d74f01303b989837b1a568160a53fee8504a6efc48f4fe",
+      "queries": "118fda0afa9f5d0c0a5e1423ec4a74a983dc63f26bdebc8ff30a93c253c41025",
+      "public_pool": "111844a4f7914b0b0d6335355d8616f9243c6f02c28bb320723a0978cdd551b7",
+      "private_pool": "3ac013523e98162c3923766096439d23d28e0a536eb6e4cabc2e3e8e787c029e"
+    },
+    "manifest_test_split_opened": false,
+    "query_count": 100,
+    "shard_size": 81,
+    "query_leakage_ok": true,
+    "record_level_privacy_claimed": false
+  },
+  "errors": [],
+  "warnings": [],
+  "test_split_opened": false,
+  "pac_dp": false,
+  "record_level_privacy_claimed": false,
+  "setting_d_note": "Setting D is a synthetic controlled business-rule adaptation experiment.",
+  "recomputed_d_rule_0.5": {
+    "setting": "D",
+    "variant": "rule_0.5",
+    "queries": 100,
+    "public_majority_acc": 0.21,
+    "private_majority_acc": 0.25,
+    "replacement50_acc": 0.23557142857142857,
+    "private_gain": {
+      "mean_difference_pp": 4.0,
+      "ci_low_pp": 1.0,
+      "ci_high_pp": 8.0,
+      "wins": 4,
+      "ties": 96,
+      "losses": 0,
+      "queries": 100,
+      "bootstrap_p_value": 0.023797620237976203
+    },
+    "replacement_gain": {
+      "mean_difference_pp": 2.557142857142857,
+      "ci_low_pp": 0.37142857142857144,
+      "ci_high_pp": 5.242857142857142,
+      "wins": 6,
+      "ties": 93,
+      "losses": 1,
+      "queries": 100,
+      "bootstrap_p_value": 0.0131986801319868
+    },
+    "consensus_rate": 0.79,
+    "disputed_queries": 21,
+    "source": "recomputed from Round 23 D_rule_0.5 caches; Round 23 outputs left unchanged"
+  },
+  "diagnostics": {
+    "queries": 100,
+    "public_majority_acc": 0.21,
+    "private_majority_acc": 0.25,
+    "private_gain_pp": 4.000000000000001,
+    "updated_class_ids_eval": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "unchanged_class_ids_eval": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "updated_private_acc": 0.0,
+    "updated_public_acc": 0.0,
+    "unchanged_private_acc": 0.5,
+    "unchanged_public_acc": 0.42,
+    "updated_support": 50,
+    "unchanged_support": 50,
+    "public_incorrect_private_correct": 4,
+    "public_correct_private_incorrect": 0,
+    "correction_rate": 0.04,
+    "regression_rate": 0.0,
+    "consensus_rate": 0.79,
+    "disputed_queries": 21,
+    "consensus_private_acc": 0.25316455696202533,
+    "consensus_public_acc": 0.25316455696202533,
+    "disputed_private_acc": 0.23809523809523808,
+    "disputed_public_acc": 0.047619047619047616,
+    "mean_private_margin": 5.87,
+    "mean_public_margin": 6.08,
+    "mean_private_entropy": 1.9237748749950796,
+    "high_tie_private_acc": 0.26,
+    "high_tie_public_acc": 0.25,
+    "high_tie_gain_pp": 1.0000000000000009,
+    "per_class": {
+      "0": {
+        "private_acc": 1.0,
+        "public_acc": 1.0,
+        "support": 10,
+        "updated": false,
+        "gain_pp": 0.0
+      },
+      "1": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": false,
+        "gain_pp": 0.0
+      },
+      "2": {
+        "private_acc": 0.9,
+        "public_acc": 0.8,
+        "support": 10,
+        "updated": false,
+        "gain_pp": 9.999999999999998
+      },
+      "3": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": false,
+        "gain_pp": 0.0
+      },
+      "4": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": true,
+        "gain_pp": 0.0
+      },
+      "5": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": true,
+        "gain_pp": 0.0
+      },
+      "6": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": true,
+        "gain_pp": 0.0
+      },
+      "7": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": true,
+        "gain_pp": 0.0
+      },
+      "8": {
+        "private_acc": 0.0,
+        "public_acc": 0.0,
+        "support": 10,
+        "updated": true,
+        "gain_pp": 0.0
+      },
+      "9": {
+        "private_acc": 0.6,
+        "public_acc": 0.3,
+        "support": 10,
+        "updated": false,
+        "gain_pp": 30.0
+      }
+    },
+    "why_four_pp": "A 50% synthetic rule update remaps 5 of 10 classes, so a naive expectation is a large accuracy jump on updated labels. In the Round 23 D_rule_0.5 cache, updated-class private accuracy is 0.0% and public accuracy is 0.0% (gain +0.00 pp). Unchanged-class private/public accuracies are 50.0% / 42.0% (gain +8.00 pp). The observed +4.00 pp private gain is therefore concentrated on a handful of query-level corrections (4 public-wrong/private-right, 0 regressions) rather than successful adaptation of the remapped classes. Absolute accuracy stays low because old-rule public teachers and even updated-rule private teachers often fail to emit the remapped gold label. Tie-break sensitivity is 9 queries; high-index tie private gain is +1.00 pp.",
+    "updated_gain_pp": 0.0,
+    "unchanged_gain_pp": 8.000000000000002
+  },
+  "ok": true,
+  "worlds_all_ratios": {
+    "0": 1,
+    "25": 28,
+    "50": 70,
+    "75": 28,
+    "100": 1
+  }
+}

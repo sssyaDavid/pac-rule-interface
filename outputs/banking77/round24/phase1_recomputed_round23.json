@@ -1,0 +1,31 @@
+{
+  "setting": "D",
+  "variant": "rule_0.5",
+  "queries": 100,
+  "public_majority_acc": 0.21,
+  "private_majority_acc": 0.25,
+  "replacement50_acc": 0.23557142857142857,
+  "private_gain": {
+    "mean_difference_pp": 4.0,
+    "ci_low_pp": 1.0,
+    "ci_high_pp": 8.0,
+    "wins": 4,
+    "ties": 96,
+    "losses": 0,
+    "queries": 100,
+    "bootstrap_p_value": 0.023797620237976203
+  },
+  "replacement_gain": {
+    "mean_difference_pp": 2.557142857142857,
+    "ci_low_pp": 0.37142857142857144,
+    "ci_high_pp": 5.242857142857142,
+    "wins": 6,
+    "ties": 93,
+    "losses": 1,
+    "queries": 100,
+    "bootstrap_p_value": 0.0131986801319868
+  },
+  "consensus_rate": 0.79,
+  "disputed_queries": 21,
+  "source": "recomputed from Round 23 D_rule_0.5 caches; Round 23 outputs left unchanged"
+}

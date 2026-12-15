@@ -1,0 +1,62 @@
+{
+  "round": 22,
+  "model": "/home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct",
+  "encoder": "/home/sleep/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "encoder_device": "cpu",
+  "bertscore_device": "cuda",
+  "bertscore_layers": 6,
+  "bertscore_batch": 128,
+  "samsum_train": "/home/sleep/tianyu/DP-ICL/data/samsum/train.jsonl",
+  "samsum_dev": "/home/sleep/tianyu/DP-ICL/data/samsum/test.jsonl",
+  "dialogsum_dataset": "knkarthick/dialogsum",
+  "dialogsum_splits_opened": [
+    "train",
+    "validation"
+  ],
+  "dialogsum_test_opened": false,
+  "samsum_dev_indices": [
+    0,
+    31
+  ],
+  "queries": 32,
+  "teachers": 8,
+  "shard_size": 64,
+  "shots": 4,
+  "candidates": 100,
+  "seed": 42,
+  "bootstrap": 10000,
+  "settings": [
+    "A",
+    "B",
+    "C"
+  ],
+  "retrieval_methods": [
+    "random",
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "aggregations": [
+    "mean_embedding",
+    "majority_voting",
+    "bertscore_mbr"
+  ],
+  "primary_comparison": {
+    "retrieval": "dense",
+    "aggregation": "majority_voting",
+    "left": "private_dense_majority_voting",
+    "right": "public_dense_majority_voting"
+  },
+  "generation_deterministic_teachers": true,
+  "candidate_pool": "1 greedy + 99 sampled public few-shot",
+  "smoke": false,
+  "smoke_keeps_full_candidate_pool": true,
+  "pac_dp": false,
+  "final_test_used": false,
+  "batch": 8,
+  "max_input_tokens": 4096,
+  "max_new_tokens": 96,
+  "fixed_shards_across_queries": true,
+  "retrieval_within_shard_only": true,
+  "reference_used_in_retrieval": false
+}

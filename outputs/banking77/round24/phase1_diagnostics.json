@@ -1,0 +1,117 @@
+{
+  "queries": 100,
+  "public_majority_acc": 0.21,
+  "private_majority_acc": 0.25,
+  "private_gain_pp": 4.000000000000001,
+  "updated_class_ids_eval": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "unchanged_class_ids_eval": [
+    0,
+    1,
+    2,
+    3,
+    9
+  ],
+  "updated_private_acc": 0.0,
+  "updated_public_acc": 0.0,
+  "unchanged_private_acc": 0.5,
+  "unchanged_public_acc": 0.42,
+  "updated_support": 50,
+  "unchanged_support": 50,
+  "public_incorrect_private_correct": 4,
+  "public_correct_private_incorrect": 0,
+  "correction_rate": 0.04,
+  "regression_rate": 0.0,
+  "consensus_rate": 0.79,
+  "disputed_queries": 21,
+  "consensus_private_acc": 0.25316455696202533,
+  "consensus_public_acc": 0.25316455696202533,
+  "disputed_private_acc": 0.23809523809523808,
+  "disputed_public_acc": 0.047619047619047616,
+  "mean_private_margin": 5.87,
+  "mean_public_margin": 6.08,
+  "mean_private_entropy": 1.9237748749950796,
+  "high_tie_private_acc": 0.26,
+  "high_tie_public_acc": 0.25,
+  "high_tie_gain_pp": 1.0000000000000009,
+  "per_class": {
+    "0": {
+      "private_acc": 1.0,
+      "public_acc": 1.0,
+      "support": 10,
+      "updated": false,
+      "gain_pp": 0.0
+    },
+    "1": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": false,
+      "gain_pp": 0.0
+    },
+    "2": {
+      "private_acc": 0.9,
+      "public_acc": 0.8,
+      "support": 10,
+      "updated": false,
+      "gain_pp": 9.999999999999998
+    },
+    "3": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": false,
+      "gain_pp": 0.0
+    },
+    "4": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": true,
+      "gain_pp": 0.0
+    },
+    "5": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": true,
+      "gain_pp": 0.0
+    },
+    "6": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": true,
+      "gain_pp": 0.0
+    },
+    "7": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": true,
+      "gain_pp": 0.0
+    },
+    "8": {
+      "private_acc": 0.0,
+      "public_acc": 0.0,
+      "support": 10,
+      "updated": true,
+      "gain_pp": 0.0
+    },
+    "9": {
+      "private_acc": 0.6,
+      "public_acc": 0.3,
+      "support": 10,
+      "updated": false,
+      "gain_pp": 30.0
+    }
+  },
+  "why_four_pp": "A 50% synthetic rule update remaps 5 of 10 classes, so a naive expectation is a large accuracy jump on updated labels. In the Round 23 D_rule_0.5 cache, updated-class private accuracy is 0.0% and public accuracy is 0.0% (gain +0.00 pp). Unchanged-class private/public accuracies are 50.0% / 42.0% (gain +8.00 pp). The observed +4.00 pp private gain is therefore concentrated on a handful of query-level corrections (4 public-wrong/private-right, 0 regressions) rather than successful adaptation of the remapped classes. Absolute accuracy stays low because old-rule public teachers and even updated-rule private teachers often fail to emit the remapped gold label. Tie-break sensitivity is 9 queries; high-index tie private gain is +1.00 pp.",
+  "updated_gain_pp": 0.0,
+  "unchanged_gain_pp": 8.000000000000002
+}

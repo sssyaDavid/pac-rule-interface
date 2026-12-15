@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 10511.483519223519,
+  "elapsed_hours": 2.919856533117644,
+  "peak_cuda_memory_bytes": 18877143552,
+  "smoke": false,
+  "device": "cuda",
+  "mock_inference": false,
+  "wall_start_ts": 1797267832.6749282,
+  "wall_end_ts": 1797278344.1584544
+}
