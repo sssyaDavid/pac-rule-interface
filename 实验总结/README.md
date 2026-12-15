@@ -50,3 +50,5 @@
 第 21 轮在第 16 和第 20 轮的固定组开发缓存上比较 mean embedding、投票、soft voting、Borda、RRF、teacher-output MBR 和置信度加权。SAMSum 最佳私有 BERTScore MBR 相对匹配公开方法是 −0.75 ROUGE-L，区间 [−2.13, +0.61]；DialogSum 最佳私有多数投票相对匹配公开方法是 +0.13，区间 [−1.24, +1.53]。两边都没有 private-specific gain。K 从 10 增到 100 时，oracle 上升而实际选择基本不动，regret 明显增大，主要瓶颈是候选排序和 teacher signal quality。下一轮先做身份固定的 shard 内 retrieval utility gate，不接 PAC/DP。
 
 第 22 轮把每个 teacher 固定为互斥的 64 条训练 shard，在 shard 内用 Random/BM25/Dense/Hybrid 检索 4 条示范。预先登记的 Dense+多数投票：同域 SAMSum 私有减公开 −0.78 [−4.22, +2.13]，DialogSum→SAMSum −2.00 [−4.86, +0.67]，SAMSum→DialogSum −1.61 [−4.64, +1.17]，三关全失败。Dense 提高了检索 cosine，却常降低 teacher ROUGE；检索相似度与 teacher 质量相关为 −0.55。50% replacement world 也没有保留私有收益。因此仍不进入 Select-first PAC；下一轮应换更依赖私有示范的任务，或直接优化“有用示范”而不是对话近邻检索。
+
+第 24 轮在 BANKING77 十分类的合成业务规则更新任务中，复核第 23 轮的私有示范收益。规则更新比例固定为 50% 时，原实验的全私有准确率比公开基线高 4.00 个百分点，半数替换后高 2.56 个百分点。三个独立种子各测 150 题，全私有收益分别为 −2.67、0.00 和 +6.67 个百分点，平均 +1.33 个百分点。半数替换后平均收益为 +0.79 个百分点。只有种子 303 同时通过 G1 和 G2，G5 在所有设置下均无定论。现有结果不足以确认收益能跨种子复现，下一步先扩大独立验证并控制规则映射和示范数量，暂不进入 Select-first PAC 或 DP 对比。
