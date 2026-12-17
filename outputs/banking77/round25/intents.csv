@@ -1,0 +1,11 @@
+intent,name
+0,balance_not_updated_after_cheque_or_cash_deposit
+1,beneficiary_not_allowed
+2,card_payment_fee_charged
+3,exchange_charge
+4,pending_card_payment
+5,request_refund
+6,reverted_card_payment?
+7,topping_up_by_card
+8,verify_top_up
+9,visa_or_mastercard

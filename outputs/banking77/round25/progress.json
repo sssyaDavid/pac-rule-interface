@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "predictions": 246,
+  "gpu_seconds": 732.9647707939148,
+  "oom": 0,
+  "prompts": 62583,
+  "batch": 48,
+  "peak_bytes": 19731352576,
+  "fingerprint": "d9348410ad010983dac6a3bb44b9399468a85984c432b00ee49e2e60fbcbed22",
+  "elapsed_seconds": 738.6436414718628,
+  "historical_rescore_seconds": 254.3242220878601,
+  "analysis_seconds": 4.1008360385894775,
+  "total_inference_seconds": 987.2889928817749
+}

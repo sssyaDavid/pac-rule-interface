@@ -1,0 +1,17 @@
+model: /home/sleep/Fzshuo/models/Llama-3.1-8B-Instruct
+class_seed: 42
+split_seed: 25042
+mapping_seeds: [1001, 2002, 3003, 4004, 5005]
+shard_seeds: [101, 202, 303]
+queries_per_class: {dev: 15, validation: 10}
+teachers: 8
+sizes: [10, 20, 40]
+update_fraction: 0.5
+primary: {setting: B, size: 10, method: majority, ratio: 0.5}
+ratios: [0, 0.25, 0.5, 0.75, 1]
+bootstrap: 10000
+bootstrap_seed: 25001
+batch: 48
+max_hours: 11
+pac_dp: false
+official_test: CLOSED
