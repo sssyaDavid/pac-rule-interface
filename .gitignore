@@ -1,0 +1,8 @@
+
+# Round 27: local-only dependencies, official archives, and large caches
+.deps/
+.deps_official/
+data_external/
+outputs/samsum/round27*/text_cache/
+outputs/samsum/round27*/arrays/
+__pycache__/

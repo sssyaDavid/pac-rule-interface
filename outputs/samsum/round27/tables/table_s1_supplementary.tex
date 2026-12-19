@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Table S1: diagnostics and supplementary controls; last three columns use the Round 17 stemmed ROUGE setting.}
+\begin{tabular}{lllllll}
+\toprule
+Method & R-1 & R-2 & R-L & R-1 (stemmed) & R-2 (stemmed) & R-L (stemmed) \\
+\midrule
+Public centroid (diagnostic) & 36.18 & 13.83 & 28.24 & 37.91 & 14.67 & 29.27 \\
+Zero-shot, mean of 100 pool candidates & 35.73 & 12.64 & 27.08 & 37.30 & 13.32 & 28.06 \\
+Direct 4-shot (PAC protocol teachers) & 39.09 & 16.32 & 30.67 & 40.62 & 17.05 & 31.66 \\
+Non-private ESA (replacement worlds) & 38.81 $\pm$ 0.14 & 15.58 $\pm$ 0.15 & 29.77 $\pm$ 0.15 & 40.32 $\pm$ 0.13 & 16.25 $\pm$ 0.14 & 30.74 $\pm$ 0.15 \\
+Matched-Gaussian ESA, 60\% bound (Round 17 style) & 34.85 $\pm$ 0.60 & 11.81 $\pm$ 0.59 & 26.39 $\pm$ 0.59 & 36.41 $\pm$ 0.60 & 12.46 $\pm$ 0.60 & 27.35 $\pm$ 0.59 \\
+Mean-embedding PAC-ESA MI=0.0201 & 35.83 $\pm$ 0.61 & 12.68 $\pm$ 0.60 & 27.29 $\pm$ 0.59 & 37.34 $\pm$ 0.61 & 13.36 $\pm$ 0.62 & 28.26 $\pm$ 0.60 \\
+Matched-Gaussian ESA, $\epsilon$=1 ref (Round 17 style) & 34.87 $\pm$ 0.59 & 11.82 $\pm$ 0.57 & 26.39 $\pm$ 0.57 & 36.42 $\pm$ 0.60 & 12.48 $\pm$ 0.58 & 27.35 $\pm$ 0.57 \\
+Mean-embedding PAC-ESA MI=0.111 & 36.22 $\pm$ 0.60 & 13.07 $\pm$ 0.60 & 27.64 $\pm$ 0.61 & 37.74 $\pm$ 0.60 & 13.77 $\pm$ 0.62 & 28.63 $\pm$ 0.61 \\
+Matched-Gaussian ESA, $\epsilon$=3 ref (Round 17 style) & 34.95 $\pm$ 0.59 & 11.89 $\pm$ 0.59 & 26.46 $\pm$ 0.59 & 36.49 $\pm$ 0.59 & 12.53 $\pm$ 0.61 & 27.42 $\pm$ 0.59 \\
+Mean-embedding PAC-ESA MI=0.502 & 36.86 $\pm$ 0.57 & 13.68 $\pm$ 0.55 & 28.22 $\pm$ 0.57 & 38.36 $\pm$ 0.56 & 14.41 $\pm$ 0.58 & 29.21 $\pm$ 0.57 \\
+Matched-Gaussian ESA, $\epsilon$=8 ref (Round 17 style) & 35.07 $\pm$ 0.60 & 12.01 $\pm$ 0.59 & 26.56 $\pm$ 0.60 & 36.62 $\pm$ 0.60 & 12.66 $\pm$ 0.61 & 27.51 $\pm$ 0.60 \\
+Mean-embedding PAC-ESA MI=0.690 & 36.98 $\pm$ 0.56 & 13.85 $\pm$ 0.54 & 28.34 $\pm$ 0.56 & 38.48 $\pm$ 0.56 & 14.60 $\pm$ 0.55 & 29.33 $\pm$ 0.57 \\
+Replacement-world Select-first MI=0.0201 & 38.72 $\pm$ 0.24 & 15.63 $\pm$ 0.22 & 29.75 $\pm$ 0.24 & 40.24 $\pm$ 0.24 & 16.35 $\pm$ 0.23 & 30.75 $\pm$ 0.25 \\
+Replacement-world Matched-Gaussian, 60\% bound & 34.83 $\pm$ 0.59 & 11.79 $\pm$ 0.58 & 26.36 $\pm$ 0.59 & 36.39 $\pm$ 0.59 & 12.44 $\pm$ 0.59 & 27.33 $\pm$ 0.59 \\
+Replacement-world Select-first MI=0.111 & 38.74 $\pm$ 0.24 & 15.63 $\pm$ 0.21 & 29.76 $\pm$ 0.24 & 40.25 $\pm$ 0.25 & 16.35 $\pm$ 0.23 & 30.75 $\pm$ 0.25 \\
+Replacement-world Matched-Gaussian, $\epsilon$=1 ref & 34.87 $\pm$ 0.61 & 11.84 $\pm$ 0.60 & 26.40 $\pm$ 0.60 & 36.42 $\pm$ 0.61 & 12.48 $\pm$ 0.60 & 27.36 $\pm$ 0.60 \\
+Replacement-world Select-first MI=0.502 & 38.74 $\pm$ 0.23 & 15.63 $\pm$ 0.22 & 29.74 $\pm$ 0.23 & 40.25 $\pm$ 0.24 & 16.33 $\pm$ 0.22 & 30.73 $\pm$ 0.24 \\
+Replacement-world Matched-Gaussian, $\epsilon$=3 ref & 34.88 $\pm$ 0.62 & 11.87 $\pm$ 0.61 & 26.42 $\pm$ 0.61 & 36.44 $\pm$ 0.62 & 12.52 $\pm$ 0.63 & 27.39 $\pm$ 0.61 \\
+Replacement-world Select-first MI=0.690 & 38.73 $\pm$ 0.24 & 15.62 $\pm$ 0.22 & 29.73 $\pm$ 0.24 & 40.24 $\pm$ 0.24 & 16.32 $\pm$ 0.22 & 30.72 $\pm$ 0.24 \\
+Replacement-world Matched-Gaussian, $\epsilon$=8 ref & 35.06 $\pm$ 0.60 & 12.00 $\pm$ 0.60 & 26.56 $\pm$ 0.59 & 36.62 $\pm$ 0.61 & 12.65 $\pm$ 0.62 & 27.53 $\pm$ 0.60 \\
+\bottomrule
+\end{tabular}
+\end{table}

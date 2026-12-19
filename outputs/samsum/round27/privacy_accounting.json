@@ -1,0 +1,83 @@
+{
+  "dp": {
+    "private_dataset_size": 14209,
+    "sampling_probability": 0.028151171792525864,
+    "official_dataset_size": 14732,
+    "official_sampling_probability": 0.027151778441487917,
+    "num_steps": 100,
+    "delta": 5e-05,
+    "eps_error": 0.01,
+    "mu_max": 100,
+    "settings": {
+      "eps1": {
+        "target_epsilon": 1,
+        "noise_multiplier": 1.2997299190787517,
+        "effective_noise_std_on_embedding_sum": 1.2997299190787517,
+        "effective_noise_std_on_mean_embedding": 0.012997299190787516,
+        "noise_multiplier_with_official_N_14732": 1.2718611097661294,
+        "noise_multiplier_in_notebook": 1.271861,
+        "prv_recomputed_epsilon_lower_estimate_upper": [
+          0.984714433271907,
+          0.9948133699803553,
+          1.0049126132904713
+        ],
+        "p_membership_bound_reference": 0.7310720257010733,
+        "mi_budget_reference_nats": 0.11095751920264993
+      },
+      "eps3": {
+        "target_epsilon": 3,
+        "noise_multiplier": 0.7967012343549672,
+        "effective_noise_std_on_embedding_sum": 0.7967012343549672,
+        "effective_noise_std_on_mean_embedding": 0.007967012343549672,
+        "noise_multiplier_with_official_N_14732": 0.7870368587923278,
+        "noise_multiplier_in_notebook": 0.787037,
+        "prv_recomputed_epsilon_lower_estimate_upper": [
+          2.9829403475332463,
+          2.993263505721043,
+          3.0035869837215157
+        ],
+        "p_membership_bound_reference": 0.9525764981160921,
+        "mi_budget_reference_nats": 0.5022893233967145
+      },
+      "eps8": {
+        "target_epsilon": 8,
+        "noise_multiplier": 0.5535058309620572,
+        "effective_noise_std_on_embedding_sum": 0.5535058309620572,
+        "effective_noise_std_on_mean_embedding": 0.005535058309620572,
+        "noise_multiplier_with_official_N_14732": 0.5481881634513126,
+        "noise_multiplier_in_notebook": 0.548188,
+        "prv_recomputed_epsilon_lower_estimate_upper": [
+          7.983304663231405,
+          7.994075505746577,
+          8.004847130719126
+        ],
+        "p_membership_bound_reference": 0.9996646666370401,
+        "mi_budget_reference_nats": 0.6901291072837898
+      }
+    }
+  },
+  "pac": {
+    "budgets_nats": {
+      "mia060": 0.02013551355068882,
+      "eps1": 0.11095751920264993,
+      "eps3": 0.5022893233967145,
+      "eps8": 0.6901291072837898
+    },
+    "membership_bound_reference": {
+      "mia060": 0.5999999999999993,
+      "eps1": 0.7310720257010733,
+      "eps3": 0.9525764981160357,
+      "eps8": 0.9996646666370396
+    },
+    "session_length": 100,
+    "per_query_step_nats": {
+      "mia060": 0.00020135513550688822,
+      "eps1": 0.0011095751920264993,
+      "eps3": 0.005022893233967145,
+      "eps8": 0.006901291072837898
+    },
+    "worlds": 128,
+    "prior": 0.5,
+    "label": "MIA-bound reference points (not an equivalent-DP or identical-protection claim)"
+  }
+}

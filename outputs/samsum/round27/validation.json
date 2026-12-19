@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "n_checks": 23,
+  "n_passed": 23,
+  "failed": [],
+  "checks": [
+    {
+      "name": "query_count",
+      "passed": true,
+      "detail": "100 queries"
+    },
+    {
+      "name": "no_incomplete_cached_results",
+      "passed": true,
+      "detail": "missing text [] arrays []"
+    },
+    {
+      "name": "query_id_consistency",
+      "passed": true,
+      "detail": "cache slot -> test index matches plan"
+    },
+    {
+      "name": "reference_summary_consistency",
+      "passed": true,
+      "detail": "reference and dialogue equal the SAMSum test row"
+    },
+    {
+      "name": "candidate_pool_hash_consistency",
+      "passed": true,
+      "detail": "per-query hashes recomputed; the pool used by evaluation (shared by DP and PAC) has the same digest"
+    },
+    {
+      "name": "teacher_and_candidate_counts",
+      "passed": true,
+      "detail": "100 candidates, 200 PAC groups, 100 DP teachers per query"
+    },
+    {
+      "name": "teacher_membership_identity_consistency",
+      "passed": true,
+      "detail": "PAC group demonstration ids identical in every query and equal to the plan; DP groups reproduce from their seeds and are disjoint within a query"
+    },
+    {
+      "name": "no_train_test_leakage",
+      "passed": true,
+      "detail": "13405 demonstration dialogues, 0 also in test"
+    },
+    {
+      "name": "no_selected_query_inside_demonstrations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_overlap_with_historical_queries",
+      "passed": true,
+      "detail": "overlap []"
+    },
+    {
+      "name": "no_reference_dependent_candidate_selection",
+      "passed": true,
+      "detail": "build_settings and run_session never touch ROUGE or references"
+    },
+    {
+      "name": "valid_embedding_dimensions",
+      "passed": true,
+      "detail": "dims {384}, unit norm or zero"
+    },
+    {
+      "name": "empty_teacher_outputs_rare",
+      "passed": true,
+      "detail": "0/40000 empty"
+    },
+    {
+      "name": "valid_noise_calibration_dp",
+      "passed": true,
+      "detail": "eps1: sigma 1.2997, PRV re-check 0.995; eps3: sigma 0.7967, PRV re-check 2.993; eps8: sigma 0.5535, PRV re-check 7.994"
+    },
+    {
+      "name": "budget_recomputed_and_split_over_queries",
+      "passed": true,
+      "detail": "B/100 per query, total equals session budget"
+    },
+    {
+      "name": "valid_prv_accounting_assumptions_documented",
+      "passed": true,
+      "detail": "protocol_audit.md lists the Poisson/fixed-size, sensitivity and adjacency caveats"
+    },
+    {
+      "name": "valid_pac_posterior_normalisation",
+      "passed": true,
+      "detail": "max |log sum posterior| < 1e-9"
+    },
+    {
+      "name": "correct_mi_budget_composition",
+      "passed": true,
+      "detail": "charged queries x B/100 <= B in every session"
+    },
+    {
+      "name": "valid_noise_calibration_matched_gaussian",
+      "passed": true,
+      "detail": "membership bound of each matched sigma equals its target"
+    },
+    {
+      "name": "correct_number_of_active_teachers",
+      "passed": true,
+      "detail": "main private 100, supp private 50"
+    },
+    {
+      "name": "world_prior_uniform_and_membership_prior_half",
+      "passed": true,
+      "detail": "every group is active in exactly half of the 128 worlds"
+    },
+    {
+      "name": "deterministic_rerun_matches_stored_results",
+      "passed": true,
+      "detail": "PAC session 0 identical: True; DP eps=1 first 5 repeats identical: True"
+    },
+    {
+      "name": "required_outputs_and_manifest_present",
+      "passed": true,
+      "detail": "missing: []"
+    }
+  ],
+  "time": "2026-12-19 07:11:07"
+}

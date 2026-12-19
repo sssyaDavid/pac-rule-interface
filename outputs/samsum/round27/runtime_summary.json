@@ -1,0 +1,45 @@
+{
+  "stage_seconds": {
+    "1_environment": 1.1861000061035156,
+    "2_protocol_audit": 0.21500635147094727,
+    "3_tests": 50.522077322006226,
+    "4_official_reproduction": 69.0293219089508,
+    "5_local_inference": 10723.883781909943,
+    "6_7_dp_pac_evaluation": 296.159056186676,
+    "8_9_statistics_tables_figures": 1.3096725940704346,
+    "10_chinese_report": 7.651636600494385,
+    "11_final_validation": 7.540703058242798
+  },
+  "total_seconds": 11157.497355937958,
+  "generation": {
+    "seconds": 10631.546442270279,
+    "llm_calls": 40000,
+    "new_tokens": 1995320,
+    "truncated": 1358,
+    "peak_gpu_gb": 28.111015796661377,
+    "queries_generated": 100
+  },
+  "peak_gpu_memory_gb": 28.111015796661377,
+  "llm_calls": 40000,
+  "gpu_hours_generation": 2.9532073450750773,
+  "teacher_generation_cost": {
+    "teacher_calls_per_query": 300,
+    "candidate_calls_per_query": 100
+  },
+  "evaluation": {
+    "evaluation_seconds": 295.49129009246826,
+    "generation": {
+      "seconds": 10631.546442270279,
+      "llm_calls": 40000,
+      "new_tokens": 1995320,
+      "truncated": 1358,
+      "peak_gpu_gb": 28.111015796661377,
+      "queries_generated": 100
+    },
+    "llm_calls": 40000,
+    "gpu_hours_generation": 2.9532073450750773,
+    "peak_gpu_memory_gb": 28.111015796661377,
+    "teacher_calls_per_query": 300,
+    "candidate_calls_per_query": 100
+  }
+}
