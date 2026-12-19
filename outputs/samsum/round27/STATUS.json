@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19 04:05:10",
   "experiment_status": "SUCCESS",
-  "git_commit": null,
-  "git_push_status": "pending (commit being created)",
+  "git_commit": "58fd338042a1266345aa3b59f63acdef9430c689",
+  "git_push_status": "pushed_verified",
   "report_path": "实验总结/26-原始DP-ESA与Select-first-PAC-ESA直接对比.md",
   "validation_status": "PASSED",
-  "updated": "2026-12-19 07:11:08",
+  "updated": "2026-12-19 07:11:11",
   "stage": "11_final_validation",
   "completed_queries": 100,
   "total_queries": 100,
@@ -50,5 +50,6 @@
   "total_runtime_seconds": 11157.497355937958,
   "peak_gpu_memory_gb": 28.111015796661377,
   "error_messages": [],
-  "git_branch": "main"
+  "git_branch": "main",
+  "remote_url": "https://github.com/sssyaDavid/pac-rule-interface/commit/58fd338042a1266345aa3b59f63acdef9430c689"
 }
