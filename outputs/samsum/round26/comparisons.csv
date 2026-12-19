@@ -1,0 +1,39 @@
+comparison,role,subset,metric,difference_pp,session_ci_low,session_ci_high,query_ci_low,query_ci_high,twoway_ci_low,twoway_ci_high,session_win_rate
+pac_select - dp_select_fw_support,"C1 direct: same one-hot release, finite-world Gaussian restricted to the candidate support",all,rougeL,-0.1141,-0.1542,-0.0736,-0.2793,0.0492,-0.2951,0.0574,0.4625
+pac_select - dp_select_fw_support,"C1 direct: same one-hot release, finite-world Gaussian restricted to the candidate support",disputed,rougeL,-0.1218,-0.1644,-0.0794,-0.298,0.0532,-0.3098,0.0665,0.4625
+pac_mean - dp_mean_fw_span,"C2 direct: same mean-embedding release, finite-world Gaussian restricted to the world-difference span",all,rougeL,-1.6419,-1.7365,-1.5484,-2.0577,-1.2299,-2.0789,-1.2057,0.228
+pac_mean - dp_mean_fw_span,"C2 direct: same mean-embedding release, finite-world Gaussian restricted to the world-difference span",disputed,rougeL,-1.7154,-1.815,-1.6153,-2.1382,-1.2828,-2.1624,-1.2698,0.2325
+pac_select - dp_mean_r17,C3 Round 17 headline replicated with the new simulator,all,rougeL,9.5399,9.4696,9.6091,7.2706,11.9235,7.2402,11.8917,1.0
+pac_select - dp_mean_r17,C3 Round 17 headline replicated with the new simulator,disputed,rougeL,9.7685,9.695,9.8416,7.5173,12.2012,7.5338,12.1652,1.0
+pac_select - consensus_then_public,C4 disputed-query gain over consensus with public fallback,all,rougeL,1.6709,1.643,1.6982,-0.2263,3.5659,-0.1602,3.5654,0.9985
+pac_select - consensus_then_public,C4 disputed-query gain over consensus with public fallback,disputed,rougeL,1.7823,1.753,1.8108,-0.2271,3.7669,-0.2612,3.8072,0.9985
+pac_select - public_centroid,C5 deployable gain over the public centroid,all,rougeL,2.0088,1.9817,2.0359,-0.1016,4.2498,-0.1667,4.1922,1.0
+pac_select - public_centroid,C5 deployable gain over the public centroid,disputed,rougeL,1.7823,1.7534,1.811,-0.2521,3.8186,-0.2435,3.8353,0.9985
+pac_select - dp_select_fw_all,secondary,all,rougeL,5.0067,4.9482,5.0677,3.1717,6.9837,3.1548,6.9233,1.0
+pac_select - dp_select_fw_all,secondary,disputed,rougeL,5.0748,5.012,5.1367,3.2833,6.9531,3.3132,6.9394,1.0
+pac_mean - dp_mean_fw,secondary,all,rougeL,0.6817,0.5868,0.7763,0.2537,1.1108,0.2304,1.1242,0.629
+pac_mean - dp_mean_fw,secondary,disputed,rougeL,0.6375,0.5385,0.7364,0.1934,1.0747,0.1822,1.1002,0.6155
+pac_mean - dp_mean_r17,secondary,all,rougeL,2.1495,2.0539,2.2464,1.5848,2.7392,1.5487,2.7464,0.834
+pac_mean - dp_mean_r17,secondary,disputed,rougeL,2.1322,2.0292,2.2356,1.5264,2.7516,1.5135,2.7818,0.8255
+dp_mean_fw - dp_mean_r17,secondary,all,rougeL,1.4678,1.3778,1.5565,1.1523,1.8053,1.1272,1.8268,0.772
+dp_mean_fw - dp_mean_r17,secondary,disputed,rougeL,1.4946,1.4019,1.5883,1.1569,1.8414,1.1367,1.8805,0.767
+dp_select_fw_support - dp_mean_r17,secondary,all,rougeL,9.654,9.5825,9.7248,7.3705,12.0795,7.3476,12.0347,1.0
+dp_select_fw_support - dp_mean_r17,secondary,disputed,rougeL,9.8903,9.8179,9.9635,7.6171,12.2946,7.6115,12.3105,1.0
+dp_select_fw_support - public_centroid,secondary,all,rougeL,2.123,2.0936,2.1518,0.0384,4.3383,-0.019,4.3252,0.999
+dp_select_fw_support - public_centroid,secondary,disputed,rougeL,1.904,1.8729,1.9352,-0.1563,3.9537,-0.1069,3.9122,0.9975
+pac_select - pac_mean,secondary,all,rougeL,7.3904,7.315,7.4648,5.507,9.368,5.4495,9.4335,1.0
+pac_select - pac_mean,secondary,disputed,rougeL,7.6364,7.5578,7.7154,5.7832,9.6528,5.7812,9.6443,1.0
+nonprivate_world_esa - public_centroid,secondary,all,rougeL,1.4561,1.4376,1.4746,-0.7292,3.7343,-0.6931,3.7344,1.0
+nonprivate_world_esa - public_centroid,secondary,disputed,rougeL,1.1927,1.1728,1.213,-0.9124,3.2703,-0.9226,3.2924,0.9895
+nonprivate_world_esa - consensus_then_public,secondary,all,rougeL,1.1182,1.0998,1.1369,-0.8703,3.0206,-0.8451,3.0754,0.9895
+nonprivate_world_esa - consensus_then_public,secondary,disputed,rougeL,1.1927,1.1725,1.2128,-0.8664,3.2759,-0.8755,3.2601,0.9895
+pac_select - world_majority_select,secondary,all,rougeL,0.4785,0.4512,0.5061,-0.5146,1.4734,-0.5222,1.4904,0.7735
+pac_select - world_majority_select,secondary,disputed,rougeL,0.5104,0.4824,0.5395,-0.5407,1.5923,-0.5222,1.5569,0.7735
+dp_select_fw_support - world_majority_select,secondary,all,rougeL,0.5927,0.5642,0.622,-0.4346,1.6419,-0.4265,1.6484,0.812
+dp_select_fw_support - world_majority_select,secondary,disputed,rougeL,0.6322,0.6012,0.6633,-0.4594,1.7673,-0.4793,1.7859,0.812
+world_majority_select - public_centroid,secondary,all,rougeL,1.5303,1.5303,1.5303,-0.7711,3.9276,-0.785,3.8465,1.0
+world_majority_select - public_centroid,secondary,disputed,rougeL,1.2719,1.2719,1.2719,-0.9475,3.4981,-0.9932,3.4673,1.0
+world_majority_select - nonprivate_world_esa,secondary,all,rougeL,0.0742,0.0556,0.093,-0.5006,0.6579,-0.5053,0.6722,0.595
+world_majority_select - nonprivate_world_esa,secondary,disputed,rougeL,0.0791,0.0592,0.0991,-0.5257,0.7058,-0.5467,0.6966,0.595
+support_random_select - public_centroid,secondary,all,rougeL,2.1785,2.1493,2.2077,0.0082,4.4137,0.0503,4.4254,0.9995
+support_random_select - public_centroid,secondary,disputed,rougeL,1.9633,1.9321,1.994,-0.0766,3.9945,-0.0811,4.0241,0.9985

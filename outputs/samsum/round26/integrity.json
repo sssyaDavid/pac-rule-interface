@@ -1,0 +1,24 @@
+{
+  "status": "SUCCESS",
+  "summary_status": "SUCCESS",
+  "problems": [],
+  "missing_files": [],
+  "missing_figures": [],
+  "report_present": true,
+  "report_consistency": [],
+  "gates": {
+    "G1": "PASS",
+    "G2": "FAIL",
+    "G3": "FAIL",
+    "G4": "FAIL",
+    "G5": "FAIL",
+    "G6": "FAIL",
+    "G7": "PASS"
+  },
+  "missing_cells": {
+    "main": 0,
+    "curve": 0,
+    "scaling": 0
+  },
+  "time": "2026-12-18T00:18:43-06:00"
+}

@@ -1,0 +1,6 @@
+{
+  "path": "/home/sleep/tianyu/pac-rule-interface/outputs/samsum/round26/cache/round16_rebuilt.npz",
+  "source": "round16_rebuilt",
+  "sha256": "68b355534535dabaa2aef6d9c7da9e1b21c33979d68b9c16c8feb18258719c58",
+  "reason": "Rebuilt cache equals the legacy NPZ and carries per-query provenance."
+}

@@ -1,0 +1,51 @@
+{
+  "stages": {
+    "main": {
+      "stage": "main",
+      "cells_total": 2,
+      "cells_done": 2,
+      "cells_skipped_existing": 0,
+      "cells_failed": 0,
+      "cells_skipped_budget": 0,
+      "units_total": 140800,
+      "units_done": 140800,
+      "started": "2026-12-17T23:36:39-06:00",
+      "eta": "2026-12-17T23:49:01-06:00",
+      "units_per_second": 189.85229616301194,
+      "finished": "2026-12-17T23:49:01-06:00",
+      "runtime_seconds": 741.6355738639832
+    },
+    "curve": {
+      "stage": "curve",
+      "cells_total": 42,
+      "cells_done": 42,
+      "cells_skipped_existing": 0,
+      "cells_failed": 0,
+      "cells_skipped_budget": 0,
+      "units_total": 1075200,
+      "units_done": 1075200,
+      "started": "2026-12-17T23:49:01-06:00",
+      "eta": "2026-12-18T00:04:05-06:00",
+      "units_per_second": 1189.5892085912744,
+      "finished": "2026-12-18T00:04:05-06:00",
+      "runtime_seconds": 903.8491544723511
+    },
+    "scaling": {
+      "stage": "scaling",
+      "cells_total": 210,
+      "cells_done": 210,
+      "cells_skipped_existing": 0,
+      "cells_failed": 0,
+      "cells_skipped_budget": 0,
+      "units_total": 1143000,
+      "units_done": 1143000,
+      "started": "2026-12-18T00:04:06-06:00",
+      "eta": "2026-12-18T00:18:04-06:00",
+      "units_per_second": 1363.984422174004,
+      "finished": "2026-12-18T00:18:04-06:00",
+      "runtime_seconds": 838.0040588378906
+    }
+  },
+  "current_stage": "scaling",
+  "updated": "2026-12-18T00:18:04-06:00"
+}

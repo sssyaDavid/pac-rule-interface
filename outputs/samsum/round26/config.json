@@ -1,0 +1,180 @@
+{
+  "round": 26,
+  "title": "Direct PAC vs DP comparison with finite-world Gaussian calibration and session-level utility analysis",
+  "design_source": "The user's Round 26 message specifies the pipeline, outputs and publishing rules but not the experimental grid. The grid below was fixed before any Round 26 simulation, from the Round 16/17 settings and the Round 21 audit (rebuild the Round 17 cache from Round 16 per-query caches with provenance).",
+  "legacy_npz": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/replacement_eval.npz",
+  "legacy_npz_sha256": "68b355534535dabaa2aef6d9c7da9e1b21c33979d68b9c16c8feb18258719c58",
+  "round16_note": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement/cache_note.json",
+  "round16_root": "/home/sleep/tianyu/DP-ICL/outputs/esa_replacement_study",
+  "round17_recorded": "outputs/samsum/esa_replacement/matched_mia060/results.json",
+  "round17_args": {
+    "mia": 0.6,
+    "sessions": 200,
+    "bootstrap": 2000,
+    "seed": 73
+  },
+  "output": "outputs/samsum/round26",
+  "workers": 8,
+  "budget_hours": 11,
+  "bootstrap": 10000,
+  "main": {
+    "target": 0.6,
+    "sessions": 2000,
+    "seed": 2026,
+    "length": 64
+  },
+  "consistency": {
+    "target": 0.6,
+    "sessions": 200,
+    "seed": 73,
+    "length": 64
+  },
+  "curve": {
+    "targets": [
+      0.505,
+      0.51,
+      0.52,
+      0.53,
+      0.55,
+      0.575,
+      0.6,
+      0.625,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "sessions": 400,
+    "length": 64
+  },
+  "scaling": {
+    "lengths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "targets": [
+      0.55,
+      0.6,
+      0.7
+    ],
+    "order_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sim_seeds": [
+      1,
+      2
+    ],
+    "sessions": 300
+  },
+  "primary_comparisons": [
+    [
+      "pac_select",
+      "dp_select_fw_support",
+      "C1 direct: same one-hot release, finite-world Gaussian restricted to the candidate support"
+    ],
+    [
+      "pac_mean",
+      "dp_mean_fw_span",
+      "C2 direct: same mean-embedding release, finite-world Gaussian restricted to the world-difference span"
+    ],
+    [
+      "pac_select",
+      "dp_mean_r17",
+      "C3 Round 17 headline replicated with the new simulator"
+    ],
+    [
+      "pac_select",
+      "consensus_then_public",
+      "C4 disputed-query gain over consensus with public fallback"
+    ],
+    [
+      "pac_select",
+      "public_centroid",
+      "C5 deployable gain over the public centroid"
+    ]
+  ],
+  "secondary_comparisons": [
+    [
+      "pac_select",
+      "dp_select_fw_all"
+    ],
+    [
+      "pac_mean",
+      "dp_mean_fw"
+    ],
+    [
+      "pac_mean",
+      "dp_mean_r17"
+    ],
+    [
+      "dp_mean_fw",
+      "dp_mean_r17"
+    ],
+    [
+      "dp_select_fw_support",
+      "dp_mean_r17"
+    ],
+    [
+      "dp_select_fw_support",
+      "public_centroid"
+    ],
+    [
+      "pac_select",
+      "pac_mean"
+    ],
+    [
+      "nonprivate_world_esa",
+      "public_centroid"
+    ],
+    [
+      "nonprivate_world_esa",
+      "consensus_then_public"
+    ],
+    [
+      "pac_select",
+      "world_majority_select"
+    ],
+    [
+      "dp_select_fw_support",
+      "world_majority_select"
+    ],
+    [
+      "world_majority_select",
+      "public_centroid"
+    ],
+    [
+      "world_majority_select",
+      "nonprivate_world_esa"
+    ],
+    [
+      "support_random_select",
+      "public_centroid"
+    ]
+  ],
+  "controls_added_after_dry_run": "world_majority_select and support_random_select (world-independent controls) were added after a reduced-scale dry run showed select-first methods above the non-private ESA; gates were not changed.",
+  "gates": {
+    "G1": "Round 17 reproduction: original script on the legacy NPZ reproduces every recorded number (|diff| <= 1e-9), the cache rebuilt from Round 16 per-query files equals the legacy NPZ (max |diff| <= 1e-6), and the new simulator agrees with Round 17 on shared methods within 3 Monte Carlo SE.",
+    "G2": "Direct one-hot comparison C1 (L=64, 60%): two-way (sessions x queries) bootstrap 95% CI lower bound > 0 on ROUGE-L over all queries.",
+    "G3": "Direct mean-embedding comparison C2 (L=64, 60%): two-way bootstrap 95% CI lower bound > 0 on ROUGE-L.",
+    "G4": "Curve robustness: C1 point estimate > 0 at every target in [0.55, 0.80] and the pooled session-bootstrap CI lower bound > 0 at 0.55, 0.60 and 0.65.",
+    "G5": "Deployable headroom: C5 (PAC select-first minus public centroid) two-way bootstrap CI lower bound > 0 at L=64, 60%.",
+    "G6": "Session scaling: C1 point estimate > 0 at 60% for every L >= 8, and the hierarchical CI lower bound > 0 for every L >= 16.",
+    "G7": "Integrity: all cells present and finite, deterministic public methods identical across cells, every calibrated bound equals its target, and every teacher's empirical Bayes membership success is <= target + z*SE, with z Bonferroni-adjusted over all teacher x method x cell tests (family-wise 1%)."
+  }
+}

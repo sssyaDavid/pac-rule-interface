@@ -1,0 +1,65 @@
+{
+  "legacy_rerun": {
+    "comparison": {
+      "numeric_fields": 165,
+      "missing_fields": [],
+      "max_abs_diff": 0.0,
+      "worst_field": "/comparisons/nonprivate_world_esa_minus_consensus_then_public/all/rouge1/difference_pp",
+      "exact": true
+    },
+    "runtime_seconds": 60.213072299957275
+  },
+  "rebuild": {
+    "rebuilt_npz": "/home/sleep/tianyu/pac-rule-interface/outputs/samsum/round26/cache/round16_rebuilt.npz",
+    "rebuilt_npz_sha256": "68b355534535dabaa2aef6d9c7da9e1b21c33979d68b9c16c8feb18258719c58",
+    "comparison": {
+      "masks": {
+        "shape_equal": true,
+        "max_abs_diff": 0.0,
+        "bitwise_equal": true
+      },
+      "private": {
+        "shape_equal": true,
+        "max_abs_diff": 0.0,
+        "bitwise_equal": true
+      },
+      "replacement": {
+        "shape_equal": true,
+        "max_abs_diff": 0.0,
+        "bitwise_equal": true
+      },
+      "candidates": {
+        "shape_equal": true,
+        "max_abs_diff": 0.0,
+        "bitwise_equal": true
+      },
+      "rouge": {
+        "shape_equal": true,
+        "max_abs_diff": 0.0,
+        "bitwise_equal": true
+      }
+    },
+    "max_abs_diff": 0.0,
+    "all_shapes_equal": true
+  },
+  "rebuilt_rerun": {
+    "comparison": {
+      "numeric_fields": 165,
+      "missing_fields": [],
+      "max_abs_diff": 0.0,
+      "worst_field": "/comparisons/nonprivate_world_esa_minus_consensus_then_public/all/rouge1/difference_pp",
+      "exact": true
+    },
+    "runtime_seconds": 64.8136785030365
+  },
+  "cache_choice": {
+    "path": "/home/sleep/tianyu/pac-rule-interface/outputs/samsum/round26/cache/round16_rebuilt.npz",
+    "source": "round16_rebuilt",
+    "sha256": "68b355534535dabaa2aef6d9c7da9e1b21c33979d68b9c16c8feb18258719c58",
+    "reason": "Rebuilt cache equals the legacy NPZ and carries per-query provenance."
+  },
+  "legacy_exact": true,
+  "rebuilt_exact": true,
+  "rebuild_equal": true,
+  "finished": "2026-12-17T23:36:39-06:00"
+}
