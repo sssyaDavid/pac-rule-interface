@@ -1,0 +1,15 @@
+{
+  "target": 0.6,
+  "pac_session_mi_nats": 0.02013551355068882,
+  "g1_mean_r17_sigma": 17.07007761384177,
+  "g1_mean_r17_bound": 0.5999999999999999,
+  "g2_mean_fw_sigma": 0.5802970763614328,
+  "g2_mean_fw_bound": 0.599999999999965,
+  "g3_mean_fw_span_sigma": 0.5802970763614328,
+  "g4_select_fw_all_sigma": 10.139441807101807,
+  "g4_select_fw_all_bound": 0.6000000000000001,
+  "g5_select_fw_support_sigma": 10.139441807101807,
+  "g6_select_fw_span_sigma": 10.139441807101807,
+  "g7_note": "G7 uses PAC MI accounting with isotropic covariance; it is not a finite-world Gaussian and not DP.",
+  "note": "G1-G6 are finite-world or Round-17 matched Gaussians, not formal DP. G7 is PAC-MI isotropic."
+}

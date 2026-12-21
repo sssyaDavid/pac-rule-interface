@@ -1,0 +1,20 @@
+{
+  "experiment_status": "SUCCESS",
+  "stage": "done",
+  "completed_stages": [
+    "cache_audit",
+    "reproduction",
+    "zero_mi",
+    "dp",
+    "main_sim",
+    "curves",
+    "analysis"
+  ],
+  "git_commit": "302256d535f43dab62c29f83d3072c06a421e326",
+  "smoke": false,
+  "updated": "2026-12-21 03:39:28",
+  "error": "FloatingPointError: Numerical PAC subspace dropped a world difference.",
+  "traceback": "multiprocessing.pool.RemoteTraceback: \n\"\"\"\nTraceback (most recent call last):\n  File \"/home/sleep/miniforge3/envs/tianyu/lib/python3.11/multiprocessing/pool.py\", line 125, in worker\n    result = (True, func(*args, **kwds))\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/sleep/miniforge3/envs/tianyu/lib/python3.11/multiprocessing/pool.py\", line 48, in mapstar\n    return list(map(*args))\n           ^^^^^^^^^^^^^^^^\n  File \"/home/sleep/tianyu/pac-rule-interface/samsum/round28_pac.py\", line 86, in run_one_session\n    rel, log_post, paid, r = C.pac_step_diag(worlds[\"onehot\"][q], log_post, world, step, rng)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sleep/tianyu/pac-rule-interface/samsum/round28_core.py\", line 351, in pac_step_diag\n    return C27.pac_step_diag(values, log_posterior, true_world, budget, rng)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sleep/tianyu/pac-rule-interface/samsum/round27_core.py\", line 323, in pac_step_diag\n    raise FloatingPointError(\"Numerical PAC subspace dropped a world difference.\")\nFloatingPointError: Numerical PAC subspace dropped a world difference.\n\"\"\"\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/sleep/tianyu/pac-rule-interface/samsum/run_round28.py\", line 336, in run\n    sim, _ = P.simulate_methods(\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/home/sleep/tianyu/pac-rule-interface/samsum/round28_pac.py\", line 225, in simulate_methods\n    for k, res in enumerate(pool.imap_unordered(run_one_session, tasks, chunksize=2), 1):\n  File \"/home/sleep/miniforge3/envs/tianyu/lib/python3.11/multiprocessing/pool.py\", line 451, in <genexpr>\n    return (item for chunk in result for item in chunk)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sleep/miniforge3/envs/tianyu/lib/python3.11/multiprocessing/pool.py\", line 873, in next\n    raise value\nFloatingPointError: Numerical PAC subspace dropped a world difference.\n",
+  "validation_status": "PASSED",
+  "runtime_seconds": 57.227850675582886
+}

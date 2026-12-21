@@ -1,0 +1,22 @@
+{
+  "statement": "If the reference summary and the query are independent of the realized world, and utility depends only on the query, the reference, and the released candidate, then any world-independent mechanism with the same output marginal as the original mechanism has the same expected utility.",
+  "derivation": [
+    "Let W be the realized world, Y = M(Q, W, noise) the released candidate, and U(Q, R, Y) the utility.",
+    "If (Q, R) is independent of W, then E[U] = E[ E[U(Q, R, Y) | Q, R] ].",
+    "The inner expectation depends on the mechanism only through the conditional output law P(Y | Q, R).",
+    "If R is unused by the mechanism, P(Y | Q, R) = P(Y | Q).",
+    "A world-independent mechanism that samples Y' from the marginal P(Y | Q) therefore has the same E[U].",
+    "This equality is about expected task utility, not about sequential membership leakage or record-level DP."
+  ],
+  "assumptions": [
+    "SAMSum reference summaries do not depend on the PAC replacement world.",
+    "ROUGE depends on the chosen candidate text and the reference, not on W directly.",
+    "The world prior is the finite 128-world construction used by PAC."
+  ],
+  "numerical_check": {
+    "pac_rougeL": 29.615983072607328,
+    "b8_marginal_rougeL": 29.615146531344692,
+    "abs_diff": 0.0008365412626361035,
+    "note": "B8 samples from the empirical PAC output marginal and should match PAC expected ROUGE within Monte Carlo error."
+  }
+}

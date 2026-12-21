@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "n_checks": 19,
+  "n_passed": 19,
+  "failed": [],
+  "checks": [
+    {
+      "name": "round27_arrays_present",
+      "passed": true,
+      "detail": "Round 27 cache"
+    },
+    {
+      "name": "no_llm_generation_flag",
+      "passed": true,
+      "detail": "generation forbidden"
+    },
+    {
+      "name": "exists_cache_audit.json",
+      "passed": true,
+      "detail": "cache_audit.json"
+    },
+    {
+      "name": "exists_round27_reproduction.csv",
+      "passed": true,
+      "detail": "round27_reproduction.csv"
+    },
+    {
+      "name": "exists_round27_reproduction_audit.md",
+      "passed": true,
+      "detail": "round27_reproduction_audit.md"
+    },
+    {
+      "name": "exists_privacy_accounting.json",
+      "passed": true,
+      "detail": "privacy_accounting.json"
+    },
+    {
+      "name": "exists_summary.csv",
+      "passed": true,
+      "detail": "summary.csv"
+    },
+    {
+      "name": "exists_statistical_results.json",
+      "passed": true,
+      "detail": "statistical_results.json"
+    },
+    {
+      "name": "exists_phase6_diagnostics.json",
+      "passed": true,
+      "detail": "phase6_diagnostics.json"
+    },
+    {
+      "name": "exists_phase7_fidelity.json",
+      "passed": true,
+      "detail": "phase7_fidelity.json"
+    },
+    {
+      "name": "exists_gates.json",
+      "passed": true,
+      "detail": "gates.json"
+    },
+    {
+      "name": "tables_present",
+      "passed": true,
+      "detail": "tables"
+    },
+    {
+      "name": "figures_present",
+      "passed": true,
+      "detail": "figures"
+    },
+    {
+      "name": "chinese_report",
+      "passed": true,
+      "detail": "/home/sleep/tianyu/pac-rule-interface/实验总结/28-Select-first机制贡献与零信息基线验证.md"
+    },
+    {
+      "name": "cache_audit_passed",
+      "passed": true,
+      "detail": "Round 27 cache loaded; no new candidates or teachers generated"
+    },
+    {
+      "name": "score_sensitivity_holds",
+      "passed": true,
+      "detail": "0.02000000242479194"
+    },
+    {
+      "name": "onehot_sensitivity_holds",
+      "passed": true,
+      "detail": "1.4142135623730951"
+    },
+    {
+      "name": "mean_sensitivity_holds",
+      "passed": true,
+      "detail": "0.020000001793955415"
+    },
+    {
+      "name": "no_raw_dialogues_in_json",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

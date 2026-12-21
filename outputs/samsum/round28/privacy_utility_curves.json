@@ -1,0 +1,681 @@
+{
+  "pac_select": [
+    {
+      "bound": 0.51,
+      "mi": 0.00020001333546709743,
+      "rougeL": 29.602410335943446,
+      "fidelity": 0.632725,
+      "attack": 0.497875,
+      "mode_agreement": 0.6377,
+      "sessions": 400
+    },
+    {
+      "bound": 0.525,
+      "mi": 0.0012505213548653082,
+      "rougeL": 29.60950087512877,
+      "fidelity": 0.6351,
+      "attack": 0.5045000000000001,
+      "mode_agreement": 0.638525,
+      "sessions": 400
+    },
+    {
+      "bound": 0.55,
+      "mi": 0.005008366846356804,
+      "rougeL": 29.597568342192183,
+      "fidelity": 0.641675,
+      "attack": 0.5033124999999999,
+      "mode_agreement": 0.642875,
+      "sessions": 400
+    },
+    {
+      "bound": 0.575,
+      "mi": 0.01129257182916188,
+      "rougeL": 29.613905847244187,
+      "fidelity": 0.6451749999999999,
+      "attack": 0.50045,
+      "mode_agreement": 0.6443,
+      "sessions": 400
+    },
+    {
+      "bound": 0.6,
+      "mi": 0.02013551355068882,
+      "rougeL": 29.615983072607328,
+      "fidelity": 0.6433150000000001,
+      "attack": 0.5067425,
+      "mode_agreement": 0.64385,
+      "sessions": 2000
+    },
+    {
+      "bound": 0.625,
+      "mi": 0.031583942401963216,
+      "rougeL": 29.60639576807782,
+      "fidelity": 0.649,
+      "attack": 0.5126875,
+      "mode_agreement": 0.64955,
+      "sessions": 400
+    },
+    {
+      "bound": 0.65,
+      "mi": 0.04570054152531278,
+      "rougeL": 29.60650261523502,
+      "fidelity": 0.65035,
+      "attack": 0.5100874999999999,
+      "mode_agreement": 0.649925,
+      "sessions": 400
+    },
+    {
+      "bound": 0.7,
+      "mi": 0.08228287850505178,
+      "rougeL": 29.6264311072473,
+      "fidelity": 0.65675,
+      "attack": 0.5164875,
+      "mode_agreement": 0.65245,
+      "sessions": 400
+    },
+    {
+      "bound": 0.75,
+      "mi": 0.13081203594113694,
+      "rougeL": 29.618147582040844,
+      "fidelity": 0.6608750000000001,
+      "attack": 0.5106999999999999,
+      "mode_agreement": 0.65755,
+      "sessions": 400
+    },
+    {
+      "bound": 0.8,
+      "mi": 0.19274475702175742,
+      "rougeL": 29.611560236769886,
+      "fidelity": 0.6725749999999999,
+      "attack": 0.5214,
+      "mode_agreement": 0.665775,
+      "sessions": 400
+    },
+    {
+      "bound": 0.9,
+      "mi": 0.3680642071684971,
+      "rougeL": 29.636976347547545,
+      "fidelity": 0.6797249999999999,
+      "attack": 0.5272249999999999,
+      "mode_agreement": 0.674025,
+      "sessions": 400
+    },
+    {
+      "bound": 0.95,
+      "mi": 0.4946319372140726,
+      "rougeL": 29.61761995599122,
+      "fidelity": 0.685575,
+      "attack": 0.5347750000000001,
+      "mode_agreement": 0.68,
+      "sessions": 400
+    },
+    {
+      "bound": 0.99,
+      "mi": 0.637145646205098,
+      "rougeL": 29.641752392413146,
+      "fidelity": 0.69375,
+      "attack": 0.54655,
+      "mode_agreement": 0.685325,
+      "sessions": 400
+    }
+  ],
+  "pac_mean": [
+    {
+      "bound": 0.51,
+      "mi": 0.00020001333546709743,
+      "rougeL": 27.007582711014383,
+      "fidelity": 0.009925,
+      "attack": 0.5008125,
+      "mode_agreement": 0.010325,
+      "sessions": 400
+    },
+    {
+      "bound": 0.525,
+      "mi": 0.0012505213548653082,
+      "rougeL": 27.125374104752048,
+      "fidelity": 0.0106,
+      "attack": 0.5062000000000001,
+      "mode_agreement": 0.0112,
+      "sessions": 400
+    },
+    {
+      "bound": 0.55,
+      "mi": 0.005008366846356804,
+      "rougeL": 27.147189486152335,
+      "fidelity": 0.0103,
+      "attack": 0.5115625,
+      "mode_agreement": 0.0109,
+      "sessions": 400
+    },
+    {
+      "bound": 0.575,
+      "mi": 0.01129257182916188,
+      "rougeL": 27.18136129195589,
+      "fidelity": 0.012924999999999999,
+      "attack": 0.5097375,
+      "mode_agreement": 0.0135,
+      "sessions": 400
+    },
+    {
+      "bound": 0.6,
+      "mi": 0.02013551355068882,
+      "rougeL": 27.30417073132853,
+      "fidelity": 0.013774999999999999,
+      "attack": 0.5107475,
+      "mode_agreement": 0.01416,
+      "sessions": 2000
+    },
+    {
+      "bound": 0.625,
+      "mi": 0.031583942401963216,
+      "rougeL": 27.391248182015083,
+      "fidelity": 0.015425000000000001,
+      "attack": 0.5168125,
+      "mode_agreement": 0.016075,
+      "sessions": 400
+    },
+    {
+      "bound": 0.65,
+      "mi": 0.04570054152531278,
+      "rougeL": 27.457612290458723,
+      "fidelity": 0.016800000000000002,
+      "attack": 0.5200625,
+      "mode_agreement": 0.017175,
+      "sessions": 400
+    },
+    {
+      "bound": 0.7,
+      "mi": 0.08228287850505178,
+      "rougeL": 27.56465433191324,
+      "fidelity": 0.018675,
+      "attack": 0.525175,
+      "mode_agreement": 0.01905,
+      "sessions": 400
+    },
+    {
+      "bound": 0.75,
+      "mi": 0.13081203594113694,
+      "rougeL": 27.719716268822637,
+      "fidelity": 0.0226,
+      "attack": 0.5329125,
+      "mode_agreement": 0.0231,
+      "sessions": 400
+    },
+    {
+      "bound": 0.8,
+      "mi": 0.19274475702175742,
+      "rougeL": 27.84063703074853,
+      "fidelity": 0.027800000000000002,
+      "attack": 0.5354,
+      "mode_agreement": 0.028325,
+      "sessions": 400
+    },
+    {
+      "bound": 0.9,
+      "mi": 0.3680642071684971,
+      "rougeL": 28.03413917903094,
+      "fidelity": 0.036425,
+      "attack": 0.5460375,
+      "mode_agreement": 0.036625,
+      "sessions": 400
+    },
+    {
+      "bound": 0.95,
+      "mi": 0.4946319372140726,
+      "rougeL": 28.214701391210284,
+      "fidelity": 0.04565,
+      "attack": 0.5546,
+      "mode_agreement": 0.046025,
+      "sessions": 400
+    },
+    {
+      "bound": 0.99,
+      "mi": 0.637145646205098,
+      "rougeL": 28.301539242451927,
+      "fidelity": 0.05002499999999999,
+      "attack": 0.5683875,
+      "mode_agreement": 0.05125,
+      "sessions": 400
+    }
+  ],
+  "g5_select_fw_support": [
+    {
+      "bound": 0.51,
+      "mi": 0.00020001333546709743,
+      "rougeL": 29.564220845380508,
+      "fidelity": 0.622175,
+      "attack": 0.5057625,
+      "mode_agreement": 0.62055,
+      "sessions": 400
+    },
+    {
+      "bound": 0.525,
+      "mi": 0.0012505213548653082,
+      "rougeL": 29.541986243012282,
+      "fidelity": 0.6236,
+      "attack": 0.5084375,
+      "mode_agreement": 0.62135,
+      "sessions": 400
+    },
+    {
+      "bound": 0.55,
+      "mi": 0.005008366846356804,
+      "rougeL": 29.539379427427008,
+      "fidelity": 0.6283,
+      "attack": 0.5085999999999999,
+      "mode_agreement": 0.6228,
+      "sessions": 400
+    },
+    {
+      "bound": 0.575,
+      "mi": 0.01129257182916188,
+      "rougeL": 29.54158179594139,
+      "fidelity": 0.629125,
+      "attack": 0.50735,
+      "mode_agreement": 0.6274,
+      "sessions": 400
+    },
+    {
+      "bound": 0.6,
+      "mi": 0.02013551355068882,
+      "rougeL": 29.561850729292082,
+      "fidelity": 0.63625,
+      "attack": 0.5187350000000001,
+      "mode_agreement": 0.63131,
+      "sessions": 2000
+    },
+    {
+      "bound": 0.625,
+      "mi": 0.031583942401963216,
+      "rougeL": 29.559425679980812,
+      "fidelity": 0.6396,
+      "attack": 0.5232125,
+      "mode_agreement": 0.632275,
+      "sessions": 400
+    },
+    {
+      "bound": 0.65,
+      "mi": 0.04570054152531278,
+      "rougeL": 29.58268176731535,
+      "fidelity": 0.6438749999999999,
+      "attack": 0.530825,
+      "mode_agreement": 0.6372,
+      "sessions": 400
+    },
+    {
+      "bound": 0.7,
+      "mi": 0.08228287850505178,
+      "rougeL": 29.564589163648037,
+      "fidelity": 0.656075,
+      "attack": 0.5420125,
+      "mode_agreement": 0.642725,
+      "sessions": 400
+    },
+    {
+      "bound": 0.75,
+      "mi": 0.13081203594113694,
+      "rougeL": 29.55938273767137,
+      "fidelity": 0.6651249999999999,
+      "attack": 0.562325,
+      "mode_agreement": 0.651875,
+      "sessions": 400
+    },
+    {
+      "bound": 0.8,
+      "mi": 0.19274475702175742,
+      "rougeL": 29.58024851441626,
+      "fidelity": 0.676175,
+      "attack": 0.5884625,
+      "mode_agreement": 0.65655,
+      "sessions": 400
+    },
+    {
+      "bound": 0.9,
+      "mi": 0.3680642071684971,
+      "rougeL": 29.5967264203436,
+      "fidelity": 0.703425,
+      "attack": 0.666275,
+      "mode_agreement": 0.676475,
+      "sessions": 400
+    },
+    {
+      "bound": 0.95,
+      "mi": 0.4946319372140726,
+      "rougeL": 29.619029250889728,
+      "fidelity": 0.7356,
+      "attack": 0.7791,
+      "mode_agreement": 0.69775,
+      "sessions": 400
+    },
+    {
+      "bound": 0.99,
+      "mi": 0.637145646205098,
+      "rougeL": 29.624550544096685,
+      "fidelity": 0.7807499999999998,
+      "attack": 0.9369124999999999,
+      "mode_agreement": 0.72745,
+      "sessions": 400
+    }
+  ],
+  "g7_select_iso_mi": [
+    {
+      "bound": 0.51,
+      "mi": 0.00020001333546709743,
+      "rougeL": 29.542380848782507,
+      "fidelity": 0.618575,
+      "attack": 0.49638750000000004,
+      "mode_agreement": 0.618025,
+      "sessions": 400
+    },
+    {
+      "bound": 0.525,
+      "mi": 0.0012505213548653082,
+      "rougeL": 29.55078671624985,
+      "fidelity": 0.6214,
+      "attack": 0.50235,
+      "mode_agreement": 0.620875,
+      "sessions": 400
+    },
+    {
+      "bound": 0.55,
+      "mi": 0.005008366846356804,
+      "rougeL": 29.53741419280079,
+      "fidelity": 0.621175,
+      "attack": 0.49852500000000005,
+      "mode_agreement": 0.62105,
+      "sessions": 400
+    },
+    {
+      "bound": 0.575,
+      "mi": 0.01129257182916188,
+      "rougeL": 29.546441111769283,
+      "fidelity": 0.626625,
+      "attack": 0.5050125,
+      "mode_agreement": 0.6263,
+      "sessions": 400
+    },
+    {
+      "bound": 0.6,
+      "mi": 0.02013551355068882,
+      "rougeL": 29.5515956161168,
+      "fidelity": 0.62963,
+      "attack": 0.5056900000000001,
+      "mode_agreement": 0.627185,
+      "sessions": 2000
+    },
+    {
+      "bound": 0.625,
+      "mi": 0.031583942401963216,
+      "rougeL": 29.56028501818854,
+      "fidelity": 0.6309,
+      "attack": 0.511325,
+      "mode_agreement": 0.62815,
+      "sessions": 400
+    },
+    {
+      "bound": 0.65,
+      "mi": 0.04570054152531278,
+      "rougeL": 29.54528126861974,
+      "fidelity": 0.6353500000000001,
+      "attack": 0.5118125,
+      "mode_agreement": 0.632575,
+      "sessions": 400
+    },
+    {
+      "bound": 0.7,
+      "mi": 0.08228287850505178,
+      "rougeL": 29.564048904089574,
+      "fidelity": 0.63945,
+      "attack": 0.5177499999999999,
+      "mode_agreement": 0.63625,
+      "sessions": 400
+    },
+    {
+      "bound": 0.75,
+      "mi": 0.13081203594113694,
+      "rougeL": 29.552765117151065,
+      "fidelity": 0.64445,
+      "attack": 0.513275,
+      "mode_agreement": 0.6412,
+      "sessions": 400
+    },
+    {
+      "bound": 0.8,
+      "mi": 0.19274475702175742,
+      "rougeL": 29.562357516870698,
+      "fidelity": 0.6497499999999999,
+      "attack": 0.5209125,
+      "mode_agreement": 0.64555,
+      "sessions": 400
+    },
+    {
+      "bound": 0.9,
+      "mi": 0.3680642071684971,
+      "rougeL": 29.558608062241237,
+      "fidelity": 0.6671250000000001,
+      "attack": 0.5343,
+      "mode_agreement": 0.660925,
+      "sessions": 400
+    },
+    {
+      "bound": 0.95,
+      "mi": 0.4946319372140726,
+      "rougeL": 29.555867637642443,
+      "fidelity": 0.671075,
+      "attack": 0.5332125,
+      "mode_agreement": 0.660075,
+      "sessions": 400
+    },
+    {
+      "bound": 0.99,
+      "mi": 0.637145646205098,
+      "rougeL": 29.5580573960189,
+      "fidelity": 0.6810499999999999,
+      "attack": 0.545475,
+      "mode_agreement": 0.6677,
+      "sessions": 400
+    }
+  ],
+  "g1_mean_r17": [
+    {
+      "bound": 0.51,
+      "mi": 0.00020001333546709743,
+      "rougeL": 26.344856143182,
+      "fidelity": 0.004825,
+      "attack": 0.5001000000000001,
+      "mode_agreement": 0.004875,
+      "sessions": 400
+    },
+    {
+      "bound": 0.525,
+      "mi": 0.0012505213548653082,
+      "rougeL": 26.372906713126138,
+      "fidelity": 0.0033750000000000004,
+      "attack": 0.5037874999999999,
+      "mode_agreement": 0.0037,
+      "sessions": 400
+    },
+    {
+      "bound": 0.55,
+      "mi": 0.005008366846356804,
+      "rougeL": 26.369722032766685,
+      "fidelity": 0.00485,
+      "attack": 0.49477499999999996,
+      "mode_agreement": 0.004975,
+      "sessions": 400
+    },
+    {
+      "bound": 0.575,
+      "mi": 0.01129257182916188,
+      "rougeL": 26.379979499120648,
+      "fidelity": 0.004475,
+      "attack": 0.49692499999999995,
+      "mode_agreement": 0.004525,
+      "sessions": 400
+    },
+    {
+      "bound": 0.6,
+      "mi": 0.02013551355068882,
+      "rougeL": 26.390290474108763,
+      "fidelity": 0.004955,
+      "attack": 0.5004475,
+      "mode_agreement": 0.005115,
+      "sessions": 2000
+    },
+    {
+      "bound": 0.625,
+      "mi": 0.031583942401963216,
+      "rougeL": 26.414889045840813,
+      "fidelity": 0.0045000000000000005,
+      "attack": 0.505075,
+      "mode_agreement": 0.004475,
+      "sessions": 400
+    },
+    {
+      "bound": 0.65,
+      "mi": 0.04570054152531278,
+      "rougeL": 26.403215021570087,
+      "fidelity": 0.0049,
+      "attack": 0.496775,
+      "mode_agreement": 0.004825,
+      "sessions": 400
+    },
+    {
+      "bound": 0.7,
+      "mi": 0.08228287850505178,
+      "rougeL": 26.368256679615914,
+      "fidelity": 0.004175000000000001,
+      "attack": 0.49382500000000007,
+      "mode_agreement": 0.0042,
+      "sessions": 400
+    },
+    {
+      "bound": 0.75,
+      "mi": 0.13081203594113694,
+      "rougeL": 26.453726783854265,
+      "fidelity": 0.00485,
+      "attack": 0.5001875,
+      "mode_agreement": 0.0049,
+      "sessions": 400
+    },
+    {
+      "bound": 0.8,
+      "mi": 0.19274475702175742,
+      "rougeL": 26.453000894942836,
+      "fidelity": 0.00435,
+      "attack": 0.5050625,
+      "mode_agreement": 0.004425,
+      "sessions": 400
+    },
+    {
+      "bound": 0.9,
+      "mi": 0.3680642071684971,
+      "rougeL": 26.431624461439718,
+      "fidelity": 0.00495,
+      "attack": 0.4996625,
+      "mode_agreement": 0.005,
+      "sessions": 400
+    },
+    {
+      "bound": 0.95,
+      "mi": 0.4946319372140726,
+      "rougeL": 26.439948773162925,
+      "fidelity": 0.005025000000000001,
+      "attack": 0.5046,
+      "mode_agreement": 0.00535,
+      "sessions": 400
+    },
+    {
+      "bound": 0.99,
+      "mi": 0.637145646205098,
+      "rougeL": 26.441105927608806,
+      "fidelity": 0.005375000000000001,
+      "attack": 0.49695000000000006,
+      "mode_agreement": 0.005325,
+      "sessions": 400
+    }
+  ],
+  "pac_select_fidelity": [
+    {
+      "bound": 0.51,
+      "fidelity": 0.632725
+    },
+    {
+      "bound": 0.525,
+      "fidelity": 0.6351
+    },
+    {
+      "bound": 0.55,
+      "fidelity": 0.641675
+    },
+    {
+      "bound": 0.575,
+      "fidelity": 0.6451749999999999
+    },
+    {
+      "bound": 0.6,
+      "fidelity": 0.6433150000000001
+    },
+    {
+      "bound": 0.625,
+      "fidelity": 0.649
+    },
+    {
+      "bound": 0.65,
+      "fidelity": 0.65035
+    },
+    {
+      "bound": 0.7,
+      "fidelity": 0.65675
+    },
+    {
+      "bound": 0.75,
+      "fidelity": 0.6608750000000001
+    },
+    {
+      "bound": 0.8,
+      "fidelity": 0.6725749999999999
+    },
+    {
+      "bound": 0.9,
+      "fidelity": 0.6797249999999999
+    },
+    {
+      "bound": 0.95,
+      "fidelity": 0.685575
+    },
+    {
+      "bound": 0.99,
+      "fidelity": 0.69375
+    }
+  ],
+  "round27_reference_budgets": [
+    {
+      "name": "mia060",
+      "mi": 0.02013551355068882,
+      "bound": 0.5999999999999993,
+      "nearest_curve_bound": 0.6,
+      "pac_select_rougeL": 29.615983072607328
+    },
+    {
+      "name": "eps1",
+      "mi": 0.11095751920264993,
+      "bound": 0.7310720257010733,
+      "nearest_curve_bound": 0.75,
+      "pac_select_rougeL": 29.618147582040844
+    },
+    {
+      "name": "eps3",
+      "mi": 0.5022893233967145,
+      "bound": 0.9525764981160357,
+      "nearest_curve_bound": 0.95,
+      "pac_select_rougeL": 29.61761995599122
+    },
+    {
+      "name": "eps8",
+      "mi": 0.6901291072837898,
+      "bound": 0.9996646666370396,
+      "nearest_curve_bound": 0.99,
+      "pac_select_rougeL": 29.641752392413146
+    }
+  ]
+}

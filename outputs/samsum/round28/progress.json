@@ -1,0 +1,14 @@
+{
+  "stage": "done",
+  "experiment_status": "SUCCESS",
+  "updated": "2026-12-21 03:39:28",
+  "completed_stages": [
+    "cache_audit",
+    "reproduction",
+    "zero_mi",
+    "dp",
+    "main_sim",
+    "curves",
+    "analysis"
+  ]
+}

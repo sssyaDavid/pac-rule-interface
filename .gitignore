@@ -5,4 +5,8 @@
 data_external/
 outputs/samsum/round27*/text_cache/
 outputs/samsum/round27*/arrays/
+# Round 28 local simulation caches
+outputs/samsum/round28*/cache/
+outputs/samsum/round28*/arrays/
+outputs/samsum/round28*/*.npz
 __pycache__/

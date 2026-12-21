@@ -1,0 +1,329 @@
+{
+  "dp": {
+    "d1": "Round 27 original DP-ESA accounting reused without changing noise",
+    "sensitivity_checks": {
+      "score_linf_max_observed": 0.02000000242479194,
+      "score_linf_bound": 0.02,
+      "score_bound_holds": true,
+      "mean_l2_max_observed": 0.020000001793955415,
+      "mean_l2_bound": 0.02,
+      "mean_bound_holds": true,
+      "onehot_l2_max_observed": 1.4142135623730951,
+      "onehot_l2_bound": 1.4142135623730951,
+      "onehot_bound_holds": true,
+      "score_vector_l2_bound": 0.2,
+      "pac_score_linf_max_observed": 0.020000002313475096,
+      "note": "Observed maxima use an opposite-vector replacement, which saturates the unit-norm bound."
+    },
+    "d2": {
+      "d2_select_gauss_dp_eps0.5": {
+        "epsilon_target": 0.5,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 1.4142135623730951,
+        "session_l2_sensitivity": 14.142135623730951,
+        "n_queries": 100,
+        "sigma_analytic": 88.38829430703753,
+        "sigma_classic": 127.28947233043486,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.48996859707932894,
+          0.5000141165466238,
+          0.5100596339419907
+        ]
+      },
+      "d2_select_gauss_dp_eps1": {
+        "epsilon_target": 1.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 1.4142135623730951,
+        "session_l2_sensitivity": 14.142135623730951,
+        "n_queries": 100,
+        "sigma_analytic": 47.45965540853587,
+        "sigma_classic": 63.64473616521743,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.9899294421024288,
+          1.0000096117637776,
+          1.0100897749984667
+        ]
+      },
+      "d2_select_gauss_dp_eps3": {
+        "epsilon_target": 3.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 1.4142135623730951,
+        "session_l2_sensitivity": 14.142135623730951,
+        "n_queries": 100,
+        "sigma_analytic": 18.03506596870524,
+        "sigma_classic": 21.214912055072478,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          2.989800394916083,
+          3.000001061869398,
+          3.0102016885635656
+        ]
+      },
+      "d2_select_gauss_dp_eps8": {
+        "epsilon_target": 8.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 1.4142135623730951,
+        "session_l2_sensitivity": 14.142135623730951,
+        "n_queries": 100,
+        "sigma_analytic": 7.931196418223255,
+        "sigma_classic": 7.955592020652179,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          7.989555618342857,
+          7.999999575500615,
+          8.010444818738922
+        ]
+      },
+      "d2_select_gauss_dp_eps16": {
+        "epsilon_target": 16.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 1.4142135623730951,
+        "session_l2_sensitivity": 14.142135623730951,
+        "n_queries": 100,
+        "sigma_analytic": 4.60962060703003,
+        "sigma_classic": 3.9777960103260894,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          15.989244884826755,
+          16.000000275128503,
+          16.010756276800215
+        ]
+      }
+    },
+    "d3": {
+      "d3_exp_mech_eps0.5": {
+        "session_epsilon_basic": 0.5,
+        "per_query_epsilon_basic": 0.005,
+        "advanced_composition_epsilon": 0.22503140004920646,
+        "delta": 5e-05,
+        "score_sensitivity": 0.02,
+        "sensitivity_verified": true,
+        "composition": "basic composition is the certified session guarantee; advanced composition is reported as a tighter bound under standard adaptive composition"
+      },
+      "d3_exp_mech_eps1": {
+        "session_epsilon_basic": 1.0,
+        "per_query_epsilon_basic": 0.01,
+        "advanced_composition_epsilon": 0.4551004463231799,
+        "delta": 5e-05,
+        "score_sensitivity": 0.02,
+        "sensitivity_verified": true,
+        "composition": "basic composition is the certified session guarantee; advanced composition is reported as a tighter bound under standard adaptive composition"
+      },
+      "d3_exp_mech_eps3": {
+        "session_epsilon_basic": 3.0,
+        "per_query_epsilon_basic": 0.03,
+        "advanced_composition_epsilon": 1.4265144395775866,
+        "delta": 5e-05,
+        "score_sensitivity": 0.02,
+        "sensitivity_verified": true,
+        "composition": "basic composition is the certified session guarantee; advanced composition is reported as a tighter bound under standard adaptive composition"
+      },
+      "d3_exp_mech_eps8": {
+        "session_epsilon_basic": 8.0,
+        "per_query_epsilon_basic": 0.08,
+        "advanced_composition_epsilon": 4.226698775311765,
+        "delta": 5e-05,
+        "score_sensitivity": 0.02,
+        "sensitivity_verified": true,
+        "composition": "basic composition is the certified session guarantee; advanced composition is reported as a tighter bound under standard adaptive composition"
+      },
+      "d3_exp_mech_eps16": {
+        "session_epsilon_basic": 16.0,
+        "per_query_epsilon_basic": 0.16,
+        "advanced_composition_epsilon": 9.896978403693156,
+        "delta": 5e-05,
+        "score_sensitivity": 0.02,
+        "sensitivity_verified": true,
+        "composition": "basic composition is the certified session guarantee; advanced composition is reported as a tighter bound under standard adaptive composition"
+      }
+    },
+    "d4": {
+      "d4_score_gauss_dp_eps0.5": {
+        "epsilon_target": 0.5,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.2,
+        "session_l2_sensitivity": 2.0,
+        "n_queries": 100,
+        "sigma_analytic": 12.499992456403762,
+        "sigma_classic": 18.00144981170158,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.4899685970793502,
+          0.500014116546645,
+          0.5100596339420119
+        ]
+      },
+      "d4_score_gauss_dp_eps1": {
+        "epsilon_target": 1.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.2,
+        "session_l2_sensitivity": 2.0,
+        "n_queries": 100,
+        "sigma_analytic": 6.7118088344304905,
+        "sigma_classic": 9.00072490585079,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.989929442102544,
+          1.0000096117638926,
+          1.010089774998582
+        ]
+      },
+      "d4_score_gauss_dp_eps3": {
+        "epsilon_target": 3.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.2,
+        "session_l2_sensitivity": 2.0,
+        "n_queries": 100,
+        "sigma_analytic": 2.5505434891236436,
+        "sigma_classic": 3.0002416352835968,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          2.989800394916153,
+          3.0000010618694675,
+          3.010201688563635
+        ]
+      },
+      "d4_score_gauss_dp_eps8": {
+        "epsilon_target": 8.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.2,
+        "session_l2_sensitivity": 2.0,
+        "n_queries": 100,
+        "sigma_analytic": 1.121640554049624,
+        "sigma_classic": 1.1250906132313487,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          7.989555618343175,
+          7.999999575500933,
+          8.010444818739243
+        ]
+      },
+      "d4_score_gauss_dp_eps16": {
+        "epsilon_target": 16.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.2,
+        "session_l2_sensitivity": 2.0,
+        "n_queries": 100,
+        "sigma_analytic": 0.6518987979856367,
+        "sigma_classic": 0.5625453066156744,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          15.98924488482592,
+          16.00000027512767,
+          16.010756276799373
+        ]
+      }
+    },
+    "d5": {
+      "d5_mean_gauss_dp_eps0.5": {
+        "epsilon_target": 0.5,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.02,
+        "session_l2_sensitivity": 0.2,
+        "n_queries": 100,
+        "sigma_analytic": 1.2499992456403815,
+        "sigma_classic": 1.800144981170158,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.4899685970793436,
+          0.5000141165466383,
+          0.5100596339420053
+        ]
+      },
+      "d5_mean_gauss_dp_eps1": {
+        "epsilon_target": 1.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.02,
+        "session_l2_sensitivity": 0.2,
+        "n_queries": 100,
+        "sigma_analytic": 0.6711808834430485,
+        "sigma_classic": 0.900072490585079,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          0.9899294421025382,
+          1.0000096117638868,
+          1.0100897749985762
+        ]
+      },
+      "d5_mean_gauss_dp_eps3": {
+        "epsilon_target": 3.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.02,
+        "session_l2_sensitivity": 0.2,
+        "n_queries": 100,
+        "sigma_analytic": 0.25505434891236417,
+        "sigma_classic": 0.30002416352835964,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          2.9898003949159437,
+          3.0000010618692583,
+          3.010201688563426
+        ]
+      },
+      "d5_mean_gauss_dp_eps8": {
+        "epsilon_target": 8.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.02,
+        "session_l2_sensitivity": 0.2,
+        "n_queries": 100,
+        "sigma_analytic": 0.1121640554049624,
+        "sigma_classic": 0.11250906132313487,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          7.989555618343442,
+          7.9999995755012,
+          8.010444818739511
+        ]
+      },
+      "d5_mean_gauss_dp_eps16": {
+        "epsilon_target": 16.0,
+        "delta": 5e-05,
+        "per_query_l2_sensitivity": 0.02,
+        "session_l2_sensitivity": 0.2,
+        "n_queries": 100,
+        "sigma_analytic": 0.06518987979856602,
+        "sigma_classic": 0.05625453066156744,
+        "adjacency": "replace one 4-shot teacher group among 100 fixed active slots",
+        "subsampling_amplification": false,
+        "accountant": "analytic Gaussian (Balle-Wang) on the concatenated session release; PRV re-check",
+        "prv_epsilon_lower_estimate_upper": [
+          15.989244884824638,
+          16.00000027512639,
+          16.010756276798087
+        ]
+      }
+    },
+    "adjacency_d2_d5": "replace one 4-shot teacher group; candidates are public and independent of private data",
+    "no_subsampling_amplification": true
+  }
+}

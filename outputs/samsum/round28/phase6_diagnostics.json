@@ -1,0 +1,48 @@
+{
+  "mean_support_size": 2.23,
+  "mean_entropy": 0.3193595789624711,
+  "mean_max_prob": 0.87046875,
+  "mean_margin": 0.764921875,
+  "mean_cov_rank": 1.23,
+  "pac_agreement_with_world_mode": 0.64385,
+  "pac_true_world_fidelity": 0.6433150000000001,
+  "grouped": [
+    {
+      "support_bucket": "1",
+      "n_queries": 38,
+      "mean_rougeL_pac": 29.314319496148936,
+      "pac_minus_dp": 0.2206798176421275,
+      "pac_minus_zero_mi": 0.0,
+      "mean_cov_rank": 0.0,
+      "mean_support_rouge_gap": 0.0
+    },
+    {
+      "support_bucket": "3-5",
+      "n_queries": 29,
+      "mean_rougeL_pac": 28.743260582345517,
+      "pac_minus_dp": -0.13680170620234103,
+      "pac_minus_zero_mi": 0.16072485450911225,
+      "mean_cov_rank": 2.5172413793103448,
+      "mean_support_rouge_gap": 6.652281104852225
+    },
+    {
+      "support_bucket": "2",
+      "n_queries": 30,
+      "mean_rougeL_pac": 30.95531583926608,
+      "pac_minus_dp": -0.3052057028141396,
+      "pac_minus_zero_mi": -0.0013354156840142295,
+      "mean_cov_rank": 1.0,
+      "mean_support_rouge_gap": 3.521422321078932
+    },
+    {
+      "support_bucket": "6-10",
+      "n_queries": 3,
+      "mean_rougeL_pac": 28.480044780356923,
+      "pac_minus_dp": -0.2923152430697454,
+      "pac_minus_zero_mi": 0.3994804297110098,
+      "mean_cov_rank": 6.666666666666667,
+      "mean_support_rouge_gap": 10.264271925683042
+    }
+  ],
+  "n_per_query": 100
+}
