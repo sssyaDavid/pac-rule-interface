@@ -1,0 +1,78 @@
+{
+  "round": 29,
+  "name": "Round 29 — Decision-Aware Privacy Optimization for Generative In-Context Learning",
+  "nature": "existing-set exploratory study on the already-viewed Round 27 queries; not a new independent confirmatory test",
+  "dataset": "SAMSum",
+  "generator": "Llama-3.1-8B-Instruct",
+  "encoder": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "source_round27": "outputs/samsum/round27",
+  "source_round28": "outputs/samsum/round28",
+  "queries": 100,
+  "candidates": 100,
+  "pac_fixed_groups": 200,
+  "active_teachers_per_world": 100,
+  "shots": 4,
+  "worlds": 128,
+  "session_length": 100,
+  "main_membership_bound": 0.60,
+  "membership_bounds": [0.51, 0.55, 0.60, 0.65, 0.70, 0.80, 0.90, 0.95, 0.99],
+  "include_zero_budget": true,
+  "ranking_convention": "inner_product",
+  "primary_metric": "expected_semantic_regret",
+  "auxiliary_metrics": ["rougeL", "decision_fidelity", "semantic_fidelity"],
+  "main_methods": {
+    "M1": "mean_embedding_pac_dynamic",
+    "M2": "select_first_onehot_pac_dynamic",
+    "M3": "decision_aware_margin_pac_static",
+    "M4": "exact_candidate_projection_pac_static",
+    "M5": "utility_optimized_discrete_teacher_alignment"
+  },
+  "primary_comparisons": [
+    {"id": "C1", "a": "M3", "b": "M1", "metric": "expected_semantic_regret", "direction": "lower_better"},
+    {"id": "C2", "a": "M4", "b": "M1", "metric": "expected_semantic_regret", "direction": "lower_better"},
+    {"id": "C3", "a": "M5", "b": "M1", "metric": "expected_semantic_regret", "direction": "lower_better"},
+    {"id": "C4", "a": "M5", "b": "M2", "metric": "expected_semantic_regret", "direction": "lower_better"},
+    {"id": "C5", "a": "M5", "b": "max_expected_utility", "metric": "expected_semantic_regret", "direction": "lower_better"}
+  ],
+  "static_control_comparisons": [
+    {"id": "S1", "a": "M3", "b": "mean_embedding_pac_static", "metric": "expected_semantic_regret"},
+    {"id": "S2", "a": "M4", "b": "mean_embedding_pac_static", "metric": "expected_semantic_regret"}
+  ],
+  "decision_aware": {
+    "main_weight": "margin",
+    "eta": 0.001,
+    "tau": 0.02,
+    "topk": 5,
+    "eta_grid_exploratory": [0.0001, 0.001, 0.01, 0.1],
+    "hyperparameters_frozen_before_test_rouge": true
+  },
+  "projection_truncation_dims": [2, 4, 8, 16, 32, 64],
+  "discrete": {
+    "main_utility": "teacher_alignment",
+    "combined_alpha": 0.5,
+    "ba_iters": 250,
+    "beta_tol": 1e-10
+  },
+  "sessions": {
+    "smoke_queries": 10,
+    "smoke_sessions": 20,
+    "main_gaussian": 2000,
+    "main_gaussian_min": 500,
+    "sweep_gaussian": 400,
+    "sweep_gaussian_min": 100
+  },
+  "bootstrap_resamples": 10000,
+  "seeds": {
+    "sessions": 29007,
+    "independent_world": 29006,
+    "random_candidate": 29005,
+    "uniform_winners": 29004,
+    "bootstrap": 29008,
+    "discrete_sample": 29009,
+    "robustness": [29011, 29012, 29013]
+  },
+  "forbid_llm_generation": true,
+  "out": "outputs/samsum/round29",
+  "report": "实验总结/29-面向决策效用的PAC隐私聚合优化.md"
+}

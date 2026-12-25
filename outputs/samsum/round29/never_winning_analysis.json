@@ -1,0 +1,951 @@
+{
+  "main": {
+    "method": "utility_optimized_discrete_teacher_alignment",
+    "n": "exact",
+    "rouge1": 38.73185497339397,
+    "rouge2": 15.519503530755497,
+    "rougeL": 29.688278309065417,
+    "decision_fidelity": 0.849784945372762,
+    "decision_fidelity_text": 0.8706388632030944,
+    "semantic_fidelity": 0.9954709729457495,
+    "semantic_regret": 0.00010385427515827328,
+    "nonwinner_rate": 0.024092544298723012,
+    "expected_utility": 0.9206068161063186,
+    "max_mi": 0.000201231062379882,
+    "mean_mi": 1.665305721486269e-05,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "n_mixed": 0,
+    "runtime_seconds": 346.4305384159088,
+    "certified_pac": true,
+    "static": true,
+    "utility": "teacher_alignment",
+    "action_set": "all"
+  },
+  "winner_only": {
+    "method": "utility_optimized_discrete_teacher_winner_only",
+    "n": "exact",
+    "rouge1": 38.731854973361806,
+    "rouge2": 15.519503532738169,
+    "rougeL": 29.688278310889483,
+    "decision_fidelity": 0.8659771659500306,
+    "decision_fidelity_text": 0.8706388618877686,
+    "semantic_fidelity": 0.9954709729514767,
+    "semantic_regret": 0.00010385425958820277,
+    "nonwinner_rate": 0.0,
+    "expected_utility": 0.9206068161218888,
+    "max_mi": 0.00020123106237987488,
+    "mean_mi": 1.6651472730335478e-05,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "n_mixed": 0,
+    "runtime_seconds": 24.24983310699463,
+    "certified_pac": true,
+    "static": true,
+    "utility": "teacher_alignment",
+    "action_set": "winners"
+  },
+  "per_query": [
+    {
+      "query": 0,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 83,
+      "best_nonwinner_mean_utility": 0.8957102886074197,
+      "best_winner_mean_utility": 0.8978257598266285,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 1,
+      "n_winners": 3,
+      "nonwinner_mass": 2.7672513677844966e-12,
+      "best_nonwinner": 8,
+      "best_nonwinner_mean_utility": 0.9403547257257677,
+      "best_winner_mean_utility": 0.9432544657571614,
+      "best_nonwinner_mass": 7.984982339518038e-13
+    },
+    {
+      "query": 2,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 50,
+      "best_nonwinner_mean_utility": 0.956413640433843,
+      "best_winner_mean_utility": 0.9634181920662033,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 3,
+      "n_winners": 2,
+      "nonwinner_mass": 7.345604273714158e-308,
+      "best_nonwinner": 2,
+      "best_nonwinner_mean_utility": 0.947756100320523,
+      "best_winner_mean_utility": 0.9520393149238187,
+      "best_nonwinner_mass": 4.38999093242743e-309
+    },
+    {
+      "query": 4,
+      "n_winners": 2,
+      "nonwinner_mass": 0.4999738843574543,
+      "best_nonwinner": 80,
+      "best_nonwinner_mean_utility": 0.9527477719138705,
+      "best_winner_mean_utility": 0.9527477719138705,
+      "best_nonwinner_mass": 0.4999738843574543
+    },
+    {
+      "query": 5,
+      "n_winners": 2,
+      "nonwinner_mass": 3.381281748937643e-234,
+      "best_nonwinner": 4,
+      "best_nonwinner_mean_utility": 0.8796260405061143,
+      "best_winner_mean_utility": 0.8847770039793856,
+      "best_nonwinner_mass": 7.451451580078229e-293
+    },
+    {
+      "query": 6,
+      "n_winners": 2,
+      "nonwinner_mass": 2.918171722231647e-301,
+      "best_nonwinner": 33,
+      "best_nonwinner_mean_utility": 0.9330571095935705,
+      "best_winner_mean_utility": 0.9348360152298838,
+      "best_nonwinner_mass": 1.4601954926339717e-301
+    },
+    {
+      "query": 7,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 47,
+      "best_nonwinner_mean_utility": 0.8285086818191153,
+      "best_winner_mean_utility": 0.8372704862846868,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 8,
+      "n_winners": 3,
+      "nonwinner_mass": 4.464933171173725e-302,
+      "best_nonwinner": 95,
+      "best_nonwinner_mean_utility": 0.9183744321407029,
+      "best_winner_mean_utility": 0.9239722407323133,
+      "best_nonwinner_mass": 8.409086436715201e-305
+    },
+    {
+      "query": 9,
+      "n_winners": 4,
+      "nonwinner_mass": 4.724782202447741e-302,
+      "best_nonwinner": 62,
+      "best_nonwinner_mean_utility": 0.891253841242521,
+      "best_winner_mean_utility": 0.8942477829693368,
+      "best_nonwinner_mass": 3.3828880123758843e-302
+    },
+    {
+      "query": 10,
+      "n_winners": 4,
+      "nonwinner_mass": 6.231576260869688e-301,
+      "best_nonwinner": 15,
+      "best_nonwinner_mean_utility": 0.9435927965810099,
+      "best_winner_mean_utility": 0.9480079052453116,
+      "best_nonwinner_mass": 1.1236939686621673e-301
+    },
+    {
+      "query": 11,
+      "n_winners": 2,
+      "nonwinner_mass": 1.9093876766589654e-301,
+      "best_nonwinner": 74,
+      "best_nonwinner_mean_utility": 0.9128112432709015,
+      "best_winner_mean_utility": 0.917702090809009,
+      "best_nonwinner_mass": 9.576812558046601e-302
+    },
+    {
+      "query": 12,
+      "n_winners": 3,
+      "nonwinner_mass": 9.394142904075708e-302,
+      "best_nonwinner": 46,
+      "best_nonwinner_mean_utility": 0.9121144196283848,
+      "best_winner_mean_utility": 0.9205491556025945,
+      "best_nonwinner_mass": 2.1751292801107332e-302
+    },
+    {
+      "query": 13,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 55,
+      "best_nonwinner_mean_utility": 0.8410135023284795,
+      "best_winner_mean_utility": 0.8479397172334847,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 14,
+      "n_winners": 6,
+      "nonwinner_mass": 4.695130870264192e-301,
+      "best_nonwinner": 9,
+      "best_nonwinner_mean_utility": 0.947171495561691,
+      "best_winner_mean_utility": 0.9490349148759991,
+      "best_nonwinner_mass": 2.0516060763739548e-301
+    },
+    {
+      "query": 15,
+      "n_winners": 4,
+      "nonwinner_mass": 6.205967974853244e-302,
+      "best_nonwinner": 11,
+      "best_nonwinner_mean_utility": 0.8572428091083575,
+      "best_winner_mean_utility": 0.8634782191925975,
+      "best_nonwinner_mass": 5.494050202869012e-302
+    },
+    {
+      "query": 16,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 43,
+      "best_nonwinner_mean_utility": 0.8849668962282693,
+      "best_winner_mean_utility": 0.8849668962282693,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 17,
+      "n_winners": 3,
+      "nonwinner_mass": 7.635887020115818e-214,
+      "best_nonwinner": 75,
+      "best_nonwinner_mean_utility": 0.9331250261381193,
+      "best_winner_mean_utility": 0.9372134374366273,
+      "best_nonwinner_mass": 7.635887020115818e-214
+    },
+    {
+      "query": 18,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 92,
+      "best_nonwinner_mean_utility": 0.9380259827926768,
+      "best_winner_mean_utility": 0.9433318124006433,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 19,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 12,
+      "best_nonwinner_mean_utility": 0.9648631797184678,
+      "best_winner_mean_utility": 0.9662566685164526,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 20,
+      "n_winners": 3,
+      "nonwinner_mass": 1.2466411832255271e-300,
+      "best_nonwinner": 98,
+      "best_nonwinner_mean_utility": 0.9145317391055692,
+      "best_winner_mean_utility": 0.9217048483457054,
+      "best_nonwinner_mass": 1.654319953831497e-301
+    },
+    {
+      "query": 21,
+      "n_winners": 2,
+      "nonwinner_mass": 2.7305396621626004e-302,
+      "best_nonwinner": 52,
+      "best_nonwinner_mean_utility": 0.903731812831266,
+      "best_winner_mean_utility": 0.9059129702405829,
+      "best_nonwinner_mass": 2.6495675038738554e-302
+    },
+    {
+      "query": 22,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 62,
+      "best_nonwinner_mean_utility": 0.7963466311293091,
+      "best_winner_mean_utility": 0.8072345244256803,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 23,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 60,
+      "best_nonwinner_mean_utility": 0.9269184297543119,
+      "best_winner_mean_utility": 0.9316974247666778,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 24,
+      "n_winners": 4,
+      "nonwinner_mass": 1.6944411445254566e-300,
+      "best_nonwinner": 36,
+      "best_nonwinner_mean_utility": 0.9358511099543281,
+      "best_winner_mean_utility": 0.9369844031795277,
+      "best_nonwinner_mass": 4.676595752655928e-301
+    },
+    {
+      "query": 25,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 17,
+      "best_nonwinner_mean_utility": 0.8867520711084597,
+      "best_winner_mean_utility": 0.8985011601000633,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 26,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 28,
+      "best_nonwinner_mean_utility": 0.8549486507017928,
+      "best_winner_mean_utility": 0.8653836823814972,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 27,
+      "n_winners": 2,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 18,
+      "best_nonwinner_mean_utility": 0.8922917345938876,
+      "best_winner_mean_utility": 0.8959097599254823,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 28,
+      "n_winners": 4,
+      "nonwinner_mass": 3.608720762653639e-220,
+      "best_nonwinner": 51,
+      "best_nonwinner_mean_utility": 0.9432021937960282,
+      "best_winner_mean_utility": 0.9454045556906463,
+      "best_nonwinner_mass": 3.608720762653639e-220
+    },
+    {
+      "query": 29,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 89,
+      "best_nonwinner_mean_utility": 0.9347653996157177,
+      "best_winner_mean_utility": 0.9366575644098986,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 30,
+      "n_winners": 3,
+      "nonwinner_mass": 0.6596878193534201,
+      "best_nonwinner": 74,
+      "best_nonwinner_mean_utility": 0.9372567755256948,
+      "best_winner_mean_utility": 0.9372567805280385,
+      "best_nonwinner_mass": 0.16492195483835503
+    },
+    {
+      "query": 31,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 94,
+      "best_nonwinner_mean_utility": 0.8967299146378094,
+      "best_winner_mean_utility": 0.9011793229397845,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 32,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 52,
+      "best_nonwinner_mean_utility": 0.9206931789508147,
+      "best_winner_mean_utility": 0.9245190860676159,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 33,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 20,
+      "best_nonwinner_mean_utility": 0.9385735378904265,
+      "best_winner_mean_utility": 0.9441410522396854,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 34,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 43,
+      "best_nonwinner_mean_utility": 0.8935434758912125,
+      "best_winner_mean_utility": 0.8982687017144482,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 35,
+      "n_winners": 3,
+      "nonwinner_mass": 2.8595993015071477e-303,
+      "best_nonwinner": 31,
+      "best_nonwinner_mean_utility": 0.9413244938061054,
+      "best_winner_mean_utility": 0.9451833234225561,
+      "best_nonwinner_mass": 1.4121782144955332e-303
+    },
+    {
+      "query": 36,
+      "n_winners": 2,
+      "nonwinner_mass": 0.7499713054246502,
+      "best_nonwinner": 82,
+      "best_nonwinner_mean_utility": 0.8956714953085254,
+      "best_winner_mean_utility": 0.8956714953085254,
+      "best_nonwinner_mass": 0.24999043514155006
+    },
+    {
+      "query": 37,
+      "n_winners": 3,
+      "nonwinner_mass": 2.718121912826194e-300,
+      "best_nonwinner": 78,
+      "best_nonwinner_mean_utility": 0.9021003801854276,
+      "best_winner_mean_utility": 0.9055399372032576,
+      "best_nonwinner_mass": 4.735099901775423e-301
+    },
+    {
+      "query": 38,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 7,
+      "best_nonwinner_mean_utility": 0.9032547400784678,
+      "best_winner_mean_utility": 0.9068493167610019,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 39,
+      "n_winners": 3,
+      "nonwinner_mass": 1.017695247323977e-301,
+      "best_nonwinner": 52,
+      "best_nonwinner_mean_utility": 0.9571295200801494,
+      "best_winner_mean_utility": 0.9588991642317988,
+      "best_nonwinner_mass": 2.786031535508136e-302
+    },
+    {
+      "query": 40,
+      "n_winners": 10,
+      "nonwinner_mass": 9.974378504021938e-301,
+      "best_nonwinner": 72,
+      "best_nonwinner_mean_utility": 0.9229749037801964,
+      "best_winner_mean_utility": 0.9241936999201006,
+      "best_nonwinner_mass": 2.876925142417959e-301
+    },
+    {
+      "query": 41,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 32,
+      "best_nonwinner_mean_utility": 0.9332183951929913,
+      "best_winner_mean_utility": 0.935646566498099,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 42,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 16,
+      "best_nonwinner_mean_utility": 0.9466878605756001,
+      "best_winner_mean_utility": 0.9534436766867697,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 43,
+      "n_winners": 4,
+      "nonwinner_mass": 7.134581774660536e-303,
+      "best_nonwinner": 35,
+      "best_nonwinner_mean_utility": 0.9392959751087787,
+      "best_winner_mean_utility": 0.9420330874481225,
+      "best_nonwinner_mass": 5.4127100765781895e-303
+    },
+    {
+      "query": 44,
+      "n_winners": 3,
+      "nonwinner_mass": 2.915664704823044e-303,
+      "best_nonwinner": 29,
+      "best_nonwinner_mean_utility": 0.9010416919550807,
+      "best_winner_mean_utility": 0.9051214007145816,
+      "best_nonwinner_mass": 1.412537691383475e-304
+    },
+    {
+      "query": 45,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 20,
+      "best_nonwinner_mean_utility": 0.9600856606243329,
+      "best_winner_mean_utility": 0.9600856956140842,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 46,
+      "n_winners": 4,
+      "nonwinner_mass": 1.1105020756359386e-300,
+      "best_nonwinner": 75,
+      "best_nonwinner_mean_utility": 0.9116391549176519,
+      "best_winner_mean_utility": 0.9142532759415024,
+      "best_nonwinner_mass": 2.7960846244990252e-301
+    },
+    {
+      "query": 47,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 0,
+      "best_nonwinner_mean_utility": 0.9373072555371634,
+      "best_winner_mean_utility": 0.9402882112433829,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 48,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 40,
+      "best_nonwinner_mean_utility": 0.9119767724851741,
+      "best_winner_mean_utility": 0.9210273891799517,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 49,
+      "n_winners": 3,
+      "nonwinner_mass": 9.121677796144337e-231,
+      "best_nonwinner": 98,
+      "best_nonwinner_mean_utility": 0.9245631574880071,
+      "best_winner_mean_utility": 0.9265145927456688,
+      "best_nonwinner_mass": 9.121677796144337e-231
+    },
+    {
+      "query": 50,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 21,
+      "best_nonwinner_mean_utility": 0.9286521168031984,
+      "best_winner_mean_utility": 0.9357111899413957,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 51,
+      "n_winners": 4,
+      "nonwinner_mass": 3.890885499463509e-281,
+      "best_nonwinner": 99,
+      "best_nonwinner_mean_utility": 0.8658613036350762,
+      "best_winner_mean_utility": 0.8710971950819978,
+      "best_nonwinner_mass": 1.0397239138276566e-303
+    },
+    {
+      "query": 52,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 65,
+      "best_nonwinner_mean_utility": 0.9028233871627549,
+      "best_winner_mean_utility": 0.9078668545899005,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 53,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 67,
+      "best_nonwinner_mean_utility": 0.9470909229634917,
+      "best_winner_mean_utility": 0.9488509047043502,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 54,
+      "n_winners": 2,
+      "nonwinner_mass": 4.697153303542613e-298,
+      "best_nonwinner": 86,
+      "best_nonwinner_mean_utility": 0.9460355339806907,
+      "best_winner_mean_utility": 0.9473820398175582,
+      "best_nonwinner_mass": 4.697151560030488e-298
+    },
+    {
+      "query": 55,
+      "n_winners": 2,
+      "nonwinner_mass": 1.2879866502803384e-306,
+      "best_nonwinner": 68,
+      "best_nonwinner_mean_utility": 0.9331137440184777,
+      "best_winner_mean_utility": 0.9379742767085818,
+      "best_nonwinner_mass": 6.076437941151395e-307
+    },
+    {
+      "query": 56,
+      "n_winners": 2,
+      "nonwinner_mass": 9.234998944449436e-302,
+      "best_nonwinner": 31,
+      "best_nonwinner_mean_utility": 0.9487240951079059,
+      "best_winner_mean_utility": 0.9529716184255123,
+      "best_nonwinner_mass": 9.32379627823432e-309
+    },
+    {
+      "query": 57,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 42,
+      "best_nonwinner_mean_utility": 0.8496186319573323,
+      "best_winner_mean_utility": 0.8584521779060712,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 58,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 98,
+      "best_nonwinner_mean_utility": 0.9222272248523723,
+      "best_winner_mean_utility": 0.9278478902283026,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 59,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 94,
+      "best_nonwinner_mean_utility": 0.9552333452332895,
+      "best_winner_mean_utility": 0.957970680921526,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 60,
+      "n_winners": 2,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 48,
+      "best_nonwinner_mean_utility": 0.8507122923196387,
+      "best_winner_mean_utility": 0.859447710204624,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 61,
+      "n_winners": 3,
+      "nonwinner_mass": 5.102661044588508e-304,
+      "best_nonwinner": 40,
+      "best_nonwinner_mean_utility": 0.9509312687718263,
+      "best_winner_mean_utility": 0.952628406520617,
+      "best_nonwinner_mass": 5.102661044588505e-304
+    },
+    {
+      "query": 62,
+      "n_winners": 2,
+      "nonwinner_mass": 2.0563402414478248e-303,
+      "best_nonwinner": 89,
+      "best_nonwinner_mean_utility": 0.8971310738756706,
+      "best_winner_mean_utility": 0.9038036227472929,
+      "best_nonwinner_mass": 9.949193197782084e-304
+    },
+    {
+      "query": 63,
+      "n_winners": 2,
+      "nonwinner_mass": 1.1643264522057776e-306,
+      "best_nonwinner": 28,
+      "best_nonwinner_mean_utility": 0.9194943091828404,
+      "best_winner_mean_utility": 0.9225141384246337,
+      "best_nonwinner_mass": 1.1643264522004729e-306
+    },
+    {
+      "query": 64,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 25,
+      "best_nonwinner_mean_utility": 0.9568217852275254,
+      "best_winner_mean_utility": 0.959233960455226,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 65,
+      "n_winners": 2,
+      "nonwinner_mass": 1.4111024307975493e-45,
+      "best_nonwinner": 62,
+      "best_nonwinner_mean_utility": 0.9273900412688614,
+      "best_winner_mean_utility": 0.9279788779144085,
+      "best_nonwinner_mass": 1.4111024307975493e-45
+    },
+    {
+      "query": 66,
+      "n_winners": 2,
+      "nonwinner_mass": 4.5565343454003867e-303,
+      "best_nonwinner": 93,
+      "best_nonwinner_mean_utility": 0.8731232997898959,
+      "best_winner_mean_utility": 0.8757884726529234,
+      "best_nonwinner_mass": 4.0622258273210605e-303
+    },
+    {
+      "query": 67,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 38,
+      "best_nonwinner_mean_utility": 0.9680728042295875,
+      "best_winner_mean_utility": 0.972576520515185,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 68,
+      "n_winners": 2,
+      "nonwinner_mass": 8.909893367123592e-303,
+      "best_nonwinner": 68,
+      "best_nonwinner_mean_utility": 0.9325894736022936,
+      "best_winner_mean_utility": 0.9355688845809899,
+      "best_nonwinner_mass": 7.494904551869524e-303
+    },
+    {
+      "query": 69,
+      "n_winners": 2,
+      "nonwinner_mass": 3.214687491812663e-291,
+      "best_nonwinner": 0,
+      "best_nonwinner_mean_utility": 0.9606512412508386,
+      "best_winner_mean_utility": 0.9619962699613892,
+      "best_nonwinner_mass": 3.2146874918115495e-291
+    },
+    {
+      "query": 70,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 20,
+      "best_nonwinner_mean_utility": 0.9538406141863254,
+      "best_winner_mean_utility": 0.9574158458039714,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 71,
+      "n_winners": 5,
+      "nonwinner_mass": 1.5030816395114965e-301,
+      "best_nonwinner": 21,
+      "best_nonwinner_mean_utility": 0.9075640192028553,
+      "best_winner_mean_utility": 0.9156832316578706,
+      "best_nonwinner_mass": 6.024853170745767e-302
+    },
+    {
+      "query": 72,
+      "n_winners": 5,
+      "nonwinner_mass": 3.538647575269699e-303,
+      "best_nonwinner": 81,
+      "best_nonwinner_mean_utility": 0.9640420124225231,
+      "best_winner_mean_utility": 0.9674359579525752,
+      "best_nonwinner_mass": 2.8528733632878526e-303
+    },
+    {
+      "query": 73,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 9,
+      "best_nonwinner_mean_utility": 0.9211239652477012,
+      "best_winner_mean_utility": 0.9254540211795584,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 74,
+      "n_winners": 2,
+      "nonwinner_mass": 2.202826717237768e-301,
+      "best_nonwinner": 13,
+      "best_nonwinner_mean_utility": 0.877123572909858,
+      "best_winner_mean_utility": 0.8814968952445863,
+      "best_nonwinner_mass": 1.181283717924597e-301
+    },
+    {
+      "query": 75,
+      "n_winners": 2,
+      "nonwinner_mass": 1.4416307573268791e-235,
+      "best_nonwinner": 34,
+      "best_nonwinner_mean_utility": 0.961391235490885,
+      "best_winner_mean_utility": 0.9628646416091087,
+      "best_nonwinner_mass": 1.4416307573268791e-235
+    },
+    {
+      "query": 76,
+      "n_winners": 2,
+      "nonwinner_mass": 6.510460736095719e-304,
+      "best_nonwinner": 77,
+      "best_nonwinner_mean_utility": 0.9228300352656131,
+      "best_winner_mean_utility": 0.9270269005124637,
+      "best_nonwinner_mass": 6.510298029497746e-304
+    },
+    {
+      "query": 77,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 30,
+      "best_nonwinner_mean_utility": 0.923964242165523,
+      "best_winner_mean_utility": 0.9289573289501583,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 78,
+      "n_winners": 3,
+      "nonwinner_mass": 1.4092302827082903e-302,
+      "best_nonwinner": 85,
+      "best_nonwinner_mean_utility": 0.9478706930694855,
+      "best_winner_mean_utility": 0.9524905036150416,
+      "best_nonwinner_mass": 9.114979726998865e-303
+    },
+    {
+      "query": 79,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 25,
+      "best_nonwinner_mean_utility": 0.8946413710172545,
+      "best_winner_mean_utility": 0.8997264660470851,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 80,
+      "n_winners": 4,
+      "nonwinner_mass": 2.1391011026022887e-302,
+      "best_nonwinner": 85,
+      "best_nonwinner_mean_utility": 0.9310575887929659,
+      "best_winner_mean_utility": 0.9348428660151427,
+      "best_nonwinner_mass": 1.46429365565061e-302
+    },
+    {
+      "query": 81,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 73,
+      "best_nonwinner_mean_utility": 0.8904795976902604,
+      "best_winner_mean_utility": 0.9042893358079224,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 82,
+      "n_winners": 3,
+      "nonwinner_mass": 4.4525549459396555e-159,
+      "best_nonwinner": 3,
+      "best_nonwinner_mean_utility": 0.9526674103865066,
+      "best_winner_mean_utility": 0.9529469006475015,
+      "best_nonwinner_mass": 4.4525549459396555e-159
+    },
+    {
+      "query": 83,
+      "n_winners": 3,
+      "nonwinner_mass": 3.021467054462681e-302,
+      "best_nonwinner": 75,
+      "best_nonwinner_mean_utility": 0.8602215425062192,
+      "best_winner_mean_utility": 0.8656527507168241,
+      "best_nonwinner_mass": 2.842357522281478e-302
+    },
+    {
+      "query": 84,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 41,
+      "best_nonwinner_mean_utility": 0.869254662119482,
+      "best_winner_mean_utility": 0.8747069013750588,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 85,
+      "n_winners": 2,
+      "nonwinner_mass": 2.0847677367551084e-301,
+      "best_nonwinner": 90,
+      "best_nonwinner_mean_utility": 0.9352377578055626,
+      "best_winner_mean_utility": 0.9403384227676672,
+      "best_nonwinner_mass": 1.078727198068232e-301
+    },
+    {
+      "query": 86,
+      "n_winners": 2,
+      "nonwinner_mass": 1.0386485159020617e-301,
+      "best_nonwinner": 4,
+      "best_nonwinner_mean_utility": 0.9578890406167562,
+      "best_winner_mean_utility": 0.9610240521228287,
+      "best_nonwinner_mass": 3.914533005529825e-302
+    },
+    {
+      "query": 87,
+      "n_winners": 2,
+      "nonwinner_mass": 7.321090500642927e-306,
+      "best_nonwinner": 0,
+      "best_nonwinner_mean_utility": 0.9407516023303178,
+      "best_winner_mean_utility": 0.9421431267172118,
+      "best_nonwinner_mass": 6.27635339871795e-310
+    },
+    {
+      "query": 88,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 38,
+      "best_nonwinner_mean_utility": 0.9423634099824576,
+      "best_winner_mean_utility": 0.9474784585707824,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 89,
+      "n_winners": 2,
+      "nonwinner_mass": 3.167816876723055e-303,
+      "best_nonwinner": 39,
+      "best_nonwinner_mean_utility": 0.8033749036803279,
+      "best_winner_mean_utility": 0.8117862125413217,
+      "best_nonwinner_mass": 3.16765342048325e-303
+    },
+    {
+      "query": 90,
+      "n_winners": 7,
+      "nonwinner_mass": 4.6792709852802845e-299,
+      "best_nonwinner": 45,
+      "best_nonwinner_mean_utility": 0.9539230589975162,
+      "best_winner_mean_utility": 0.9553692989989752,
+      "best_nonwinner_mass": 9.223945178822834e-301
+    },
+    {
+      "query": 91,
+      "n_winners": 1,
+      "nonwinner_mass": 0.0,
+      "best_nonwinner": 90,
+      "best_nonwinner_mean_utility": 0.9332092628975571,
+      "best_winner_mean_utility": 0.935734305810498,
+      "best_nonwinner_mass": 0.0
+    },
+    {
+      "query": 92,
+      "n_winners": 2,
+      "nonwinner_mass": 7.084134017933965e-303,
+      "best_nonwinner": 62,
+      "best_nonwinner_mean_utility": 0.8655548769856093,
+      "best_winner_mean_utility": 0.8683161788764368,
+      "best_nonwinner_mass": 2.5063755240776013e-303
+    },
+    {
+      "query": 93,
+      "n_winners": 5,
+      "nonwinner_mass": 7.040711960741916e-124,
+      "best_nonwinner": 36,
+      "best_nonwinner_mean_utility": 0.9093827026219374,
+      "best_winner_mean_utility": 0.9108113279013854,
+      "best_nonwinner_mass": 7.040711960741916e-124
+    },
+    {
+      "query": 94,
+      "n_winners": 2,
+      "nonwinner_mass": 4.489700506712606e-301,
+      "best_nonwinner": 81,
+      "best_nonwinner_mean_utility": 0.9372192955988937,
+      "best_winner_mean_utility": 0.939371852921442,
+      "best_nonwinner_mass": 2.056823104306913e-301
+    },
+    {
+      "query": 95,
+      "n_winners": 2,
+      "nonwinner_mass": 5.286314936937607e-305,
+      "best_nonwinner": 27,
+      "best_nonwinner_mean_utility": 0.9098790663752641,
+      "best_winner_mean_utility": 0.9136626304384965,
+      "best_nonwinner_mass": 5.286314936937563e-305
+    },
+    {
+      "query": 96,
+      "n_winners": 2,
+      "nonwinner_mass": 4.4765468482897244e-300,
+      "best_nonwinner": 3,
+      "best_nonwinner_mean_utility": 0.9247265779236924,
+      "best_winner_mean_utility": 0.931944706478282,
+      "best_nonwinner_mass": 5.3038855660465215e-301
+    },
+    {
+      "query": 97,
+      "n_winners": 3,
+      "nonwinner_mass": 2.920417917758028e-302,
+      "best_nonwinner": 14,
+      "best_nonwinner_mean_utility": 0.9135998983283471,
+      "best_winner_mean_utility": 0.918931616548953,
+      "best_nonwinner_mass": 2.920415846285742e-302
+    },
+    {
+      "query": 98,
+      "n_winners": 3,
+      "nonwinner_mass": 5.604017428332269e-274,
+      "best_nonwinner": 45,
+      "best_nonwinner_mean_utility": 0.8935184893512361,
+      "best_winner_mean_utility": 0.8967479947612662,
+      "best_nonwinner_mass": 5.604017428332269e-274
+    },
+    {
+      "query": 99,
+      "n_winners": 2,
+      "nonwinner_mass": 0.49962142073400884,
+      "best_nonwinner": 59,
+      "best_nonwinner_mean_utility": 0.8699891652566243,
+      "best_winner_mean_utility": 0.8699891652566243,
+      "best_nonwinner_mass": 0.49962142073400884
+    }
+  ],
+  "hypothesis": "A candidate that never wins in any individual world may still be optimal under a tight privacy constraint because it provides a good compromise across multiple worlds."
+}

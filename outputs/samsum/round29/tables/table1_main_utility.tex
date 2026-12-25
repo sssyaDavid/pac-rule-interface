@@ -1,0 +1,37 @@
+\begin{tabular}{lllllllll}
+\hline
+method & rouge1 & rouge2 & rougeL & decision_fidelity & semantic_fidelity & semantic_regret & certified_pac & static \\
+\hline
+public\_centroid & 36.180759 & 13.826154 & 28.241057 & 0.114531 & 0.952125 & 0.017034 & False & True \\
+public\_greedy & 36.147391 & 13.193770 & 27.462399 & 0.000000 & 0.927955 & 0.036225 & False & True \\
+nonprivate\_esa & 38.785439 & 15.563356 & 29.754838 & 1.000000 & 1.000000 & 0.000000 & False & False \\
+modal\_winner & 38.731779 & 15.519321 & 29.688084 & 0.870469 & 0.995471 & 0.000104 & False & True \\
+max\_expected\_utility & 38.731779 & 15.519321 & 29.688084 & 0.870469 & 0.995471 & 0.000104 & False & True \\
+public\_random & 35.729731 & 12.627918 & 27.066783 & 0.009935 & 0.916551 & 0.044704 & False & True \\
+independent\_world & 38.790677 & 15.561867 & 29.755761 & 0.819245 & 0.993529 & 0.000222 & True & True \\
+uniform\_winners & 38.619169 & 15.587885 & 29.543149 & 0.618610 & 0.984824 & 0.000903 & True & True \\
+mean\_embedding\_pac\_dynamic & 35.839934 & 12.689520 & 27.304171 & 0.013775 & 0.899122 & 0.058033 & True & False \\
+select\_first\_onehot\_pac\_dynamic & 38.651599 & 15.628702 & 29.615983 & 0.643315 & 0.985949 & 0.000796 & True & False \\
+mean\_embedding\_pac\_static & 35.827615 & 12.691857 & 27.289939 & 0.013595 & 0.898862 & 0.058155 & True & True \\
+select\_first\_onehot\_pac\_static & 38.646500 & 15.626327 & 29.611183 & 0.646095 & 0.986108 & 0.000785 & True & True \\
+decision\_aware\_uniform\_pac\_static & 35.795754 & 12.624962 & 27.205828 & 0.014485 & 0.905195 & 0.052725 & True & True \\
+decision\_aware\_frequency\_pac\_static & 35.697161 & 12.499655 & 27.124730 & 0.001880 & 0.902833 & 0.054293 & True & True \\
+decision\_aware\_margin\_pac\_static & 35.669469 & 12.544396 & 27.157221 & 0.018610 & 0.900284 & 0.057276 & True & True \\
+decision\_aware\_semantic\_pac\_static & 35.820823 & 12.645279 & 27.207280 & 0.015295 & 0.907445 & 0.050819 & True & True \\
+decision\_aware\_topk\_pac\_static & 35.568038 & 12.363310 & 27.011973 & 0.004425 & 0.894646 & 0.061620 & True & True \\
+exact\_candidate\_projection\_pac\_static & 35.799004 & 12.667678 & 27.268592 & 0.014090 & 0.899379 & 0.057759 & True & True \\
+projection\_decision\_aware\_margin\_pac\_static & 35.668370 & 12.568502 & 27.174555 & 0.018620 & 0.900208 & 0.057318 & True & True \\
+truncated\_projection\_pac\_d2 & 35.840853 & 12.643324 & 27.462037 & 0.009180 & 0.889680 & 0.067967 & True & True \\
+truncated\_projection\_pac\_d4 & 35.651414 & 12.629549 & 27.257818 & 0.006705 & 0.892410 & 0.064880 & True & True \\
+truncated\_projection\_pac\_d8 & 35.677234 & 12.566997 & 27.171686 & 0.009465 & 0.894579 & 0.062522 & True & True \\
+truncated\_projection\_pac\_d16 & 35.703470 & 12.589879 & 27.168459 & 0.011535 & 0.897193 & 0.059976 & True & True \\
+truncated\_projection\_pac\_d32 & 35.744345 & 12.619383 & 27.206363 & 0.012510 & 0.898560 & 0.058626 & True & True \\
+truncated\_projection\_pac\_d64 & 35.814807 & 12.659994 & 27.270503 & 0.013340 & 0.899247 & 0.057860 & True & True \\
+utility\_optimized\_discrete\_teacher\_alignment & 38.731855 & 15.519504 & 29.688278 & 0.849785 & 0.995471 & 0.000104 & True & True \\
+utility\_optimized\_discrete\_semantic\_fidelity & 38.772232 & 15.575829 & 29.772231 & 0.849468 & 0.995473 & 0.000105 & True & True \\
+utility\_optimized\_discrete\_decision\_fidelity & 38.735117 & 15.526963 & 29.694137 & 0.870498 & 0.995471 & 0.000104 & True & True \\
+utility\_optimized\_discrete\_combined & 38.736346 & 15.526353 & 29.697878 & 0.849724 & 0.995471 & 0.000104 & True & True \\
+utility\_optimized\_discrete\_teacher\_winner\_only & 38.731855 & 15.519504 & 29.688278 & 0.865977 & 0.995471 & 0.000104 & True & True \\
+zero\_budget\_max\_expected\_utility & 38.731779 & 15.519321 & 29.688084 & 0.870469 & 0.995471 & 0.000104 & True & True \\
+\hline
+\end{tabular}

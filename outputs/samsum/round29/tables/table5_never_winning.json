@@ -1,0 +1,16 @@
+[
+  {
+    "method": "utility_optimized_discrete_teacher_winner_only",
+    "nonwinner_selection_rate": 0.0,
+    "expected_utility": 0.9206068161218888,
+    "semantic_regret": 0.00010385425958820277,
+    "rougeL": 29.688278310889483
+  },
+  {
+    "method": "utility_optimized_discrete_teacher_alignment",
+    "nonwinner_selection_rate": 0.024092544298723012,
+    "expected_utility": 0.9206068161063186,
+    "semantic_regret": 0.00010385427515827328,
+    "rougeL": 29.688278309065417
+  }
+]

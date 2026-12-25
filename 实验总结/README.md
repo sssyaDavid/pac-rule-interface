@@ -63,3 +63,5 @@
 
 第 27 轮在 100 条此前从未使用过的 SAMSum 测试 Query 上，用同一个本地 Llama-3.1-8B-Instruct、同一嵌入和同一批 100 条公开候选，直接比较官方原论文的 DP-ESA 与 Select-first PAC-ESA。官方存档的复现、两种方法的 ROUGE、成对置信区间和效用保留率见报告；DP-ESA ε=1/3/8 的 R-L 为 29.67/29.73/29.73，Select-first PAC-ESA 在 60% 成员上界下的 R-L 为 29.62。PAC 的预算对应点只是成员推断上界参考点，不是等价 DP 保证。
 第 28 轮在 Round 27 已经查看过的 100 条 Query 上拆解 Select-first PAC：零信息基线、正式 DP 对照、有限世界高斯和协方差消融。数字以 `outputs/samsum/round28/` 为准。
+
+第 29 轮在 Round 27 已查看的 100 条 Query 上探索决策效用导向的 PAC 隐私优化。数字以 `outputs/samsum/round29/` 为准。该轮是 existing-set exploratory study。

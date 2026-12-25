@@ -1,0 +1,9 @@
+[
+  {
+    "method": "utility_optimized_discrete_teacher_alignment",
+    "uniform": 0.00010385427515827328,
+    "zero_cost_reallocation": 0.00010385427515827328,
+    "uncertainty_allocation": 0.0001036314234906308,
+    "utility_aware_allocation": 0.000103682680308865
+  }
+]

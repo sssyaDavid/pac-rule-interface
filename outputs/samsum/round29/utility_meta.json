@@ -1,0 +1,15 @@
+{
+  "inner_shape": [
+    100,
+    128,
+    100
+  ],
+  "cosine_shape": [
+    100,
+    128,
+    100
+  ],
+  "inner_cosine_ranking_agreement": 1.0,
+  "disagreeing_queries": 62,
+  "ranking_convention": "inner_product"
+}

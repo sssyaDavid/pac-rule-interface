@@ -1,0 +1,186 @@
+[
+  {
+    "method": "mean_embedding_pac_dynamic",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "select_first_onehot_pac_dynamic",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "mean_embedding_pac_static",
+    "runtime": 5.630343437194824,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 5.630343437194824,
+    "convergence_rate": null
+  },
+  {
+    "method": "select_first_onehot_pac_static",
+    "runtime": 1.185645580291748,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 1.185645580291748,
+    "convergence_rate": null
+  },
+  {
+    "method": "decision_aware_uniform_pac_static",
+    "runtime": 9.674681901931763,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 9.674681901931763,
+    "convergence_rate": null
+  },
+  {
+    "method": "decision_aware_frequency_pac_static",
+    "runtime": 9.698853731155396,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 9.698853731155396,
+    "convergence_rate": null
+  },
+  {
+    "method": "decision_aware_margin_pac_static",
+    "runtime": 9.714121580123901,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 9.714121580123901,
+    "convergence_rate": null
+  },
+  {
+    "method": "decision_aware_semantic_pac_static",
+    "runtime": 9.759043216705322,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 9.759043216705322,
+    "convergence_rate": null
+  },
+  {
+    "method": "decision_aware_topk_pac_static",
+    "runtime": 9.809211492538452,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 9.809211492538452,
+    "convergence_rate": null
+  },
+  {
+    "method": "exact_candidate_projection_pac_static",
+    "runtime": 24.16631293296814,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 24.16631293296814,
+    "convergence_rate": null
+  },
+  {
+    "method": "projection_decision_aware_margin_pac_static",
+    "runtime": 29.74042582511902,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 29.74042582511902,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d2",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d4",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d8",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d16",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d32",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "truncated_projection_pac_d64",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  },
+  {
+    "method": "utility_optimized_discrete_teacher_alignment",
+    "runtime": 346.4305384159088,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 346.4305384159088,
+    "convergence_rate": 0
+  },
+  {
+    "method": "utility_optimized_discrete_semantic_fidelity",
+    "runtime": 74.4562041759491,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 74.4562041759491,
+    "convergence_rate": 0
+  },
+  {
+    "method": "utility_optimized_discrete_decision_fidelity",
+    "runtime": 41.70011782646179,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 41.70011782646179,
+    "convergence_rate": 0
+  },
+  {
+    "method": "utility_optimized_discrete_combined",
+    "runtime": 283.85683274269104,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 283.85683274269104,
+    "convergence_rate": 0
+  },
+  {
+    "method": "utility_optimized_discrete_teacher_winner_only",
+    "runtime": 24.24983310699463,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": 24.24983310699463,
+    "convergence_rate": 0
+  },
+  {
+    "method": "zero_budget_max_expected_utility",
+    "runtime": null,
+    "peak_gpu_memory": 0.0,
+    "peak_cpu_memory": null,
+    "optimization_time": null,
+    "convergence_rate": null
+  }
+]

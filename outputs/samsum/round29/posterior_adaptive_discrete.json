@@ -1,0 +1,8 @@
+{
+  "method": "utility_optimized_discrete_posterior_adaptive",
+  "status": "not_completed",
+  "reason": "P4 posterior-adaptive discrete optimization was still running after the static main experiment, privacy sweep, and budget allocation had finished. It was stopped so that analysis, validation, and upload would not be blocked. No posterior-adaptive utility numbers are reported.",
+  "sessions_planned": 100,
+  "certified_pac": null,
+  "static": false
+}

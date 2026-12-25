@@ -1,0 +1,35 @@
+{
+  "energy": [
+    29.213075508621586,
+    915.9381178403872,
+    88.74590071279871,
+    11713.133189677304,
+    84.10621116006833,
+    23065.457184850144,
+    68.29286260810888,
+    20.962449730134214,
+    40.590302249191744
+  ],
+  "regret": [
+    0.05815471985271214,
+    0.000785278661715106,
+    0.05272457142055489,
+    0.054292518923392354,
+    0.05727586298508193,
+    0.05081850478848589,
+    0.061620127614358144,
+    0.05775901463325061,
+    0.05731807373752125
+  ],
+  "methods": [
+    "mean_embedding_pac_static",
+    "select_first_onehot_pac_static",
+    "decision_aware_uniform_pac_static",
+    "decision_aware_frequency_pac_static",
+    "decision_aware_margin_pac_static",
+    "decision_aware_semantic_pac_static",
+    "decision_aware_topk_pac_static",
+    "exact_candidate_projection_pac_static",
+    "projection_decision_aware_margin_pac_static"
+  ]
+}

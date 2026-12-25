@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-24 18:32:31",
+  "analysis_finished": "2026-12-25 00:05:00",
+  "approx_wall_seconds_until_analysis": null,
+  "peak_cpu_memory_gb_observed": 3.7,
+  "peak_gpu_memory_gb": 0.0,
+  "gpu_note": "nvidia-smi unavailable due to driver/library mismatch; experiment ran on CPU",
+  "unit_tests": "14 passed",
+  "smoke": "passed",
+  "validation": "PASSED",
+  "unfinished": [
+    "posterior_adaptive_discrete",
+    "bertscore"
+  ]
+}

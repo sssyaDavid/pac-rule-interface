@@ -1,0 +1,65 @@
+{
+  "mean_static": {
+    "max_info": 0.00020135513550688828,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 29.213075508621586,
+    "mean_rank": 62.24
+  },
+  "onehot_static": {
+    "max_info": 0.00020135513550688828,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 915.9381178403872,
+    "mean_rank": 1.23
+  },
+  "da_uniform": {
+    "max_info": 0.00020135513624634224,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 88.74590071279871,
+    "mean_rank": 62.24
+  },
+  "da_frequency": {
+    "max_info": 0.00020135513681894478,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 11713.133189677304,
+    "mean_rank": 62.24
+  },
+  "da_margin": {
+    "max_info": 0.00020135513550958496,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 84.10621116006833,
+    "mean_rank": 62.24
+  },
+  "da_semantic": {
+    "max_info": 0.0002013551373810645,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 23065.457184850144,
+    "mean_rank": 62.24
+  },
+  "da_topk": {
+    "max_info": 0.00020135513683085167,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 68.29286260810888,
+    "mean_rank": 62.24
+  },
+  "proj_exact": {
+    "max_info": 0.00020135513550688828,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 20.962449730134214,
+    "mean_rank": 62.13
+  },
+  "proj_da_margin": {
+    "max_info": 0.0002013551355139516,
+    "budget": 0.00020135513550688822,
+    "all_feasible": true,
+    "mean_noise_energy": 40.590302249191744,
+    "mean_rank": 62.13
+  }
+}

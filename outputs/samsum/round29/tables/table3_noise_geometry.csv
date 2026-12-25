@@ -1,0 +1,10 @@
+method,representation_dimension,covariance_rank,noise_energy,weighted_noise_energy,ranking_flip_rate
+mean_embedding_pac_static,384,62.24,29.213075508621586,,0.986405
+select_first_onehot_pac_static,100,1.23,915.9381178403872,,0.353905
+decision_aware_uniform_pac_static,384,62.24,88.74590071279871,,0.985515
+decision_aware_frequency_pac_static,384,62.24,11713.133189677304,,0.99812
+decision_aware_margin_pac_static,384,62.24,84.10621116006833,,0.98139
+decision_aware_semantic_pac_static,384,62.24,23065.457184850144,,0.984705
+decision_aware_topk_pac_static,384,62.24,68.29286260810888,,0.995575
+exact_candidate_projection_pac_static,384,62.13,20.962449730134214,,0.98591
+projection_decision_aware_margin_pac_static,384,62.13,40.590302249191744,,0.98138

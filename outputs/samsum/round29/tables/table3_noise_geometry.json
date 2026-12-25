@@ -1,0 +1,74 @@
+[
+  {
+    "method": "mean_embedding_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 29.213075508621586,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.986405
+  },
+  {
+    "method": "select_first_onehot_pac_static",
+    "representation_dimension": 100,
+    "covariance_rank": 1.23,
+    "noise_energy": 915.9381178403872,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.353905
+  },
+  {
+    "method": "decision_aware_uniform_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 88.74590071279871,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.985515
+  },
+  {
+    "method": "decision_aware_frequency_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 11713.133189677304,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.99812
+  },
+  {
+    "method": "decision_aware_margin_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 84.10621116006833,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.98139
+  },
+  {
+    "method": "decision_aware_semantic_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 23065.457184850144,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.984705
+  },
+  {
+    "method": "decision_aware_topk_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.24,
+    "noise_energy": 68.29286260810888,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.995575
+  },
+  {
+    "method": "exact_candidate_projection_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.13,
+    "noise_energy": 20.962449730134214,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.98591
+  },
+  {
+    "method": "projection_decision_aware_margin_pac_static",
+    "representation_dimension": 384,
+    "covariance_rank": 62.13,
+    "noise_energy": 40.590302249191744,
+    "weighted_noise_energy": null,
+    "ranking_flip_rate": 0.98138
+  }
+]

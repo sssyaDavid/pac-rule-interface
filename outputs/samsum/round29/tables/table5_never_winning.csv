@@ -1,0 +1,3 @@
+method,nonwinner_selection_rate,expected_utility,semantic_regret,rougeL
+utility_optimized_discrete_teacher_winner_only,0.0,0.9206068161218888,0.00010385425958820277,29.688278310889483
+utility_optimized_discrete_teacher_alignment,0.024092544298723012,0.9206068161063186,0.00010385427515827328,29.688278309065417

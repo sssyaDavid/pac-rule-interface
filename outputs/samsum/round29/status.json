@@ -1,0 +1,21 @@
+{
+  "current_phase": "analysis_validated",
+  "completed_tasks": [
+    "diagnostics",
+    "math_checks",
+    "main",
+    "discrete",
+    "sweep_allocation"
+  ],
+  "total_tasks": 10,
+  "failed_tasks": [
+    "posterior_adaptive_not_completed"
+  ],
+  "upload_status": "pending",
+  "smoke": false,
+  "elapsed_time": 9862.682022333145,
+  "git_commit": "51411d64329e894b8add0784bdab98044d8c8576",
+  "peak_cpu_memory_gb": 3.616954803466797,
+  "last_checkpoint": "sweep_allocation",
+  "estimated_remaining_time": 0
+}

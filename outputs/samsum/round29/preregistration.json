@@ -1,0 +1,53 @@
+{
+  "round": 29,
+  "registered_before_new_method_results": true,
+  "study_label": "existing-set exploratory study",
+  "reason": "The 100 Round 27 SAMSum dialogues were already used in Rounds 27 and 28.",
+  "primary_metric": "expected_semantic_regret",
+  "auxiliary_metrics": ["rougeL", "decision_fidelity", "semantic_fidelity"],
+  "main_budget": {
+    "membership_success_bound": 0.60,
+    "B_nats": 0.02013551355068882,
+    "T": 100,
+    "allocation": "uniform b=B/T",
+    "not_dp_epsilon": true
+  },
+  "main_methods": {
+    "M1": "Mean-embedding PAC, original posterior-adaptive protocol",
+    "M2": "Select-first One-hot PAC, original posterior-adaptive protocol",
+    "M3": "Decision-Aware Margin PAC, static Gaussian, eta=0.001, tau=0.02",
+    "M4": "Exact Candidate Projection PAC, static Gaussian",
+    "M5": "Utility-Optimized Discrete Selection, teacher alignment, static channel"
+  },
+  "primary_comparisons": [
+    "M3 vs M1",
+    "M4 vs M1",
+    "M5 vs M1",
+    "M5 vs M2",
+    "M5 vs Maximum Expected Utility Candidate"
+  ],
+  "static_family_comparisons_registered": [
+    "M3 vs static Mean-embedding PAC",
+    "M4 vs static Mean-embedding PAC"
+  ],
+  "frozen_hyperparameters": {
+    "decision_aware_main_weight": "margin",
+    "eta": 0.001,
+    "tau": 0.02,
+    "topk": 5,
+    "combined_utility_alpha": 0.5,
+    "no_independent_development_cache": true,
+    "do_not_select_by_test_rouge": true
+  },
+  "exploratory": [
+    "Decision-Aware Uniform/Frequency/Semantic/Top-k",
+    "truncated projection",
+    "projection plus decision-aware noise",
+    "semantic / decision / combined discrete utilities",
+    "winner-only vs all-candidate discrete selection",
+    "budget allocation",
+    "privacy sweep",
+    "posterior-adaptive discrete selection"
+  ],
+  "do_not_change_main_methods_from_test_results": true
+}
