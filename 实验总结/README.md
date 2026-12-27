@@ -65,3 +65,5 @@
 第 28 轮在 Round 27 已经查看过的 100 条 Query 上拆解 Select-first PAC：零信息基线、正式 DP 对照、有限世界高斯和协方差消融。数字以 `outputs/samsum/round28/` 为准。
 
 第 29 轮在 Round 27 已查看的 100 条 Query 上探索决策效用导向的 PAC 隐私优化。数字以 `outputs/samsum/round29/` 为准。该轮是 existing-set exploratory study。
+
+第 30 轮在 Round 27 已查看的 100 条 Query 上研究 Bayesian decoding、自适应预算和 Semantic MBR。数字以 `outputs/samsum/round30/` 为准。该轮是 existing-set exploratory study。

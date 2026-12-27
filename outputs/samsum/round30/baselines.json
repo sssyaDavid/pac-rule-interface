@@ -1,0 +1,101 @@
+{
+  "deterministic": {
+    "public_centroid": {
+      "rouge1": 36.180759061810065,
+      "rouge2": 13.826154334261833,
+      "rougeL": 28.241057212215644,
+      "fidelity": 0.11453125,
+      "text_fidelity": 0.1146875,
+      "semantic_fidelity": 0.9521245895145757,
+      "semantic_loss": 0.0478754104854243,
+      "regret": 0.01703440332039299,
+      "norm_regret": 0.1239485028175344,
+      "escape": 0.78,
+      "n_sessions": 128
+    },
+    "modal_winner": {
+      "rouge1": 38.73177905430711,
+      "rouge2": 15.519320557352623,
+      "rougeL": 29.68808361153419,
+      "fidelity": 0.87046875,
+      "text_fidelity": 0.870625,
+      "semantic_fidelity": 0.99547050380007,
+      "semantic_loss": 0.004529496199929987,
+      "regret": 0.00010388926899144717,
+      "norm_regret": 0.0009754299673003618,
+      "escape": 0.0,
+      "n_sessions": 128
+    },
+    "max_expected_utility": {
+      "rouge1": 38.73177905430711,
+      "rouge2": 15.519320557352623,
+      "rougeL": 29.68808361153419,
+      "fidelity": 0.87046875,
+      "text_fidelity": 0.870625,
+      "semantic_fidelity": 0.99547050380007,
+      "semantic_loss": 0.004529496199929987,
+      "regret": 0.00010388926899144717,
+      "norm_regret": 0.0009754299673003618,
+      "escape": 0.0,
+      "n_sessions": 128
+    },
+    "nonprivate_esa": {
+      "rouge1": 38.785439110505564,
+      "rouge2": 15.563355750605453,
+      "rougeL": 29.75483787295734,
+      "fidelity": 1.0,
+      "text_fidelity": 1.0,
+      "semantic_fidelity": 1.0000000463773828,
+      "semantic_loss": -4.6377382794914045e-08,
+      "regret": 0.0,
+      "norm_regret": 0.0,
+      "escape": 0.0,
+      "n_sessions": 128
+    },
+    "prior_semantic_mbr": {
+      "rouge1": 38.809484399809065,
+      "rouge2": 15.637950465456216,
+      "rougeL": 29.85183850071281,
+      "fidelity": 0.870234375,
+      "text_fidelity": 0.870390625,
+      "semantic_fidelity": 0.9954710034750162,
+      "semantic_loss": 0.004528996524983956,
+      "regret": 0.00010432266720873106,
+      "norm_regret": 0.0009874774308784979,
+      "escape": 0.0,
+      "n_sessions": 128
+    }
+  },
+  "independent_world": {
+    "rouge1": 38.7823603709466,
+    "rouge2": 15.560133383480904,
+    "rougeL": 29.750639803718304,
+    "fidelity": 0.8179050000000001,
+    "text_fidelity": 0.8181700000000001,
+    "semantic_fidelity": 0.9934892631217678,
+    "semantic_loss": 0.006510736878230949,
+    "regret": 0.00022369049742783947,
+    "norm_regret": 0.0020403029627759817,
+    "escape": 0.0,
+    "n_sessions": 2000,
+    "conditional_mi": 0.0
+  },
+  "round29_reproduction": {
+    "nonprivate_esa_rougeL": 29.75483787295734,
+    "mean_pac_rougeL": 27.304170731328544,
+    "onehot_pac_rougeL": 29.61598307260733,
+    "onehot_pac_fidelity": 0.6433150000000001,
+    "modal_rougeL": 29.68808361153419,
+    "modal_fidelity": 0.87046875,
+    "targets": {
+      "nonprivate_esa": 29.75,
+      "mean_pac": 27.3,
+      "onehot_pac": 29.62,
+      "onehot_fidelity": 0.6433,
+      "modal_rougeL": 29.69,
+      "modal_fidelity": 0.8705
+    },
+    "passed": true,
+    "round29_discrete_rougeL": 29.688278309065417
+  }
+}

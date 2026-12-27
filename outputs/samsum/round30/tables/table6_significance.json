@@ -1,0 +1,101 @@
+[
+  {
+    "comparison": "M1 vs M0",
+    "metric": "fidelity",
+    "mean_diff": 0.22496500000000005,
+    "ci95_low": 0.184174375,
+    "ci95_high": 0.26631687499999995,
+    "p_two_sided": 0.0001,
+    "n_queries": 100,
+    "id": "C1",
+    "p_holm": 0.0009000000000000001
+  },
+  {
+    "comparison": "M2a vs M0",
+    "metric": "fidelity",
+    "mean_diff": 0.002315000000000004,
+    "ci95_low": 0.00018487500000000367,
+    "ci95_high": 0.004530000000000001,
+    "p_two_sided": 0.0377,
+    "n_queries": 100,
+    "id": "C2",
+    "p_holm": 0.26389999999999997
+  },
+  {
+    "comparison": "M2b vs M0",
+    "metric": "fidelity",
+    "mean_diff": -0.0003650000000000006,
+    "ci95_low": -0.0030549999999999965,
+    "ci95_high": 0.002334999999999997,
+    "p_two_sided": 0.79,
+    "n_queries": 100,
+    "id": "C3",
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "M3b vs M1",
+    "metric": "fidelity",
+    "mean_diff": -0.00011999999999999956,
+    "ci95_low": -0.0006149999999999989,
+    "ci95_high": 0.0002700000000000002,
+    "p_two_sided": 0.5495,
+    "n_queries": 100,
+    "id": "C4",
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "M4 vs M1",
+    "metric": "semantic_loss",
+    "mean_diff": -3.135052451503622e-06,
+    "ci95_low": -1.145854167615458e-05,
+    "ci95_high": 2.0533843216437136e-06,
+    "p_two_sided": 0.6204,
+    "n_queries": 100,
+    "id": "C5",
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "M5 vs M0",
+    "metric": "fidelity",
+    "mean_diff": 0.22490000000000004,
+    "ci95_low": 0.183914375,
+    "ci95_high": 0.26721137500000003,
+    "p_two_sided": 0.0001,
+    "n_queries": 100,
+    "id": "C6",
+    "p_holm": 0.0009000000000000001
+  },
+  {
+    "comparison": "M5 vs prior_semantic_mbr",
+    "metric": "semantic_loss",
+    "mean_diff": -1.866507313595708e-05,
+    "ci95_low": -6.990299806075746e-05,
+    "ci95_high": 3.48898009882598e-05,
+    "p_two_sided": 0.4841,
+    "n_queries": 100,
+    "id": "C7",
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "M1 vs modal_winner",
+    "metric": "fidelity",
+    "mean_diff": 0.00045624999999999805,
+    "ci95_low": -0.0007443906250000044,
+    "ci95_high": 0.0017200156249999952,
+    "p_two_sided": 0.4707,
+    "n_queries": 100,
+    "id": "C8",
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "M6 vs max_expected_utility",
+    "metric": "regret",
+    "mean_diff": 4.702950710774677e-07,
+    "ci95_low": -7.158785987520293e-07,
+    "ci95_high": 1.6911349088125223e-06,
+    "p_two_sided": 0.434,
+    "n_queries": 100,
+    "id": "C9",
+    "p_holm": 1.0
+  }
+]

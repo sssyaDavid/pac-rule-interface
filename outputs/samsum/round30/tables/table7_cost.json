@@ -1,0 +1,8 @@
+[
+  {
+    "method": "round30_pipeline",
+    "runtime_seconds": 158.35790395736694,
+    "peak_cpu_memory_gb": 0.91314697265625,
+    "peak_gpu_memory_gb": 0.0
+  }
+]

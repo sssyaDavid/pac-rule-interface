@@ -1,0 +1,18 @@
+{
+  "nonprivate_esa_rougeL": 29.75483787295734,
+  "mean_pac_rougeL": 27.304170731328544,
+  "onehot_pac_rougeL": 29.61598307260733,
+  "onehot_pac_fidelity": 0.6433150000000001,
+  "modal_rougeL": 29.68808361153419,
+  "modal_fidelity": 0.87046875,
+  "targets": {
+    "nonprivate_esa": 29.75,
+    "mean_pac": 27.3,
+    "onehot_pac": 29.62,
+    "onehot_fidelity": 0.6433,
+    "modal_rougeL": 29.69,
+    "modal_fidelity": 0.8705
+  },
+  "passed": true,
+  "round29_discrete_rougeL": 29.688278309065417
+}

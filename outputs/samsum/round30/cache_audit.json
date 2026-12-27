@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "missing": [],
+  "round29_baselines_present": true,
+  "llm_generation": false,
+  "note": "Round 30 reuses Round 27 caches and Round 29 baseline summaries."
+}

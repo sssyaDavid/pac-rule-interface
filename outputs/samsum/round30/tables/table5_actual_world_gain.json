@@ -1,0 +1,44 @@
+[
+  {
+    "method": "M0",
+    "rougeL": 29.61062614859557,
+    "fidelity": 0.6459600000000001,
+    "gain_vs_modal_rougeL": -0.07745746293861742,
+    "gain_vs_independent_rougeL": -0.14001365512273206
+  },
+  {
+    "method": "M1",
+    "rougeL": 29.70044469944863,
+    "fidelity": 0.8709249999999998,
+    "gain_vs_modal_rougeL": 0.012361087914439186,
+    "gain_vs_independent_rougeL": -0.050195104269675446
+  },
+  {
+    "method": "M5",
+    "rougeL": 29.774149024721353,
+    "fidelity": 0.8708599999999999,
+    "gain_vs_modal_rougeL": 0.08606541318715877,
+    "gain_vs_independent_rougeL": 0.02350922100304413
+  },
+  {
+    "method": "nonprivate_esa",
+    "rougeL": 29.75483787295734,
+    "fidelity": 1.0,
+    "gain_vs_modal_rougeL": 0.06675426142314768,
+    "gain_vs_independent_rougeL": 0.004198069239033042
+  },
+  {
+    "method": "independent_world",
+    "rougeL": 29.750639803718304,
+    "fidelity": 0.8179050000000001,
+    "gain_vs_modal_rougeL": 0.06255619218411464,
+    "gain_vs_independent_rougeL": 0.0
+  },
+  {
+    "method": "modal_winner",
+    "rougeL": 29.68808361153419,
+    "fidelity": 0.87046875,
+    "gain_vs_modal_rougeL": 0.0,
+    "gain_vs_independent_rougeL": -0.06255619218411464
+  }
+]

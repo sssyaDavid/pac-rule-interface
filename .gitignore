@@ -15,4 +15,10 @@ outputs/samsum/round29*/arrays/
 outputs/samsum/round29*/*.npz
 outputs/samsum/round29*/run.lock
 outputs/samsum/round29_smoke/
+# Round 30 local simulation caches
+outputs/samsum/round30*/cache/
+outputs/samsum/round30*/*.npz
+outputs/samsum/round30*/run.lock
+outputs/samsum/round30_smoke/
+outputs/samsum/round30_pilot/
 __pycache__/
