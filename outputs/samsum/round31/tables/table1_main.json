@@ -101,13 +101,13 @@
   },
   {
     "method": "M4_voi_weighted_bayesian",
-    "rouge1": 38.74253656322224,
-    "rouge2": 15.54080286046014,
-    "rougeL": 29.708925266233617,
-    "fidelity": 0.870125,
-    "text_fidelity": 0.87025,
-    "semantic_fidelity": 0.9954611545064219,
-    "regret": 0.00010295493911860629
+    "rouge1": 38.757142999694885,
+    "rouge2": 15.577227260570156,
+    "rougeL": 29.73398217479287,
+    "fidelity": 0.871005,
+    "text_fidelity": 0.8711299999999998,
+    "semantic_fidelity": 0.9954799392171432,
+    "regret": 0.00010248018552509916
   },
   {
     "method": "M5_voi_optimized_bayesian",

@@ -61,7 +61,7 @@ def simulate_session(data, world, budgets, rng, query_ids, decode_semantic=True)
         out["prior_semantic"][i] = prior_sem
         true = int(picks_w[world])
         texts = data["cands"][q]
-        sem_changed = float(data["cand"][q, history] @ data["cand"][q, full] < 1.0 - 1e-8)
+        sem_changed = float(history != full and (data["cand"][q, history] @ data["cand"][q, full]) < 1.0 - 1e-6)
         ch = C.classify_change(history, full, true, texts[history], texts[full], texts[true], sem_changed)
         for k, v in ch.items():
             diag[k][i] = v
