@@ -1,0 +1,902 @@
+[
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 87,
+    "query": 0,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.96875,
+    "entropy": 0.15663377172407889,
+    "margin": 0.9453125,
+    "modal": 50,
+    "query": 1,
+    "winner_semantic_distance": 0.026962251334461285
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 54,
+    "query": 2,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 72,
+    "query": 3,
+    "winner_semantic_distance": 0.04658382025578134
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9375,
+    "entropy": 0.2337916587064593,
+    "margin": 0.875,
+    "modal": 32,
+    "query": 4,
+    "winner_semantic_distance": 0.033543942113202996
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.8359375,
+    "entropy": 0.4463454476726184,
+    "margin": 0.671875,
+    "modal": 76,
+    "query": 5,
+    "winner_semantic_distance": 0.041271723650905257
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.6484375,
+    "entropy": 0.6484085257416328,
+    "margin": 0.296875,
+    "modal": 32,
+    "query": 6,
+    "winner_semantic_distance": 0.01714669058407947
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 37,
+    "query": 7,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.8671875,
+    "entropy": 0.4641601745668935,
+    "margin": 0.765625,
+    "modal": 44,
+    "query": 8,
+    "winner_semantic_distance": 0.02816779411489645
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.5546875,
+    "entropy": 1.0469015023023127,
+    "margin": 0.3046875,
+    "modal": 80,
+    "query": 9,
+    "winner_semantic_distance": 0.011796280042127072
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.453125,
+    "entropy": 1.0189079529227572,
+    "margin": 0.0234375,
+    "modal": 20,
+    "query": 10,
+    "winner_semantic_distance": 0.03009945010012105
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.5859375,
+    "entropy": 0.67830307693926,
+    "margin": 0.171875,
+    "modal": 17,
+    "query": 11,
+    "winner_semantic_distance": 0.028640457922700424
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.640625,
+    "entropy": 0.8507411355713335,
+    "margin": 0.3671875,
+    "modal": 14,
+    "query": 12,
+    "winner_semantic_distance": 0.06356213406496958
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 46,
+    "query": 13,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 6,
+    "p_max": 0.5234375,
+    "entropy": 1.3452346042171412,
+    "margin": 0.34375,
+    "modal": 69,
+    "query": 14,
+    "winner_semantic_distance": 0.0385980902059998
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.6953125,
+    "entropy": 0.8045373621876781,
+    "margin": 0.453125,
+    "modal": 84,
+    "query": 15,
+    "winner_semantic_distance": 0.07358433896983296
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 11,
+    "query": 16,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.921875,
+    "entropy": 0.2995630226463796,
+    "margin": 0.8515625,
+    "modal": 37,
+    "query": 17,
+    "winner_semantic_distance": 0.044928621200904684
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 5,
+    "query": 18,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 21,
+    "query": 19,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.484375,
+    "entropy": 0.9484978815910381,
+    "margin": 0.0703125,
+    "modal": 93,
+    "query": 20,
+    "winner_semantic_distance": 0.027321103765556853
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.953125,
+    "entropy": 0.18920898053816695,
+    "margin": 0.90625,
+    "modal": 80,
+    "query": 21,
+    "winner_semantic_distance": 0.04180466065416977
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 80,
+    "query": 22,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 9,
+    "query": 23,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.53125,
+    "entropy": 1.067746677069236,
+    "margin": 0.21875,
+    "modal": 88,
+    "query": 24,
+    "winner_semantic_distance": 0.02003937006991474
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 49,
+    "query": 25,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 52,
+    "query": 26,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 24,
+    "query": 27,
+    "winner_semantic_distance": 0.02640952397018359
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.6953125,
+    "entropy": 0.8552471783937734,
+    "margin": 0.53125,
+    "modal": 18,
+    "query": 28,
+    "winner_semantic_distance": 0.03988616421058866
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 54,
+    "query": 29,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.9453125,
+    "entropy": 0.24481042063449165,
+    "margin": 0.90625,
+    "modal": 43,
+    "query": 30,
+    "winner_semantic_distance": 0.024990170373479725
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 17,
+    "query": 31,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 24,
+    "query": 32,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 13,
+    "query": 33,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 40,
+    "query": 34,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.9140625,
+    "entropy": 0.33378287385334116,
+    "margin": 0.84375,
+    "modal": 98,
+    "query": 35,
+    "winner_semantic_distance": 0.03814367578187294
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.6875,
+    "entropy": 0.6210863745552451,
+    "margin": 0.375,
+    "modal": 7,
+    "query": 36,
+    "winner_semantic_distance": 0.04815863695154521
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.6015625,
+    "entropy": 0.710825828340391,
+    "margin": 0.2109375,
+    "modal": 46,
+    "query": 37,
+    "winner_semantic_distance": 0.09170140793922688
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 50,
+    "query": 38,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.6640625,
+    "entropy": 0.7014981865940436,
+    "margin": 0.34375,
+    "modal": 11,
+    "query": 39,
+    "winner_semantic_distance": 0.021945475326153208
+  },
+  {
+    "winner_count": 10,
+    "p_max": 0.4296875,
+    "entropy": 1.5335731974645388,
+    "margin": 0.140625,
+    "modal": 57,
+    "query": 40,
+    "winner_semantic_distance": 0.03154316707307603
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 75,
+    "query": 41,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 26,
+    "query": 42,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.8359375,
+    "entropy": 0.5656191087154951,
+    "margin": 0.71875,
+    "modal": 11,
+    "query": 43,
+    "winner_semantic_distance": 0.03687991935055457
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.921875,
+    "entropy": 0.2995630226463795,
+    "margin": 0.8515625,
+    "modal": 80,
+    "query": 44,
+    "winner_semantic_distance": 0.054128180800776526
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 70,
+    "query": 45,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.53125,
+    "entropy": 0.9501171222573197,
+    "margin": 0.140625,
+    "modal": 95,
+    "query": 46,
+    "winner_semantic_distance": 0.03315152415795408
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 77,
+    "query": 47,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 89,
+    "query": 48,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.984375,
+    "entropy": 0.091315261764256,
+    "margin": 0.9765625,
+    "modal": 51,
+    "query": 49,
+    "winner_semantic_distance": 0.035041054697082075
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 5,
+    "query": 50,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.7734375,
+    "entropy": 0.7574314627143237,
+    "margin": 0.65625,
+    "modal": 37,
+    "query": 51,
+    "winner_semantic_distance": 0.057673363280479006
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 5,
+    "query": 52,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 70,
+    "query": 53,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.7734375,
+    "entropy": 0.5350892933498348,
+    "margin": 0.546875,
+    "modal": 5,
+    "query": 54,
+    "winner_semantic_distance": 0.01742668996695007
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9453125,
+    "entropy": 0.2120925525087354,
+    "margin": 0.890625,
+    "modal": 90,
+    "query": 55,
+    "winner_semantic_distance": 0.0512348780594194
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.859375,
+    "entropy": 0.40609642111261135,
+    "margin": 0.71875,
+    "modal": 9,
+    "query": 56,
+    "winner_semantic_distance": 0.016739845540775677
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 83,
+    "query": 57,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 62,
+    "query": 58,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 87,
+    "query": 59,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 12,
+    "query": 60,
+    "winner_semantic_distance": 0.060045232354241085
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.953125,
+    "entropy": 0.22170025462691437,
+    "margin": 0.9296875,
+    "modal": 77,
+    "query": 61,
+    "winner_semantic_distance": 0.016999575042398907
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.875,
+    "entropy": 0.37677016125643675,
+    "margin": 0.75,
+    "modal": 84,
+    "query": 62,
+    "winner_semantic_distance": 0.09879764623130838
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9765625,
+    "entropy": 0.11113140431967991,
+    "margin": 0.953125,
+    "modal": 22,
+    "query": 63,
+    "winner_semantic_distance": 0.06799801525108029
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 31,
+    "query": 64,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 31,
+    "query": 65,
+    "winner_semantic_distance": 0.01589947470385744
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.96875,
+    "entropy": 0.13906079845474112,
+    "margin": 0.9375,
+    "modal": 67,
+    "query": 66,
+    "winner_semantic_distance": 0.04508170852249116
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 33,
+    "query": 67,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.796875,
+    "entropy": 0.5047041940481001,
+    "margin": 0.59375,
+    "modal": 26,
+    "query": 68,
+    "winner_semantic_distance": 0.015556758631570244
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.8984375,
+    "entropy": 0.32850263572607236,
+    "margin": 0.796875,
+    "modal": 84,
+    "query": 69,
+    "winner_semantic_distance": 0.02073976938516431
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 87,
+    "query": 70,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 5,
+    "p_max": 0.8515625,
+    "entropy": 0.5426587120165343,
+    "margin": 0.7421875,
+    "modal": 41,
+    "query": 71,
+    "winner_semantic_distance": 0.06123058341153198
+  },
+  {
+    "winner_count": 5,
+    "p_max": 0.7109375,
+    "entropy": 0.8689649117054425,
+    "margin": 0.5234375,
+    "modal": 53,
+    "query": 72,
+    "winner_semantic_distance": 0.02293984197649057
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 77,
+    "query": 73,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.765625,
+    "entropy": 0.5445089017353929,
+    "margin": 0.53125,
+    "modal": 1,
+    "query": 74,
+    "winner_semantic_distance": 0.06139508471457644
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9609375,
+    "entropy": 0.1649531914744777,
+    "margin": 0.921875,
+    "modal": 26,
+    "query": 75,
+    "winner_semantic_distance": 0.01174770104902223
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.765625,
+    "entropy": 0.5445089017353929,
+    "margin": 0.53125,
+    "modal": 15,
+    "query": 76,
+    "winner_semantic_distance": 0.017086870457496683
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 39,
+    "query": 77,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.65625,
+    "entropy": 0.7651966321691088,
+    "margin": 0.3515625,
+    "modal": 29,
+    "query": 78,
+    "winner_semantic_distance": 0.02889236030151776
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 15,
+    "query": 79,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 4,
+    "p_max": 0.7109375,
+    "entropy": 0.6729255979417825,
+    "margin": 0.4375,
+    "modal": 37,
+    "query": 80,
+    "winner_semantic_distance": 0.043389007491271614
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 20,
+    "query": 81,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.78125,
+    "entropy": 0.5816097721345581,
+    "margin": 0.578125,
+    "modal": 93,
+    "query": 82,
+    "winner_semantic_distance": 0.008888971787684663
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.9765625,
+    "entropy": 0.12604970513908959,
+    "margin": 0.9609375,
+    "modal": 76,
+    "query": 83,
+    "winner_semantic_distance": 0.07535045060967593
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 60,
+    "query": 84,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.578125,
+    "entropy": 0.6808899872666533,
+    "margin": 0.15625,
+    "modal": 24,
+    "query": 85,
+    "winner_semantic_distance": 0.007991343930229933
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.859375,
+    "entropy": 0.40609642111261135,
+    "margin": 0.71875,
+    "modal": 17,
+    "query": 86,
+    "winner_semantic_distance": 0.0487961384575577
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 32,
+    "query": 87,
+    "winner_semantic_distance": 0.012710097697659295
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 30,
+    "query": 88,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9921875,
+    "entropy": 0.045688389073983635,
+    "margin": 0.984375,
+    "modal": 70,
+    "query": 89,
+    "winner_semantic_distance": 0.12246536660712004
+  },
+  {
+    "winner_count": 7,
+    "p_max": 0.3828125,
+    "entropy": 1.4436877369988876,
+    "margin": 0.0234375,
+    "modal": 76,
+    "query": 90,
+    "winner_semantic_distance": 0.026920101539936958
+  },
+  {
+    "winner_count": 1,
+    "p_max": 1.0,
+    "entropy": -0.0,
+    "margin": 1.0,
+    "modal": 51,
+    "query": 91,
+    "winner_semantic_distance": 0.0
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.96875,
+    "entropy": 0.13906079845474112,
+    "margin": 0.9375,
+    "modal": 54,
+    "query": 92,
+    "winner_semantic_distance": 0.04037355707796264
+  },
+  {
+    "winner_count": 5,
+    "p_max": 0.75,
+    "entropy": 0.8109472925144698,
+    "margin": 0.59375,
+    "modal": 27,
+    "query": 93,
+    "winner_semantic_distance": 0.04508444822081226
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.703125,
+    "entropy": 0.6081931982998787,
+    "margin": 0.40625,
+    "modal": 87,
+    "query": 94,
+    "winner_semantic_distance": 0.03350179632170036
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.9765625,
+    "entropy": 0.11113140431967991,
+    "margin": 0.953125,
+    "modal": 92,
+    "query": 95,
+    "winner_semantic_distance": 0.027619791876144717
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.609375,
+    "entropy": 0.6690268361602776,
+    "margin": 0.21875,
+    "modal": 23,
+    "query": 96,
+    "winner_semantic_distance": 0.06408606802283368
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.9296875,
+    "entropy": 0.2789737950625024,
+    "margin": 0.8671875,
+    "modal": 69,
+    "query": 97,
+    "winner_semantic_distance": 0.086105649947533
+  },
+  {
+    "winner_count": 3,
+    "p_max": 0.90625,
+    "entropy": 0.33802002822336424,
+    "margin": 0.8203125,
+    "modal": 11,
+    "query": 98,
+    "winner_semantic_distance": 0.037719418999092036
+  },
+  {
+    "winner_count": 2,
+    "p_max": 0.6171875,
+    "entropy": 0.665424209604653,
+    "margin": 0.234375,
+    "modal": 47,
+    "query": 99,
+    "winner_semantic_distance": 0.049364715854792074
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "group": "unanimous",
+    "n": 38,
+    "note": "",
+    "original_fidelity": 1.0,
+    "prior_fidelity": 1.0,
+    "bayesian_fidelity": 1.0,
+    "voi_fidelity": 1.0,
+    "semantic_fidelity_decision": 1.0,
+    "gain_over_prior": 0.0,
+    "rougeL": 29.314319496148933,
+    "regret": 0.0,
+    "allocated_budget": 0.0
+  },
+  {
+    "group": "high",
+    "n": 24,
+    "note": "",
+    "original_fidelity": 0.47625,
+    "prior_fidelity": 0.9604583333333334,
+    "bayesian_fidelity": 0.9604583333333334,
+    "voi_fidelity": 0.9604583333333334,
+    "semantic_fidelity_decision": 0.9604583333333334,
+    "gain_over_prior": 0.0,
+    "rougeL": 33.418331898930305,
+    "regret": 2.4701866057153133e-05,
+    "allocated_budget": 0.0
+  },
+  {
+    "group": "medium",
+    "n": 18,
+    "note": "",
+    "original_fidelity": 0.42763888888888885,
+    "prior_fidelity": 0.8005277777777777,
+    "bayesian_fidelity": 0.8005277777777777,
+    "voi_fidelity": 0.8005277777777777,
+    "semantic_fidelity_decision": 0.8005277777777777,
+    "gain_over_prior": 0.0,
+    "rougeL": 29.947570954155182,
+    "regret": 0.0001350411279527376,
+    "allocated_budget": 0.0
+  },
+  {
+    "group": "low",
+    "n": 16,
+    "note": "",
+    "original_fidelity": 0.3944375,
+    "prior_fidelity": 0.6136250000000001,
+    "bayesian_fidelity": 0.6136250000000001,
+    "voi_fidelity": 0.6136250000000001,
+    "semantic_fidelity_decision": 0.6136250000000001,
+    "gain_over_prior": 0.0,
+    "rougeL": 26.05854997026409,
+    "regret": 0.0003736674167990668,
+    "allocated_budget": 0.0
+  },
+  {
+    "group": "uncertain",
+    "n": 4,
+    "note": "fewer than 5 queries",
+    "original_fidelity": 0.261875,
+    "prior_fidelity": 0.43574999999999997,
+    "bayesian_fidelity": 0.433625,
+    "voi_fidelity": 0.455375,
+    "semantic_fidelity_decision": 0.436125,
+    "gain_over_prior": -0.002125000000000002,
+    "rougeL": 25.634253750426662,
+    "regret": 0.00031488618446339476,
+    "allocated_budget": 0.004958370211857122
+  }
+]

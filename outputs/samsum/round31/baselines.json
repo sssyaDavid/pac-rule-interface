@@ -1,0 +1,33 @@
+{
+  "B0_public_centroid": {
+    "rouge1": 36.18075906181007,
+    "rouge2": 13.826154334261837,
+    "rougeL": 28.241057212215654,
+    "fidelity": 0.11453125000000003,
+    "text_fidelity": 0.11468750000000003,
+    "semantic_fidelity": 0.9521245895145757,
+    "regret": 0.017034403320392986,
+    "n_worlds": 128
+  },
+  "B1_nonprivate_esa": {
+    "rouge1": 38.78543911050558,
+    "rouge2": 15.563355750605453,
+    "rougeL": 29.754837872957353,
+    "fidelity": 1.0,
+    "text_fidelity": 1.0,
+    "semantic_fidelity": 1.0000000463773826,
+    "regret": 0.0,
+    "n_worlds": 128
+  },
+  "exact_prior_semantic": {
+    "rouge1": 38.80948439980909,
+    "rouge2": 15.637950465456216,
+    "rougeL": 29.851838500712816,
+    "fidelity": 0.870234375,
+    "text_fidelity": 0.870390625,
+    "semantic_fidelity": 0.995471003475016,
+    "regret": 0.00010432266720873105,
+    "n_worlds": 128
+  },
+  "exact_prior_modal_fidelity": 0.87046875
+}

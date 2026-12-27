@@ -1,0 +1,76 @@
+% Round 31 paper-ready proofs. Natural logarithms throughout.
+\section{Bayesian decision analysis for one-hot PAC}
+
+The session secret $S$ is uniform on a finite world set. The observer information $F$ contains the public candidates, the finite world construction, and the initial prior. The session budget is $B=\ln 2-h(0.60)$. This quantity is an information budget, not a differential-privacy $\varepsilon$.
+
+\subsection{Proposition 1: Bayesian MAP optimality}
+Let $J^\star$ be the noiseless ESA winner and
+\[
+q(j)=P(J^\star=j\mid Y_{1:t},F).
+\]
+For any decoder $d$,
+\[
+P(d=J^\star\mid Y_{1:t},F)=q(d).
+\]
+Therefore any maximizer of $q$ maximizes the posterior recovery probability. This statement is restricted to $0$-$1$ winner recovery. It does not imply ROUGE-L optimality, and it does not justify replacing exact MAP by a modified score.
+
+\subsection{Proposition 2: non-negative value of information}
+Let
+\[
+A(Y_{1:t})=\max_j P(J^\star=j\mid Y_{1:t},F).
+\]
+The Bayes accuracy of a larger observation sigma-field has expectation at least as large as the Bayes accuracy of a sub-sigma-field. Hence
+\[
+\Delta_t=\mathbb{E}[A(Y_{1:t})]-\mathbb{E}[A(Y_{1:t-1})]\ge 0.
+\]
+The equivalent one-sample quantity $\max_j q_{\mathrm{new}}(j)-q_{\mathrm{new}}(a_{\mathrm{prior}})$ is non-negative on every realization.
+
+\subsection{Proposition 3: information-constrained improvement}
+Assume that the implemented posterior is the posterior of the released observation, that $q$ is the pushforward of the world posterior, and that the PAC step satisfies
+\[
+I(S;Y_t\mid Y_{1:t-1},F)\le b_t
+\]
+with natural logarithms. Then
+\[
+\bigl|\max p-\max r\bigr|\le \mathrm{TV}(p,r),
+\]
+the winner map cannot increase total variation, Pinsker's inequality gives
+\[
+\mathrm{TV}(p_{\mathrm{new}},p_{\mathrm{old}})\le\sqrt{\mathrm{KL}(p_{\mathrm{new}}\|p_{\mathrm{old}})/2},
+\]
+and
+\[
+\mathbb{E}[\mathrm{KL}(p_{\mathrm{new}}\|p_{\mathrm{old}})\mid\mathrm{history}]=I(S;Y_t\mid\mathrm{history}).
+\]
+Jensen's inequality then yields
+\[
+\Delta_t\le\sqrt{b_t/2}.
+\]
+If $b_t$ is a function of protected history, the same argument is applied conditionally. The bound can be loose. It is an upper bound, not a forecast of the realized gain.
+
+\subsection{Proposition 4: session-length bound}
+For uniform allocation, $b_t=B/T$, so
+\[
+\Delta_t\le\sqrt{B/(2T)}.
+\]
+For a general static allocation,
+\[
+\frac1T\sum_t\Delta_t\le\frac1T\sum_t\sqrt{b_t/2}.
+\]
+This bounds the extra gain from the current observation. It does not bound the cumulative gain of the whole history relative to the initial prior.
+
+\subsection{Proposition 5: decision-margin stability}
+Let $m=q(a)-q(b)$ be the gap between the two largest prior winner probabilities, with $a$ the prior MAP. If $\mathrm{TV}(q_{\mathrm{new}},q)<m/2$, then every coordinate moves by less than $m/2$, so the MAP decision cannot change. A sufficient condition is $\mathrm{KL}<m^2/2$. The condition is sufficient, not necessary. A small margin makes a change possible, but it does not imply a large value of information.
+
+\subsection{Proposition 6: semantic Bayes risk}
+Let $L(i,j)=1-K(i,j)$ and
+\[
+R(q)=\min_i\sum_j q(j)L(i,j).
+\]
+The risk is a minimum of linear functions of $q$, hence concave. Additional observation cannot increase the expected Bayes risk of the optimal action. If the loss lies in $[0,1]$, then $|R(q)-R(r)|\le\mathrm{TV}(q,r)$, so the expected risk reduction from one PAC observation is at most $\sqrt{b_t/2}$ under the assumptions of Proposition 3. This bound concerns semantic Bayes risk, not ROUGE-L.
+
+\subsection{Proposition 7: privacy preservation}
+If every budget $b_t$ is a function of $F$ only, $b_t\ge 0$, and $\sum_t b_t\le B$, then static VOI, margin, entropy, and dynamic-programming allocations preserve the session information bound of dynamic one-hot PAC. A dynamic allocation may depend on protected history and $F$, but not on the true world. If every realized path satisfies the stepwise conditional budget and the path sum is at most $B$, the session bound remains valid. The implemented cross-query allocation is static and uses the fixed query list.
+
+\subsection{Approximation}
+The optimized objective sums single-query VOI values estimated at the initial prior. Later queries in a real session observe a history-dependent posterior, so the sum is an approximation to session-level decision utility.

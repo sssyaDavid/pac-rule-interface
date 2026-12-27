@@ -67,3 +67,5 @@
 第 29 轮在 Round 27 已查看的 100 条 Query 上探索决策效用导向的 PAC 隐私优化。数字以 `outputs/samsum/round29/` 为准。该轮是 existing-set exploratory study。
 
 第 30 轮在 Round 27 已查看的 100 条 Query 上研究 Bayesian decoding、自适应预算和 Semantic MBR。数字以 `outputs/samsum/round30/` 为准。该轮是 existing-set exploratory study。
+
+第 31 轮研究 Bayesian VOI 预算分配、会话长度和 Round 30 统计修正。数字以 `outputs/samsum/round31/` 为准。

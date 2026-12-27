@@ -1,0 +1,560 @@
+{
+  "1": {
+    "n_sessions": 10000,
+    "query_evaluations": 10000,
+    "T": 1,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 10000,
+        "rouge1": 38.6872222770597,
+        "rouge2": 15.622888280835262,
+        "rougeL": 29.65001296044603,
+        "fidelity": 0.7297,
+        "text_fidelity": 0.7311,
+        "semantic_fidelity": 0.9895146532044546,
+        "regret": 0.0005401202637306613
+      },
+      "full_map": {
+        "n_sessions": 10000,
+        "rouge1": 38.772866996807466,
+        "rouge2": 15.59379206664512,
+        "rougeL": 29.76063914353519,
+        "fidelity": 0.8723,
+        "text_fidelity": 0.8728,
+        "semantic_fidelity": 0.9955171806405142,
+        "regret": 0.00010031828624147973
+      },
+      "history_map": {
+        "n_sessions": 10000,
+        "rouge1": 38.73177905430714,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.688083611534203,
+        "fidelity": 0.8702,
+        "text_fidelity": 0.8707,
+        "semantic_fidelity": 0.9954709067654636,
+        "regret": 9.762325705885657e-05
+      },
+      "prior_modal": {
+        "n_sessions": 10000,
+        "rouge1": 38.73177905430714,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.688083611534203,
+        "fidelity": 0.8702,
+        "text_fidelity": 0.8707,
+        "semantic_fidelity": 0.9954709067654636,
+        "regret": 9.762325705885657e-05
+      },
+      "semantic_mbr": {
+        "n_sessions": 10000,
+        "rouge1": 38.77408615420465,
+        "rouge2": 15.600263100811626,
+        "rougeL": 29.773764329222267,
+        "fidelity": 0.8722,
+        "text_fidelity": 0.8727,
+        "semantic_fidelity": 0.9955234595695812,
+        "regret": 0.00010063589643275182
+      },
+      "prior_semantic": {
+        "n_sessions": 10000,
+        "rouge1": 38.809484399809094,
+        "rouge2": 15.637950465456218,
+        "rougeL": 29.85183850071283,
+        "fidelity": 0.8692,
+        "text_fidelity": 0.8697,
+        "semantic_fidelity": 0.9954447141596758,
+        "regret": 9.982900993748052e-05
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 10000,
+      "rouge1": 38.7704524189844,
+      "rouge2": 15.592018606098733,
+      "rougeL": 29.760338620881953,
+      "fidelity": 0.8745,
+      "text_fidelity": 0.875,
+      "semantic_fidelity": 0.9956228481108085,
+      "regret": 9.475635220821734e-05
+    },
+    "diag_uniform": {
+      "id_change": 0.0247,
+      "text_change": 0.0247,
+      "semantic_change": 0.1741,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.0099,
+      "wrong_to_correct": 0.012,
+      "wrong_to_wrong": 0.0028,
+      "history_fid": 0.8702,
+      "full_fid": 0.8723,
+      "prior_fid": 0.8702,
+      "net_gain": 0.0020999999999999994,
+      "fidelity_gap_full_minus_history": 0.0020999999999999908,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  },
+  "5": {
+    "n_sessions": 2000,
+    "query_evaluations": 10000,
+    "T": 5,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 2000,
+        "rouge1": 38.6761115608467,
+        "rouge2": 15.620907672280094,
+        "rougeL": 29.63871230196632,
+        "fidelity": 0.6779,
+        "text_fidelity": 0.6802,
+        "semantic_fidelity": 0.9876460976480111,
+        "regret": 0.0006644387458628329
+      },
+      "full_map": {
+        "n_sessions": 2000,
+        "rouge1": 38.75567041708273,
+        "rouge2": 15.57121773568258,
+        "rougeL": 29.73363807556376,
+        "fidelity": 0.8718,
+        "text_fidelity": 0.8721,
+        "semantic_fidelity": 0.9956157481806172,
+        "regret": 0.00010575676620226753
+      },
+      "history_map": {
+        "n_sessions": 2000,
+        "rouge1": 38.73414186024181,
+        "rouge2": 15.523398935115212,
+        "rougeL": 29.692893410108294,
+        "fidelity": 0.8704000000000001,
+        "text_fidelity": 0.8707,
+        "semantic_fidelity": 0.9955768389813348,
+        "regret": 0.00010650613762462083
+      },
+      "prior_modal": {
+        "n_sessions": 2000,
+        "rouge1": 38.73177905430714,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.688083611534203,
+        "fidelity": 0.8701000000000001,
+        "text_fidelity": 0.8704000000000001,
+        "semantic_fidelity": 0.99556740353175,
+        "regret": 0.0001067495311634406
+      },
+      "semantic_mbr": {
+        "n_sessions": 2000,
+        "rouge1": 38.77575695716137,
+        "rouge2": 15.599404270023683,
+        "rougeL": 29.7779955030198,
+        "fidelity": 0.8714000000000001,
+        "text_fidelity": 0.8717,
+        "semantic_fidelity": 0.9956104670820921,
+        "regret": 0.00010561281551206752
+      },
+      "prior_semantic": {
+        "n_sessions": 2000,
+        "rouge1": 38.809484399809094,
+        "rouge2": 15.637950465456216,
+        "rougeL": 29.851838500712823,
+        "fidelity": 0.8691000000000001,
+        "text_fidelity": 0.8694000000000001,
+        "semantic_fidelity": 0.9955392439790697,
+        "regret": 0.00010781673305043402
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 2000,
+      "rouge1": 38.77682984857785,
+      "rouge2": 15.595336344120842,
+      "rougeL": 29.766973269206776,
+      "fidelity": 0.8719,
+      "text_fidelity": 0.8722000000000001,
+      "semantic_fidelity": 0.9956114787642577,
+      "regret": 0.00010541523845762129
+    },
+    "diag_uniform": {
+      "id_change": 0.008199999999999987,
+      "text_change": 0.008199999999999987,
+      "semantic_change": 0.15819999999999731,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.002900000000000001,
+      "wrong_to_correct": 0.004300000000000001,
+      "wrong_to_wrong": 0.0009999999999999998,
+      "history_fid": 0.8703999999999859,
+      "full_fid": 0.8717999999999859,
+      "prior_fid": 0.8700999999999859,
+      "net_gain": 0.0013999999999999998,
+      "fidelity_gap_full_minus_history": 0.0014000000000000679,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  },
+  "10": {
+    "n_sessions": 1000,
+    "query_evaluations": 10000,
+    "T": 10,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 1000,
+        "rouge1": 38.70044359778889,
+        "rouge2": 15.63725374970491,
+        "rougeL": 29.6634262943424,
+        "fidelity": 0.6662,
+        "text_fidelity": 0.6685,
+        "semantic_fidelity": 0.9869578017212323,
+        "regret": 0.0007321177670810121
+      },
+      "full_map": {
+        "n_sessions": 1000,
+        "rouge1": 38.7510382713515,
+        "rouge2": 15.560734806638084,
+        "rougeL": 29.72383546986388,
+        "fidelity": 0.8676000000000001,
+        "text_fidelity": 0.8678000000000001,
+        "semantic_fidelity": 0.9953494073110902,
+        "regret": 0.00010409721368994598
+      },
+      "history_map": {
+        "n_sessions": 1000,
+        "rouge1": 38.735664321582234,
+        "rouge2": 15.525252052757804,
+        "rougeL": 29.696271355993144,
+        "fidelity": 0.8673000000000002,
+        "text_fidelity": 0.8675000000000003,
+        "semantic_fidelity": 0.9953445722889918,
+        "regret": 0.00010436419179062
+      },
+      "prior_modal": {
+        "n_sessions": 1000,
+        "rouge1": 38.73177905430714,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.68808361153421,
+        "fidelity": 0.8675000000000002,
+        "text_fidelity": 0.8677,
+        "semantic_fidelity": 0.995349450328906,
+        "regret": 0.00010384363308525486
+      },
+      "semantic_mbr": {
+        "n_sessions": 1000,
+        "rouge1": 38.773520381114075,
+        "rouge2": 15.591990354447171,
+        "rougeL": 29.77329072485812,
+        "fidelity": 0.8680000000000001,
+        "text_fidelity": 0.8682000000000001,
+        "semantic_fidelity": 0.9953643070646405,
+        "regret": 0.00010370990734315244
+      },
+      "prior_semantic": {
+        "n_sessions": 1000,
+        "rouge1": 38.809484399809094,
+        "rouge2": 15.637950465456218,
+        "rougeL": 29.851838500712823,
+        "fidelity": 0.8680000000000001,
+        "text_fidelity": 0.8682000000000002,
+        "semantic_fidelity": 0.9953740224095202,
+        "regret": 0.00010339687678928125
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 1000,
+      "rouge1": 38.77014075646325,
+      "rouge2": 15.589381962697416,
+      "rougeL": 29.74580044002822,
+      "fidelity": 0.8688000000000001,
+      "text_fidelity": 0.869,
+      "semantic_fidelity": 0.9953993349446408,
+      "regret": 0.00010505978388253152
+    },
+    "diag_uniform": {
+      "id_change": 0.0057,
+      "text_change": 0.0057,
+      "semantic_change": 0.15569999999999867,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.002300000000000001,
+      "wrong_to_correct": 0.002600000000000001,
+      "wrong_to_wrong": 0.0007999999999999999,
+      "history_fid": 0.8672999999999917,
+      "full_fid": 0.8675999999999916,
+      "prior_fid": 0.8674999999999915,
+      "net_gain": 0.00030000000000000035,
+      "fidelity_gap_full_minus_history": 0.00029999999999985594,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  },
+  "25": {
+    "n_sessions": 400,
+    "query_evaluations": 10000,
+    "T": 25,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 400,
+        "rouge1": 38.65194529116244,
+        "rouge2": 15.619680263479497,
+        "rougeL": 29.60903571981354,
+        "fidelity": 0.6528,
+        "text_fidelity": 0.6553,
+        "semantic_fidelity": 0.9864132749950503,
+        "regret": 0.0007671596358440202
+      },
+      "full_map": {
+        "n_sessions": 400,
+        "rouge1": 38.739470974293255,
+        "rouge2": 15.538368130882354,
+        "rougeL": 29.70134064746319,
+        "fidelity": 0.8734000000000001,
+        "text_fidelity": 0.8735,
+        "semantic_fidelity": 0.9955408483558944,
+        "regret": 0.00010378511773510244
+      },
+      "history_map": {
+        "n_sessions": 400,
+        "rouge1": 38.733396452356416,
+        "rouge2": 15.522732116553659,
+        "rougeL": 29.69115301311525,
+        "fidelity": 0.8729,
+        "text_fidelity": 0.8730000000000001,
+        "semantic_fidelity": 0.9955309142788076,
+        "regret": 0.00010395771438663751
+      },
+      "prior_modal": {
+        "n_sessions": 400,
+        "rouge1": 38.73177905430714,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.68808361153421,
+        "fidelity": 0.8730000000000001,
+        "text_fidelity": 0.8731000000000002,
+        "semantic_fidelity": 0.9955352326594479,
+        "regret": 0.00010352108166048923
+      },
+      "semantic_mbr": {
+        "n_sessions": 400,
+        "rouge1": 38.773247697549756,
+        "rouge2": 15.586869733322853,
+        "rougeL": 29.773948069887485,
+        "fidelity": 0.8721000000000001,
+        "text_fidelity": 0.8722,
+        "semantic_fidelity": 0.9955130199430116,
+        "regret": 0.00010450599501293578
+      },
+      "prior_semantic": {
+        "n_sessions": 400,
+        "rouge1": 38.809484399809094,
+        "rouge2": 15.637950465456218,
+        "rougeL": 29.851838500712823,
+        "fidelity": 0.8724000000000001,
+        "text_fidelity": 0.8725,
+        "semantic_fidelity": 0.995524605404382,
+        "regret": 0.00010340445727902159
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 400,
+      "rouge1": 38.76762092345164,
+      "rouge2": 15.587910122892316,
+      "rougeL": 29.739235044107957,
+      "fidelity": 0.8738000000000001,
+      "text_fidelity": 0.8739,
+      "semantic_fidelity": 0.9955422835044323,
+      "regret": 0.00010334257015216623
+    },
+    "diag_uniform": {
+      "id_change": 0.0025000000000000005,
+      "text_change": 0.0025000000000000005,
+      "semantic_change": 0.15249999999999939,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.0008,
+      "wrong_to_correct": 0.0012999999999999997,
+      "wrong_to_wrong": 0.0004,
+      "history_fid": 0.8728999999999988,
+      "full_fid": 0.8733999999999987,
+      "prior_fid": 0.8729999999999989,
+      "net_gain": 0.0004999999999999997,
+      "fidelity_gap_full_minus_history": 0.0004999999999999449,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  },
+  "50": {
+    "n_sessions": 200,
+    "query_evaluations": 10000,
+    "T": 50,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 200,
+        "rouge1": 38.594396768212064,
+        "rouge2": 15.593070790725324,
+        "rougeL": 29.602526007330138,
+        "fidelity": 0.6495000000000001,
+        "text_fidelity": 0.6526,
+        "semantic_fidelity": 0.9861347396280632,
+        "regret": 0.000799754666726361
+      },
+      "full_map": {
+        "n_sessions": 200,
+        "rouge1": 38.737105931999274,
+        "rouge2": 15.537347442747935,
+        "rougeL": 29.69574909475834,
+        "fidelity": 0.8687,
+        "text_fidelity": 0.8691,
+        "semantic_fidelity": 0.9954237658780204,
+        "regret": 0.00010573032427293304
+      },
+      "history_map": {
+        "n_sessions": 200,
+        "rouge1": 38.73339645235641,
+        "rouge2": 15.522732116553659,
+        "rougeL": 29.691153013115247,
+        "fidelity": 0.8686000000000001,
+        "text_fidelity": 0.8690000000000001,
+        "semantic_fidelity": 0.9954251989973238,
+        "regret": 0.0001054217490516997
+      },
+      "prior_modal": {
+        "n_sessions": 200,
+        "rouge1": 38.73177905430713,
+        "rouge2": 15.519320557352625,
+        "rougeL": 29.68808361153421,
+        "fidelity": 0.8684000000000001,
+        "text_fidelity": 0.8687999999999999,
+        "semantic_fidelity": 0.995419536999616,
+        "regret": 0.00010547315262402346
+      },
+      "semantic_mbr": {
+        "n_sessions": 200,
+        "rouge1": 38.77784672714063,
+        "rouge2": 15.592948566770106,
+        "rougeL": 29.78397905944073,
+        "fidelity": 0.8687,
+        "text_fidelity": 0.8691000000000001,
+        "semantic_fidelity": 0.9954369724773083,
+        "regret": 0.00010553900424085437
+      },
+      "prior_semantic": {
+        "n_sessions": 200,
+        "rouge1": 38.80948439980909,
+        "rouge2": 15.637950465456216,
+        "rougeL": 29.851838500712823,
+        "fidelity": 0.8687,
+        "text_fidelity": 0.8691,
+        "semantic_fidelity": 0.9954358194132992,
+        "regret": 0.00010537178653393093
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 200,
+      "rouge1": 38.75764807486071,
+      "rouge2": 15.572379154940785,
+      "rougeL": 29.726295174216432,
+      "fidelity": 0.8693000000000001,
+      "text_fidelity": 0.8697,
+      "semantic_fidelity": 0.9954354402287344,
+      "regret": 0.00010654676158529035
+    },
+    "diag_uniform": {
+      "id_change": 0.002900000000000001,
+      "text_change": 0.002900000000000001,
+      "semantic_change": 0.15290000000000017,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.0012,
+      "wrong_to_correct": 0.0012999999999999997,
+      "wrong_to_wrong": 0.0004,
+      "history_fid": 0.8686000000000004,
+      "full_fid": 0.8687000000000005,
+      "prior_fid": 0.8684000000000002,
+      "net_gain": 9.999999999999983e-05,
+      "fidelity_gap_full_minus_history": 0.00010000000000010001,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  },
+  "100": {
+    "n_sessions": 100,
+    "query_evaluations": 10000,
+    "T": 100,
+    "uniform": {
+      "noisy_argmax": {
+        "n_sessions": 100,
+        "rouge1": 38.63625834586017,
+        "rouge2": 15.608947542316562,
+        "rougeL": 29.598106751963137,
+        "fidelity": 0.6463000000000001,
+        "text_fidelity": 0.6492,
+        "semantic_fidelity": 0.9861327360139643,
+        "regret": 0.0007897265846340812
+      },
+      "full_map": {
+        "n_sessions": 100,
+        "rouge1": 38.73461654378612,
+        "rouge2": 15.531191142907424,
+        "rougeL": 29.691350688589313,
+        "fidelity": 0.8669000000000001,
+        "text_fidelity": 0.8670000000000002,
+        "semantic_fidelity": 0.9954129705430023,
+        "regret": 0.00011262328855534692
+      },
+      "history_map": {
+        "n_sessions": 100,
+        "rouge1": 38.73181069987675,
+        "rouge2": 15.519840037872113,
+        "rougeL": 29.687980763432943,
+        "fidelity": 0.8666000000000001,
+        "text_fidelity": 0.8667000000000001,
+        "semantic_fidelity": 0.995408846031077,
+        "regret": 0.00011246005045052688
+      },
+      "prior_modal": {
+        "n_sessions": 100,
+        "rouge1": 38.73177905430713,
+        "rouge2": 15.51932055735263,
+        "rougeL": 29.688083611534203,
+        "fidelity": 0.8667000000000001,
+        "text_fidelity": 0.8668,
+        "semantic_fidelity": 0.9954107512689157,
+        "regret": 0.00011238788728597301
+      },
+      "semantic_mbr": {
+        "n_sessions": 100,
+        "rouge1": 38.76985467360309,
+        "rouge2": 15.57744921232339,
+        "rougeL": 29.768323507231724,
+        "fidelity": 0.8667,
+        "text_fidelity": 0.8668,
+        "semantic_fidelity": 0.9954131160243633,
+        "regret": 0.00011266098678126333
+      },
+      "prior_semantic": {
+        "n_sessions": 100,
+        "rouge1": 38.80948439980907,
+        "rouge2": 15.637950465456221,
+        "rougeL": 29.85183850071282,
+        "fidelity": 0.8675999999999998,
+        "text_fidelity": 0.8676999999999998,
+        "semantic_fidelity": 0.9954417567157725,
+        "regret": 0.00011185864578835279
+      }
+    },
+    "p5_full_map": {
+      "n_sessions": 100,
+      "rouge1": 38.756202937243536,
+      "rouge2": 15.572291097920573,
+      "rougeL": 29.730180009179357,
+      "fidelity": 0.8674000000000001,
+      "text_fidelity": 0.8675,
+      "semantic_fidelity": 0.9954186897853432,
+      "regret": 0.00011328908802075589
+    },
+    "diag_uniform": {
+      "id_change": 0.0018000000000000002,
+      "text_change": 0.0018000000000000002,
+      "semantic_change": 0.1518000000000002,
+      "correct_to_correct": 0.0,
+      "correct_to_wrong": 0.0006000000000000001,
+      "wrong_to_correct": 0.0009,
+      "wrong_to_wrong": 0.0003,
+      "history_fid": 0.8665999999999998,
+      "full_fid": 0.8668999999999998,
+      "prior_fid": 0.8666999999999999,
+      "net_gain": 0.0002999999999999999,
+      "fidelity_gap_full_minus_history": 0.00029999999999996696,
+      "net_gain_matches_fidelity_gap": true
+    },
+    "note": "Each session resets both the privacy budget and the true world. Query coverage uses permutations and non-overlapping groups."
+  }
+}

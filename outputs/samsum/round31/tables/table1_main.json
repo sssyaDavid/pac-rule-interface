@@ -1,0 +1,162 @@
+[
+  {
+    "method": "B0_public_centroid",
+    "rouge1": 36.18075906181007,
+    "rouge2": 13.826154334261837,
+    "rougeL": 28.241057212215654,
+    "fidelity": 0.11453125000000003,
+    "text_fidelity": 0.11468750000000003,
+    "semantic_fidelity": 0.9521245895145757,
+    "regret": 0.017034403320392986
+  },
+  {
+    "method": "B1_nonprivate_esa",
+    "rouge1": 38.78543911050558,
+    "rouge2": 15.563355750605453,
+    "rougeL": 29.754837872957353,
+    "fidelity": 1.0,
+    "text_fidelity": 1.0,
+    "semantic_fidelity": 1.0000000463773826,
+    "regret": 0.0
+  },
+  {
+    "method": "B2_mean_pac",
+    "rouge1": 35.825816690005794,
+    "rouge2": 12.685655042043381,
+    "rougeL": 27.293959370908706,
+    "fidelity": 0.013955,
+    "text_fidelity": 0.01402,
+    "semantic_fidelity": 0.8991951853233238,
+    "regret": 0.057981383075647444
+  },
+  {
+    "method": "B3_prior_modal_matched",
+    "rouge1": 38.73177905430714,
+    "rouge2": 15.519320557352625,
+    "rougeL": 29.688083611534203,
+    "fidelity": 0.8702150000000001,
+    "text_fidelity": 0.87034,
+    "semantic_fidelity": 0.9954618742834127,
+    "regret": 0.0001028158835469423
+  },
+  {
+    "method": "B4_prior_semantic_matched",
+    "rouge1": 38.809484399809065,
+    "rouge2": 15.637950465456212,
+    "rougeL": 29.851838500712812,
+    "fidelity": 0.870085,
+    "text_fidelity": 0.87021,
+    "semantic_fidelity": 0.9954658003276389,
+    "regret": 0.00010294947473578045
+  },
+  {
+    "method": "M0_original_onehot",
+    "rouge1": 38.64133977458414,
+    "rouge2": 15.615584985607764,
+    "rougeL": 29.607632740016992,
+    "fidelity": 0.64486,
+    "text_fidelity": 0.64755,
+    "semantic_fidelity": 0.9860755104409687,
+    "regret": 0.0007852834217649025
+  },
+  {
+    "method": "M1_bayesian_map",
+    "rouge1": 38.73753523158834,
+    "rouge2": 15.530511261385435,
+    "rougeL": 29.699349438238613,
+    "fidelity": 0.8701299999999998,
+    "text_fidelity": 0.870255,
+    "semantic_fidelity": 0.9954604632823436,
+    "regret": 0.00010289562531914026
+  },
+  {
+    "method": "history_map",
+    "rouge1": 38.73438218338144,
+    "rouge2": 15.523294659274098,
+    "rougeL": 29.69356940032169,
+    "fidelity": 0.87016,
+    "text_fidelity": 0.870285,
+    "semantic_fidelity": 0.9954608210591118,
+    "regret": 0.00010289871186358532
+  },
+  {
+    "method": "M2_entropy_bayesian",
+    "rouge1": 38.74670414697474,
+    "rouge2": 15.550440425600245,
+    "rougeL": 29.716432188830506,
+    "fidelity": 0.8702799999999999,
+    "text_fidelity": 0.870405,
+    "semantic_fidelity": 0.9954642491585045,
+    "regret": 0.00010278309865770944
+  },
+  {
+    "method": "M3_margin_bayesian",
+    "rouge1": 38.75177268689321,
+    "rouge2": 15.562551224660925,
+    "rougeL": 29.724939920654027,
+    "fidelity": 0.87013,
+    "text_fidelity": 0.870255,
+    "semantic_fidelity": 0.9954587297945157,
+    "regret": 0.00010305254119227745
+  },
+  {
+    "method": "M4_voi_weighted_bayesian",
+    "rouge1": 38.74253656322224,
+    "rouge2": 15.54080286046014,
+    "rougeL": 29.708925266233617,
+    "fidelity": 0.870125,
+    "text_fidelity": 0.87025,
+    "semantic_fidelity": 0.9954611545064219,
+    "regret": 0.00010295493911860629
+  },
+  {
+    "method": "M5_voi_optimized_bayesian",
+    "rouge1": 38.763083630431474,
+    "rouge2": 15.583569005449627,
+    "rougeL": 29.745141981287137,
+    "fidelity": 0.8709999999999999,
+    "text_fidelity": 0.871125,
+    "semantic_fidelity": 0.9954795542336881,
+    "regret": 0.00010261808495159598
+  },
+  {
+    "method": "M6_cross_query_voi",
+    "rouge1": 38.73675761283154,
+    "rouge2": 15.539941670742161,
+    "rougeL": 29.69357709437287,
+    "fidelity": 0.870355,
+    "text_fidelity": 0.87048,
+    "semantic_fidelity": 0.9954653285646035,
+    "regret": 0.00010291428713876262
+  },
+  {
+    "method": "M7_semantic_voi",
+    "rouge1": 38.769160776618286,
+    "rouge2": 15.577049500923673,
+    "rougeL": 29.76662384844276,
+    "fidelity": 0.870215,
+    "text_fidelity": 0.87034,
+    "semantic_fidelity": 0.9954653670557764,
+    "regret": 0.00010292480718220548
+  },
+  {
+    "method": "M8_bayesian_semantic",
+    "rouge1": 38.773595606136546,
+    "rouge2": 15.583325266094175,
+    "rougeL": 29.77614774507685,
+    "fidelity": 0.8702300000000001,
+    "text_fidelity": 0.870355,
+    "semantic_fidelity": 0.9954668187760557,
+    "regret": 0.00010283344277213941
+  },
+  {
+    "method": "exact_prior_semantic",
+    "rouge1": 38.80948439980909,
+    "rouge2": 15.637950465456216,
+    "rougeL": 29.851838500712816,
+    "fidelity": 0.870234375,
+    "text_fidelity": 0.870390625,
+    "semantic_fidelity": 0.995471003475016,
+    "regret": 0.00010432266720873105
+  }
+]

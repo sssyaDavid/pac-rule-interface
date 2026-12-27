@@ -1,0 +1,67 @@
+[
+  {
+    "scale": 0.25,
+    "budget": 0.005033878387672205,
+    "membership_note": "Only scale=1.0 is the pre-registered 60% session budget. Other scales are sensitivity checks.",
+    "full_map_fidelity": 0.8682000000000001,
+    "history_map_fidelity": 0.8682000000000001,
+    "prior_modal_fidelity": 0.8682000000000001,
+    "noisy_fidelity": 0.6382000000000001,
+    "gain_full_minus_history": 0.0,
+    "gain_full_minus_prior": 0.0,
+    "bound_sqrt_b_over_2": 0.005016910597006989,
+    "n_sessions": 200
+  },
+  {
+    "scale": 0.5,
+    "budget": 0.01006775677534441,
+    "membership_note": "Only scale=1.0 is the pre-registered 60% session budget. Other scales are sensitivity checks.",
+    "full_map_fidelity": 0.8683000000000001,
+    "history_map_fidelity": 0.8682000000000001,
+    "prior_modal_fidelity": 0.8682000000000001,
+    "noisy_fidelity": 0.6409,
+    "gain_full_minus_history": 9.999999999998899e-05,
+    "gain_full_minus_prior": 9.999999999998899e-05,
+    "bound_sqrt_b_over_2": 0.007094983007500585,
+    "n_sessions": 200
+  },
+  {
+    "scale": 1.0,
+    "budget": 0.02013551355068882,
+    "membership_note": "Only scale=1.0 is the pre-registered 60% session budget. Other scales are sensitivity checks.",
+    "full_map_fidelity": 0.8682500000000001,
+    "history_map_fidelity": 0.8683,
+    "prior_modal_fidelity": 0.8682000000000001,
+    "noisy_fidelity": 0.6437,
+    "gain_full_minus_history": -4.999999999988347e-05,
+    "gain_full_minus_prior": 4.999999999999449e-05,
+    "bound_sqrt_b_over_2": 0.010033821194013979,
+    "n_sessions": 200
+  },
+  {
+    "scale": 2.0,
+    "budget": 0.04027102710137764,
+    "membership_note": "Only scale=1.0 is the pre-registered 60% session budget. Other scales are sensitivity checks.",
+    "full_map_fidelity": 0.8685499999999999,
+    "history_map_fidelity": 0.8684000000000001,
+    "prior_modal_fidelity": 0.8682000000000001,
+    "noisy_fidelity": 0.64825,
+    "gain_full_minus_history": 0.00014999999999987246,
+    "gain_full_minus_prior": 0.00034999999999985043,
+    "bound_sqrt_b_over_2": 0.01418996601500117,
+    "n_sessions": 200
+  },
+  {
+    "scale": 4.0,
+    "budget": 0.08054205420275529,
+    "membership_note": "Only scale=1.0 is the pre-registered 60% session budget. Other scales are sensitivity checks.",
+    "full_map_fidelity": 0.86815,
+    "history_map_fidelity": 0.8686,
+    "prior_modal_fidelity": 0.8682000000000001,
+    "noisy_fidelity": 0.65335,
+    "gain_full_minus_history": -0.00045000000000006146,
+    "gain_full_minus_prior": -5.0000000000105516e-05,
+    "bound_sqrt_b_over_2": 0.020067642388027957,
+    "n_sessions": 200
+  }
+]
