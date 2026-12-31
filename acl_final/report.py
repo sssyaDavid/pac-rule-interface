@@ -1,6 +1,7 @@
 """Publish aggregate evidence only, keeping simulation and workload uncertainty separate."""
 
 from acl_final.stats import *
+from acl_final.interpret import boundary_notes, stability_notes, shift_notes
 import matplotlib
 
 matplotlib.use("Agg")
@@ -382,7 +383,7 @@ def rounds():
                         )
                     if len(x):
                         doc += "\n\n### 教师分组\n\n" + md(partitions)
-                    document(r, doc)
+                    document(r, doc + ("\n\n" + stability_notes(st) if len(st) else ""))
             continue
         state = status(r, c, t, x, sec)
         if not c:
@@ -402,7 +403,7 @@ def rounds():
                 f"{state}。两模型使用相同的查询、教师示范及世界。MAP_gain 为保真度增益，accuracy_gain 为准确率增益，均相对噪声 argmax。模型间比较使用同一查询的增益差。低边际收益为有低边际样本的区块均值。\n\n"
                 + md(g)
             )
-        document(r, text)
+        document(r, text + ("\n\n" + boundary_notes() if r == 36 else ""))
     shift_report()
 
 
@@ -596,7 +597,12 @@ def consolidate():
                 )
                 + "\n\n"
             )
-        text += md(pd.read_csv(file(36, "statistical_tests"))) + "\n\n"
+        text += (
+            boundary_notes()
+            + "\n\n"
+            + md(pd.read_csv(file(36, "statistical_tests")))
+            + "\n\n"
+        )
     if file(38, "statistical_tests").exists():
         x = pd.read_csv(file(38, "statistical_tests"))
         tex += table(
@@ -604,6 +610,7 @@ def consolidate():
             "Decoder shift. Loss in pp with perturbation-seed intervals.",
             x[["task", "kind", "method", "distance", "loss", "lo", "hi", "recovery"]],
         )
+        text += shift_notes(x) + "\n\n"
         y = x.groupby(["kind", "method", "lam"], as_index=False).mean(numeric_only=True)
         figure(
             4,
@@ -649,6 +656,7 @@ def consolidate():
             .reset_index()
         )
         tex += table(6, "VOI stability. SD across estimation seeds.", y)
+        text += stability_notes(x) + "\n\n"
         text += "### VOI 稳定性\n\n" + md(y) + "\n\n"
         figure(
             6,

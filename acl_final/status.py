@@ -19,6 +19,14 @@ def snapshot():
     )
     if (L / "gpu.json").exists():
         data["last_gpu"] = read(L / "gpu.json")
+    data["services"] = {
+        x: shell("systemctl --user is-active " + x)
+        for x in ["acl-final-gpu", "acl-final-watch"]
+    }
+    data["live_workers"] = {
+        role: int(shell("pgrep -fc '^python -m acl_final.eval " + role + "'") or 0)
+        for role in ["shift", "robust", "new"]
+    }
     manifest = {}
     eta = 0
     for r in R:
@@ -69,6 +77,25 @@ def snapshot():
         data[str(r)] = status
         write(R[r] / "progress.json", status)
     data["gpu_remaining_seconds"] = eta
+    wall = [read(p)["seconds"] for p in L.glob("*/metrics.json")]
+    remaining = sum(
+        data[str(r)]["target_queries"] // 100
+        - sum((L / label(*j) / "metrics.json").exists() for j in jobs_all if j[0] == r)
+        for r in [36, 37, 39]
+    )
+    stability = [read(p)["seconds"] for p in L.glob("stability_*/*.json")]
+    if wall and stability:
+        data["estimated_remaining_seconds"] = max(
+            eta + (np.mean(wall) if remaining else 0),
+            remaining * np.mean(wall),
+            max(0, 130 - len(stability)) * np.mean(stability),
+        )
+    if not psutil.pid_exists(pid) and data["services"]["acl-final-gpu"] != "active":
+        for r in R:
+            rec = data[str(r)]
+            if rec["state"] != "COMPLETED":
+                rec["state"] = "PARTIAL" if rec["validated_units"] else "FAILED"
+                write(R[r] / "progress.json", rec)
     data["errors"] = [
         str(x) for x in list(L.glob("error_*.json")) + list(L.glob("*/failed.json"))
     ]
