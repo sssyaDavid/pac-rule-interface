@@ -1,0 +1,104 @@
+{
+  "reuse": {
+    "ag0": {
+      "winners": "cff1ff9ff0308bd0a8197da2abb6e974bbd42eb953b5db7e9fdbf029d6d6572a",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 4,
+      "utility": "fccb9fd9099a0e7babcc32ec9a3e53c33ca38dff9eddf3b27d46a901bb800bc9",
+      "schedule": "7e66f3f40a1a1f7e41cc799be552cbba18d92507483434afc0ae873e8f3ed06b"
+    },
+    "ag1": {
+      "winners": "faa571079531cf46046f4bca0185113c69bd399cfb8ed7f12ab2a145c4eacba5",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 4,
+      "utility": "5b34d9d6d4b07e5f7bc0a2a2b11158838baa96949ad8b8cd2a9e160d0297b37e",
+      "schedule": "d4a10deca794d0a93bbc46e7a569e16bb6f12e3dcc2d755774d3cbb6a873799a"
+    },
+    "sst0": {
+      "winners": "b657c496e6e7cf1e5a825aa860f8b82a32f2befc3277878d5758ff9876a0693f",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 2,
+      "utility": "fdd9073831f999988ce9ad793a66c8e3e76c693b66a7d56db7e4f77f1b1448b5",
+      "schedule": "38e2089631088affce68c731fa74686ea63ab5e3899fd9924b265f971ac0061a"
+    },
+    "sst1": {
+      "winners": "767d3e463f14c6b326048bd69e9ae83eccad4d571d5d014b92111b853247b1fa",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 2,
+      "utility": "2cbae8af26a3c74d919716db74968a15f8faa61f95279fde4f135953f31b37e6",
+      "schedule": "cfbe7f96da6ff3136e8f7827c031e9a6d1e05854df45fb2552eb2a5cc5d95557"
+    },
+    "qa0": {
+      "winners": "f170bfbb85e03044ae0817d0bfa5a5f3de78f46af12d75135b83640eb68ef1b2",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 5,
+      "utility": "d4a60ef0b42fcf7376ff5f00ced15401f5e8808f9116eabac7483f280128586e",
+      "schedule": "9dea5dee4da7890a1f12599b1eafb1897729c47b1ae5ef7239d91e1c94ea7011"
+    },
+    "qa1": {
+      "winners": "67da79d1e67ef74adf62e14a9ef6acdaa12b9ef5861b9c040601c288fc23de85",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 5,
+      "utility": "2414b8225232b48c0f000e4cd69c3ba1cd622bb3bbcb5198a4942b47d9b33af1",
+      "schedule": "819f376b8acfb0223bda843afc643761c5229923096ad3e3f49fb3150f71402b"
+    },
+    "bank0": {
+      "winners": "6946c91b7175bf1a5f6187e2984c3501037cc4f02974bc991e5b421093c33f38",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 10,
+      "utility": "3cea84d164658e311c55e711db59e971d63612161054a755ecf1d467490a824e",
+      "schedule": "66fbd4c251972c4a0144efae25efc83eef89a1c14348518d2213b94f50a496c5"
+    },
+    "bank1": {
+      "winners": "fafed29f91bf01946eabea283c06bf04073a9c2b62d5b66e89d18ab6e996f9cd",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 10,
+      "utility": "c3c5046920c3b2fb6e8084b400e78b3af3da7b84005d0b388a578819deee84fb",
+      "schedule": "1d70095e42c84da255421db9041a4d11dca5915546bc45d4ff21bb71f714feac"
+    },
+    "sam0": {
+      "winners": "73c104834e1ca6e3e372e04fcac7a65550849ff9b03be36dc73b9c98f000aaa1",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 100,
+      "utility": "ceb4c3de932e9666da2e1490b036a66315c00baa4d124ed55c3c858f7755d3ac",
+      "schedule": "536d265fbf6ac56a3e1cd64c853abda8cfc4a896d1f060c60854c9af7d6258bf"
+    },
+    "existing0": {
+      "winners": "0a77d8c0f763bea4918609f543a512c86f066995dcca9747f8ee205c66bbe44d",
+      "shape": [
+        100,
+        128
+      ],
+      "K": 100,
+      "utility": "6d3eccb10db84babce64c20fbe7361e9380c88178030d58721a23a7d483f40a3",
+      "schedule": "4439e6fda5c0bee9041f5babefd2ef0e14b7ac40fb5992a0462f9c9132d0451a"
+    }
+  }
+}
