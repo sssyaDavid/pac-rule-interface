@@ -205,6 +205,10 @@ def restore():
         numpy=np.__version__,
         precision="float64",
     )
+    if (out / "cache_audit.json").exists() and read(out / "cache_audit.json").get(
+        "sha256"
+    ) == audit["sha256"]:
+        return
     write(out / "cache_audit.json", audit)
     if not (out / "existing_0_60.json").exists():
         write(out / "reproduction_audit.json", dict(**audit, status="ready"))

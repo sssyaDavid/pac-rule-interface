@@ -177,6 +177,12 @@ def setup(r):
             for i in range(100)
             if not (old / k / f"{i:04}.{ext}").exists()
         ]
+        if (
+            not missing
+            and (out / "cache_audit.json").exists()
+            and read(out / "cache_audit.json").get("verified_queries") == 100
+        ):
+            return
         audit = dict(
             missing=missing,
             seeds=cfg["seeds"],

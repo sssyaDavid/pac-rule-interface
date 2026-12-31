@@ -10,7 +10,13 @@ def length(bound, workers):
     s.F = s.features(s.D["picks"], 100)
     s.B = C.kl_bernoulli(bound / 100)
     with s.pool(workers) as pool:
-        values = np.array([x[0] for x in pool.map(s.curve, range(100))])
+        cache = out / "local" / f"curves{bound}.npz"
+        if cache.exists():
+            with np.load(cache, allow_pickle=False) as curves:
+                values = curves["values"]
+            assert values.shape == (100, 201) and np.isfinite(values).all()
+        else:
+            values = np.array([x[0] for x in pool.map(s.curve, range(100))])
         for T in [1, 5, 10, 25, 50, 100]:
             write(
                 out / "progress.json",
