@@ -310,7 +310,13 @@ def pac_step_diag(values, log_posterior, true_world, budget, rng):
     posterior = np.exp(log_posterior)
     centered = values - posterior @ values
     weighted = np.sqrt(posterior[:, None]) * centered
-    _, singular, right = np.linalg.svd(weighted, full_matrices=False)
+    try:
+        _, singular, right = np.linalg.svd(weighted, full_matrices=False)
+    except np.linalg.LinAlgError:
+        # Retry the identical finite input with QR iteration before drawing noise.
+        from scipy.linalg import svd
+        _, singular, right = svd(weighted, full_matrices=False, lapack_driver="gesvd")
+        print("PAC SVD recovered with gesvd", flush=True)
     positive = singular > singular[0] * max(weighted.shape) * np.finfo(float).eps
     singular = singular[positive]
     basis = right[positive].T
