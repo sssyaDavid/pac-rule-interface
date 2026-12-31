@@ -1,6 +1,6 @@
 % Requires booktabs and graphicx
 \paragraph{Experimental setup} We use fixed demonstration groups in 128 complementary worlds. One world is sampled per 100-query session with a 0.0201355 nat budget. We use five batches of 400 sessions and 10,000 paired resamples. Query intervals condition on the frozen allocation. Margin analyses resample natural blocks.
-\paragraph{Results} Round 36 PARTIAL. Round 37 PENDING. Round 38 COMPLETED. Round 39 PARTIAL. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. On 400 fresh queries, 22 low-margin queries contributed 1172 of 1179 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged.
+\paragraph{Results} Round 36 COMPLETED. Round 37 PENDING. Round 38 COMPLETED. Round 39 PARTIAL. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. On 3000 fresh queries, 108 low-margin queries contributed 5772 of 6234 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged.
 \paragraph{Discussion} Membership protection concerns the registered groups and true mechanism prior. Prior-only recovery and observation gains are distinct. A higher fidelity score does not ensure higher accuracy. Failure to reject a difference does not establish equivalence.
 \begin{table*}\centering\small\resizebox{\textwidth}{!}{
 \begin{tabular}{llllrrrr}
@@ -101,13 +101,13 @@ SAMSum & rougeL & Optimized & Nonprivate & 0.0147 & -0.1472 & 0.1840 & 1.0000 \\
 \toprule
 group & n & net & positive & negative & gain & utility\_gain \\
 \midrule
-0 & 5 & 450 & 2629 & 2179 & 4.5000 & -10.2300 \\
-1 & 17 & 722 & 5288 & 4566 & 2.1235 & -12.3941 \\
-2 & 5 & 11 & 158 & 147 & 0.1100 & 1.4500 \\
-3 & 32 & -3 & 174 & 177 & -0.0047 & 0.3781 \\
-4 & 72 & -1 & 0 & 1 & -0.0007 & -0.0014 \\
-5 & 179 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
-6 & 90 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
+0 & 34 & 3035 & 17948 & 14913 & 4.4632 & 10.1588 \\
+1 & 74 & 2737 & 22930 & 20193 & 1.8493 & 1.2453 \\
+2 & 33 & 159 & 1799 & 1640 & 0.2409 & 3.2000 \\
+3 & 171 & 244 & 1607 & 1363 & 0.0713 & -0.1254 \\
+4 & 403 & 59 & 230 & 171 & 0.0073 & 0.0470 \\
+5 & 995 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
+6 & 1290 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Independent blocks by frozen margin group, optimized VOI.}\end{table*}
@@ -116,19 +116,19 @@ group & n & net & positive & negative & gain & utility\_gain \\
 \toprule
 method & fidelity & utility & fid\_over\_prior & charged & top3 & coverage \\
 \midrule
-Entropy & 80.9095 & 65.4627 & 0.0734 & 0.0201 & 0.0781 & 0.7750 \\
-Inverse & 80.9541 & 65.4459 & 0.1180 & 0.0201 & 0.2261 & 0.7750 \\
-Nonprivate & 100.0000 & 60.9431 & 19.1639 & -- & -- & -- \\
-Optimized & 80.9835 & 65.3935 & 0.1474 & 0.0201 & 0.8450 & 0.0475 \\
-Original & 55.4130 & 48.2629 & -25.4231 & 0.0156 & 0.0300 & 1.0000 \\
-Prior & 80.8361 & 66.0000 & -0.0000 & -- & -- & -- \\
-Public & 66.5886 & 67.0000 & -14.2475 & -- & -- & -- \\
-Random3 & 80.8882 & 65.6051 & 0.0521 & 0.0201 & 1.0000 & 0.0300 \\
-Threshold & 80.9919 & 65.3879 & 0.1557 & 0.0201 & 0.6143 & 0.0550 \\
-Top3 & 80.9954 & 65.4044 & 0.1593 & 0.0201 & 1.0000 & 0.0300 \\
-Uniform & 80.8904 & 65.5215 & 0.0542 & 0.0156 & 0.0300 & 1.0000 \\
-Weighted & 80.9783 & 65.4521 & 0.1421 & 0.0201 & 0.9316 & 0.0500 \\
-Zero & 44.9735 & 42.5000 & -35.8626 & -- & -- & -- \\
+Entropy & 86.2302 & 72.5160 & 0.0431 & 0.0201 & 0.2120 & 0.5700 \\
+Inverse & 86.2509 & 72.5263 & 0.0638 & 0.0201 & 0.3445 & 0.5700 \\
+Nonprivate & 100.0000 & 69.1527 & 13.8128 & -- & -- & -- \\
+Optimized & 86.2910 & 72.5469 & 0.1039 & 0.0195 & 0.8913 & 0.0340 \\
+Original & 67.3679 & 59.2304 & -18.8192 & 0.0115 & 0.0300 & 1.0000 \\
+Prior & 86.1872 & 72.3667 & -0.0000 & -- & -- & -- \\
+Public & 75.9293 & 72.8667 & -10.2579 & -- & -- & -- \\
+Random3 & 86.2160 & 72.5121 & 0.0289 & 0.0201 & 1.0000 & 0.0300 \\
+Threshold & 86.2832 & 72.5310 & 0.0960 & 0.0201 & 0.7829 & 0.0410 \\
+Top3 & 86.2855 & 72.5863 & 0.0984 & 0.0201 & 1.0000 & 0.0300 \\
+Uniform & 86.2131 & 72.5164 & 0.0260 & 0.0115 & 0.0300 & 1.0000 \\
+Weighted & 86.2849 & 72.5353 & 0.0978 & 0.0201 & 0.8300 & 0.0497 \\
+Zero & 58.1711 & 53.9000 & -28.0160 & -- & -- & -- \\
 \bottomrule
 \end{tabular}
 }\caption{Independent classification blocks, utility and fidelity in percent.}\end{table*}
