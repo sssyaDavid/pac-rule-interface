@@ -11,17 +11,17 @@
 | AG News       | Uniform    |   67.6870 |    67.7683 |
 | AG News       | Weighted   |   67.6700 |    67.7302 |
 | AG News       | Zero       |   44.0000 |    38.8257 |
-| CommonsenseQA | Entropy    |   68.0000 |   nan      |
-| CommonsenseQA | Inverse    |   68.0000 |   nan      |
-| CommonsenseQA | Nonprivate |   68.7620 |   nan      |
-| CommonsenseQA | Optimized  |   68.0510 |   nan      |
-| CommonsenseQA | Original   |   70.9085 |   nan      |
-| CommonsenseQA | Prior      |   68.0000 |   nan      |
-| CommonsenseQA | Public     |   72.0000 |   nan      |
-| CommonsenseQA | Top3       |   68.0050 |   nan      |
-| CommonsenseQA | Uniform    |   68.0000 |   nan      |
-| CommonsenseQA | Weighted   |   68.0000 |   nan      |
-| CommonsenseQA | Zero       |   72.0000 |   nan      |
+| CommonsenseQA | Entropy    |   73.2827 |   nan      |
+| CommonsenseQA | Inverse    |   73.2715 |   nan      |
+| CommonsenseQA | Nonprivate |   73.7285 |   nan      |
+| CommonsenseQA | Optimized  |   73.3118 |   nan      |
+| CommonsenseQA | Original   |   74.9630 |   nan      |
+| CommonsenseQA | Prior      |   73.5000 |   nan      |
+| CommonsenseQA | Public     |   75.0000 |   nan      |
+| CommonsenseQA | Top3       |   73.3330 |   nan      |
+| CommonsenseQA | Uniform    |   73.2535 |   nan      |
+| CommonsenseQA | Weighted   |   73.2493 |   nan      |
+| CommonsenseQA | Zero       |   75.5000 |   nan      |
 | SST-2         | Entropy    |   91.0067 |    90.8940 |
 | SST-2         | Inverse    |   91.0018 |    90.8891 |
 | SST-2         | Nonprivate |   90.7303 |    90.6172 |

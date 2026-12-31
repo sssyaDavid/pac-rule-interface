@@ -33,5 +33,12 @@
     "bound": 60,
     "seconds": 9.241527080535889,
     "queries": 100
+  },
+  {
+    "task": "CommonsenseQA",
+    "block": 2,
+    "bound": 60,
+    "seconds": 9.264496564865112,
+    "queries": 100
   }
 ]

@@ -11,16 +11,16 @@
 | AG News       |      60 | Uniform    |    0.0161 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
 | AG News       |      60 | Weighted   |    0.0201 |     4.5000 |   0.3940 |   0.8963 |   0.9972 |
 | AG News       |      60 | Zero       |    0.0000 |   nan      | nan      | nan      | nan      |
-| CommonsenseQA |      60 | Entropy    |    0.0201 |    11.0000 |   0.1807 |   0.5128 |   0.7197 |
-| CommonsenseQA |      60 | Inverse    |    0.0201 |    11.0000 |   0.1740 |   0.4494 |   0.6057 |
+| CommonsenseQA |      60 | Entropy    |    0.0201 |    11.5000 |   0.1710 |   0.4849 |   0.7002 |
+| CommonsenseQA |      60 | Inverse    |    0.0201 |    11.5000 |   0.3489 |   0.5875 |   0.7046 |
 | CommonsenseQA |      60 | Nonprivate |    0.0000 |   nan      | nan      | nan      | nan      |
-| CommonsenseQA |      60 | Optimized  |    0.0201 |     1.0000 |   1.0000 |   1.0000 |   1.0000 |
-| CommonsenseQA |      60 | Original   |    0.0022 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
+| CommonsenseQA |      60 | Optimized  |    0.0200 |     1.5000 |   0.9025 |   0.9925 |   0.9925 |
+| CommonsenseQA |      60 | Original   |    0.0023 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
 | CommonsenseQA |      60 | Prior      |    0.0000 |   nan      | nan      | nan      | nan      |
 | CommonsenseQA |      60 | Public     |    0.0000 |   nan      | nan      | nan      | nan      |
 | CommonsenseQA |      60 | Top3       |    0.0201 |     3.0000 |   0.3333 |   1.0000 |   1.0000 |
-| CommonsenseQA |      60 | Uniform    |    0.0022 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
-| CommonsenseQA |      60 | Weighted   |    0.0201 |    11.0000 |   0.0909 |   0.2727 |   0.4545 |
+| CommonsenseQA |      60 | Uniform    |    0.0023 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
+| CommonsenseQA |      60 | Weighted   |    0.0201 |     6.0000 |   0.5455 |   0.6364 |   0.7273 |
 | CommonsenseQA |      60 | Zero       |    0.0000 |   nan      | nan      | nan      | nan      |
 | SAMSum-dev    |      55 | Active     |    0.0050 |    62.0000 |   0.0161 |   0.0484 |   0.0806 |
 | SAMSum-dev    |      55 | Entropy    |    0.0050 |    62.0000 |   0.0480 |   0.1353 |   0.2016 |

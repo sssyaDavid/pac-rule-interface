@@ -5,6 +5,7 @@
 | AG News       |       1 |      60 |   37.6866 |       100 |
 | AG News       |       2 |      60 |   35.4911 |       100 |
 | CommonsenseQA |       1 |      60 |    9.2415 |       100 |
+| CommonsenseQA |       2 |      60 |    9.2645 |       100 |
 | SAMSum-dev    |       1 |      60 |  124.5314 |       100 |
 | SAMSum-dev    |       1 |      55 |  136.2194 |       100 |
 | SAMSum-dev    |       1 |      65 |  115.7846 |       100 |

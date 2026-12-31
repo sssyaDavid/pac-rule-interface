@@ -10,17 +10,17 @@ AG News,Top3,67.60875,67.68168085960666
 AG News,Uniform,67.687,67.76825241312075
 AG News,Weighted,67.67,67.7302273752582
 AG News,Zero,44.0,38.8257390229373
-CommonsenseQA,Entropy,68.0,
-CommonsenseQA,Inverse,68.0,
-CommonsenseQA,Nonprivate,68.762,
-CommonsenseQA,Optimized,68.051,
-CommonsenseQA,Original,70.9085,
-CommonsenseQA,Prior,68.0,
-CommonsenseQA,Public,72.0,
-CommonsenseQA,Top3,68.005,
-CommonsenseQA,Uniform,68.0,
-CommonsenseQA,Weighted,68.0,
-CommonsenseQA,Zero,72.0,
+CommonsenseQA,Entropy,73.28275,
+CommonsenseQA,Inverse,73.2715,
+CommonsenseQA,Nonprivate,73.7285,
+CommonsenseQA,Optimized,73.31175,
+CommonsenseQA,Original,74.963,
+CommonsenseQA,Prior,73.5,
+CommonsenseQA,Public,75.0,
+CommonsenseQA,Top3,73.333,
+CommonsenseQA,Uniform,73.2535,
+CommonsenseQA,Weighted,73.24925,
+CommonsenseQA,Zero,75.5,
 SST-2,Entropy,91.00675,90.89403482722265
 SST-2,Inverse,91.00175,90.8890557404682
 SST-2,Nonprivate,90.73025000000001,90.6171931439103

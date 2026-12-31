@@ -11,17 +11,17 @@
 | AG News       |      60 | Uniform    |    81.6122 | 0.1157 |
 | AG News       |      60 | Weighted   |    81.7182 | 0.1158 |
 | AG News       |      60 | Zero       |    47.2625 | 0.1409 |
-| CommonsenseQA |      60 | Entropy    |    98.6200 | 0.0206 |
-| CommonsenseQA |      60 | Inverse    |    98.6200 | 0.0206 |
+| CommonsenseQA |      60 | Entropy    |    98.3358 | 0.0163 |
+| CommonsenseQA |      60 | Inverse    |    98.3505 | 0.0162 |
 | CommonsenseQA |      60 | Nonprivate |   100.0000 | 0.0000 |
-| CommonsenseQA |      60 | Optimized  |    98.6310 | 0.0207 |
-| CommonsenseQA |      60 | Original   |    94.6335 | 0.0369 |
-| CommonsenseQA |      60 | Prior      |    98.6200 | 0.0206 |
-| CommonsenseQA |      60 | Public     |    94.8720 | 0.0230 |
-| CommonsenseQA |      60 | Top3       |    98.6245 | 0.0206 |
-| CommonsenseQA |      60 | Uniform    |    98.6200 | 0.0206 |
-| CommonsenseQA |      60 | Weighted   |    98.6200 | 0.0206 |
-| CommonsenseQA |      60 | Zero       |    83.1360 | 0.0224 |
+| CommonsenseQA |      60 | Optimized  |    98.3743 | 0.0164 |
+| CommonsenseQA |      60 | Original   |    94.4153 | 0.0263 |
+| CommonsenseQA |      60 | Prior      |    98.3185 | 0.0148 |
+| CommonsenseQA |      60 | Public     |    95.6060 | 0.0176 |
+| CommonsenseQA |      60 | Top3       |    98.3528 | 0.0164 |
+| CommonsenseQA |      60 | Uniform    |    98.3325 | 0.0162 |
+| CommonsenseQA |      60 | Weighted   |    98.3618 | 0.0163 |
+| CommonsenseQA |      60 | Zero       |    87.2290 | 0.0166 |
 | SAMSum-dev    |      55 | Active     |    87.0165 | 0.0576 |
 | SAMSum-dev    |      55 | Entropy    |    87.0150 | 0.0574 |
 | SAMSum-dev    |      55 | Inverse    |    87.0340 | 0.0575 |

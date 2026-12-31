@@ -35,6 +35,13 @@
 | CommonsenseQA |       1 |      60 | Optimized | Top3       |   0.0065 | -0.0040 |  0.0170 | -0.0075 |  0.0270 |   0.5135 |    1.0000 |
 | CommonsenseQA |       1 |      60 | Optimized | Weighted   |   0.0110 |  0.0010 |  0.0210 |  0.0000 |  0.0330 |   0.1490 |    1.0000 |
 | CommonsenseQA |       1 |      60 | Optimized | Nonprivate |  -0.7110 | -0.7480 | -0.6730 | -1.5861 | -0.0010 |   0.0014 |    0.2976 |
+| CommonsenseQA |       2 |      60 | Uniform   | Original   |   3.8480 |  3.7650 |  3.9325 |  1.6864 |  6.3031 |   0.0014 |    0.0014 |
+| CommonsenseQA |       2 |      60 | Uniform   | Prior      |   0.0280 | -0.0020 |  0.0585 |  0.0000 |  0.0840 |   0.1602 |    1.0000 |
+| CommonsenseQA |       2 |      60 | Optimized | Uniform    |   0.0725 |  0.0385 |  0.1060 |  0.0000 |  0.2155 |   0.0014 |    1.0000 |
+| CommonsenseQA |       2 |      60 | Optimized | Prior      |   0.1005 |  0.0680 |  0.1330 |  0.0000 |  0.2995 |   0.0014 |    1.0000 |
+| CommonsenseQA |       2 |      60 | Optimized | Top3       |   0.0365 |  0.0000 |  0.0740 |  0.0000 |  0.1090 |   0.1602 |    1.0000 |
+| CommonsenseQA |       2 |      60 | Optimized | Weighted   |   0.0140 | -0.0175 |  0.0445 |  0.0000 |  0.0400 |   0.3912 |    1.0000 |
+| CommonsenseQA |       2 |      60 | Optimized | Nonprivate |  -0.1225 | -0.1795 | -0.0640 | -1.2355 |  0.9240 |   0.0014 |    1.0000 |
 | SAMSum-dev    |       1 |      60 | Uniform   | Original   |  22.5080 | 22.3060 | 22.7020 | 18.5184 | 26.6588 |   0.0014 |    0.0014 |
 | SAMSum-dev    |       1 |      60 | Uniform   | Prior      |  -0.0045 | -0.0190 |  0.0100 | -0.0120 |  0.0000 |   0.5583 |    0.5339 |
 | SAMSum-dev    |       1 |      60 | Optimized | Uniform    |   0.0825 |  0.0430 |  0.1230 |  0.0000 |  0.2070 |   0.0030 |    0.5087 |
