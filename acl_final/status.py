@@ -1,0 +1,76 @@
+from acl_final.base import *
+import psutil
+
+
+def snapshot():
+    jobs_all = list(jobs())
+    now = time.time()
+    process = psutil.Process(int(Path("logs/acl_final.pid").read_text()))
+    data = dict(
+        pid=process.pid,
+        updated=now,
+        elapsed=now - process.create_time(),
+        gpu=shell(
+            "nvidia-smi --query-gpu=utilization.gpu,memory.used,memory.free --format=csv,noheader"
+        ),
+        publish=shell("cat logs/acl_final_publish.status"),
+        workers=read(J / "cpu_benchmark.json")["workers"],
+    )
+    if (L / "gpu.json").exists():
+        data["last_gpu"] = read(L / "gpu.json")
+    manifest = {}
+    eta = 0
+    for r in R:
+        batch = [j for j in jobs_all if j[0] == r]
+        ready = [
+            L / label(*j) / "ready.json"
+            for j in batch
+            if (L / label(*j) / "ready.json").exists()
+        ]
+        for p in ready:
+            manifest[p.parent.name] = read(p)
+        rate = read(J / ("qwen_benchmark.json" if r == 37 else "llama_benchmark.json"))[
+            "best"
+        ]["rate"]
+        if ready:
+            rate = (
+                np.mean([read(p)["rate"] for p in ready if read(p)["rate"] > 0]) or rate
+            )
+        inferred = sum(len(list((L / label(*j)).glob("[0-9]*.json"))) for j in batch)
+        n = sum((L / label(*j) / "metrics.json").exists() for j in batch)
+        total = len(batch)
+        status = dict(inferred=inferred, target_queries=len(batch) * 100)
+        eta += max(0, len(batch) * 100 - inferred) * 49 / rate
+        if r == 38:
+            n = len(list(L.glob("shift_*.json")))
+            total = 9
+        if r == 39:
+            a = len(list(L.glob("old_*.npz")))
+            b = len(list(L.glob("stability_*/*.json")))
+            status.update(utility_replays=a, stability=b, teacher_blocks=n)
+            n += int((L / "utility.csv").exists()) + b
+            total += 131
+        status.update(
+            validated_units=n,
+            total=total,
+            updated=now,
+            state=(
+                "COMPLETED"
+                if n == total
+                and (R[r] / "validation.json").exists()
+                and read(R[r] / "validation.json")["status"] == "COMPLETED"
+                else "RUNNING" if n or inferred else "QUEUED"
+            ),
+        )
+        data[str(r)] = status
+        write(R[r] / "progress.json", status)
+    data["gpu_remaining_seconds"] = eta
+    data["errors"] = [
+        str(x) for x in list(L.glob("error_*.json")) + list(L.glob("*/failed.json"))
+    ]
+    write(L / "cache_manifest.json", manifest)
+    write(J / "progress.json", data)
+
+
+if __name__ == "__main__":
+    snapshot()

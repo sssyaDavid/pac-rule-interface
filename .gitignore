@@ -36,3 +36,7 @@ __pycache__/
 /outputs/acl_joint_evaluation/hardware_manifest.json
 /outputs/**/round3[234]/environment.json
 /outputs/**/round3[234]/progress.json
+/outputs/acl_final_evaluation/local/
+/outputs/acl_final_evaluation/progress.json
+/outputs/acl_final_evaluation/hardware_manifest.json
+/outputs/**/round3[6789]/progress.json
