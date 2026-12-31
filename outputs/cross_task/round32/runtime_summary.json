@@ -5,5 +5,12 @@
     "bound": 60,
     "seconds": 11.577330589294434,
     "queries": 100
+  },
+  {
+    "task": "AG News",
+    "block": 1,
+    "bound": 60,
+    "seconds": 37.68659448623657,
+    "queries": 100
   }
 ]
