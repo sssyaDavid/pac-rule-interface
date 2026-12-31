@@ -225,9 +225,7 @@ def main():
             numeric_only=True
         )
         avg["mcse"] = (
-            df.assign(var=df.mcse**2).groupby(["task", "bound", "method"]).var
-            if False
-            else df.assign(v=df.mcse**2)
+            df.assign(v=df.mcse**2)
             .groupby(["task", "bound", "method"])
             .v.agg(lambda x: np.sqrt(x.sum()) / len(x))
             .values
