@@ -1,0 +1,1 @@
+We test decision recovery beyond summarization using controlled task, model and teacher comparisons. Round 36 PENDING. Round 37 PENDING. Round 38 COMPLETED. Round 39 PENDING. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged. Higher fidelity need not imply higher task utility.

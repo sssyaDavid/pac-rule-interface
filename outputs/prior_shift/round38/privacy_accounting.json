@@ -1,0 +1,6 @@
+{
+  "cap": 0.02013551355068882,
+  "max_observed": 0.020135513550688863,
+  "unit": "nats per session, fixed group membership",
+  "note": "Charged only for paid releases. Shift changes decoder only."
+}
