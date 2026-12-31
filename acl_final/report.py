@@ -306,6 +306,8 @@ def stability_table():
     if not rows:
         return pd.DataFrame()
     d = pd.DataFrame(rows)
+    d["top3_jaccard"] = np.nan
+    d["allocation_L1"] = np.nan
     for key, g in d.groupby(["task", "block", "kind", "draws"]):
         overlaps = []
         dist = []
@@ -344,10 +346,13 @@ def rounds():
             if count:
                 rows = pd.concat([x, st], ignore_index=True)
                 if rows.empty:
-                    rows = pd.read_csv(util).rename(columns={"score_a": "utility"})
-                    rows["fidelity"] = np.nan
-                if not len(x) and not len(st):
-                    continue
+                    rows = pd.read_csv(dirs[32] / "main_results.csv")
+                    rows = rows[
+                        rows.method.isin(
+                            ["Original", "Uniform", "Prior", "Optimized", "Top3"]
+                        )
+                    ][["task", "method", "block", "utility", "fidelity"]]
+                    rows["source"] = "Round32 utility controls"
                 state = status(
                     r, count, t + 131, rows, sec + (st.seconds.sum() if len(st) else 0)
                 )

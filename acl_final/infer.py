@@ -145,4 +145,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "bench":
         bench(sys.argv[2])
     else:
-        run(*sys.argv[1:])
+        run(*sys.argv[2:])

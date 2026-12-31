@@ -5,11 +5,12 @@ import psutil
 def snapshot():
     jobs_all = list(jobs())
     now = time.time()
-    process = psutil.Process(int(Path("logs/acl_final.pid").read_text()))
+    pid = int(Path("logs/acl_final.pid").read_text())
+    started = Path("logs/acl_final.pid").stat().st_mtime
     data = dict(
-        pid=process.pid,
+        pid=pid,
         updated=now,
-        elapsed=now - process.create_time(),
+        elapsed=now - started,
         gpu=shell(
             "nvidia-smi --query-gpu=utilization.gpu,memory.used,memory.free --format=csv,noheader"
         ),
@@ -32,10 +33,9 @@ def snapshot():
         rate = read(J / ("qwen_benchmark.json" if r == 37 else "llama_benchmark.json"))[
             "best"
         ]["rate"]
-        if ready:
-            rate = (
-                np.mean([read(p)["rate"] for p in ready if read(p)["rate"] > 0]) or rate
-            )
+        rates = [read(p)["rate"] for p in ready if read(p)["rate"] > 0]
+        if rates:
+            rate = np.mean(rates)
         inferred = sum(len(list((L / label(*j)).glob("[0-9]*.json"))) for j in batch)
         n = sum((L / label(*j) / "metrics.json").exists() for j in batch)
         total = len(batch)
@@ -59,7 +59,11 @@ def snapshot():
                 if n == total
                 and (R[r] / "validation.json").exists()
                 and read(R[r] / "validation.json")["status"] == "COMPLETED"
-                else "RUNNING" if n or inferred else "QUEUED"
+                else (
+                    "RUNNING"
+                    if n or inferred or status.get("utility_replays")
+                    else "QUEUED"
+                )
             ),
         )
         data[str(r)] = status
