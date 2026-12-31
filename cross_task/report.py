@@ -203,6 +203,20 @@ def main():
             ).to_markdown(
                 index=False, floatfmt=".5f"
             )
+        if r == 33 and rows:
+            audit = read(out / "reproduction_audit.json")
+            body += "\n\n### 历史复现核查\n\n本轮预算扫描遵循预注册的 48 次抽样。60% 档的加权参考值全为零，因此退回非共识查询均分。Round 31 发布的加权参考值采用 256 次抽样，网格仍用 48 次。下表单独核查已发布的分配，不替代新扫描。"
+            if "published_schedule_replay" in audit:
+                replay = audit["published_schedule_replay"]
+                body += "\n\n" + pd.DataFrame(
+                    {
+                        "保真度（%）": replay["scores"],
+                        "相对历史差值（pp）": replay["delta_pp"],
+                    }
+                ).to_markdown(floatfmt=".4f")
+            notes.append(
+                "The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit."
+            )
         report(r, body)
         notes.append(f"Round {r} {state}")
         allrows += rows
@@ -384,6 +398,8 @@ def main():
             fig.colorbar(im, label="VOI minus prior (pp)")
             save(4, fig)
     body += "\n\n### 投稿建议\n\n摘要只采用已验证且跨负载一致的结论。正文区分有限候选解码、先验贡献与预算分配三项问题。附录列出所有种子波动、条件查询区间与失败记录。保真度改善不能直接解释为下游效用改善。未完成项不能用来支持跨任务或独立复现结论。"
+    if len(list(dirs[33].glob("existing_0_60.json"))):
+        body += "\n\nRound 33 在 60% 档未逐项精确复现历史数字。48 次抽样的加权参考值退回非共识均分，不能将该行当作 Round 31 的 256 次参考估计。详见复现核查。"
     report(35, body)
     summary = "; ".join(notes) + ". " + " ".join(english)
     (joint / "advisor_summary.md").write_text(
