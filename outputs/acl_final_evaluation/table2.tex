@@ -1,0 +1,16 @@
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrrrr}
+\toprule
+task & model & accuracy & fidelity & MAP\_gain & accuracy\_gain & over\_prior & VOI\_top3 \\
+\midrule
+AG News & Llama & 67.6870 & 81.6123 & 28.3710 & 19.1698 & 0.0262 & 0.0073 \\
+AG News & Qwen & 64.3715 & 92.7057 & 9.2822 & 3.2767 & 0.0275 & 0.0180 \\
+BANKING77-10 & Llama & 87.0000 & 96.1480 & 7.0375 & 2.3940 & 0.0000 & 0.0112 \\
+BANKING77-10 & Qwen & 91.0000 & 98.1008 & 4.2732 & 1.5172 & 0.0005 & 0.0250 \\
+CommonsenseQA & Llama & 73.2535 & 98.3325 & 3.9173 & -1.7095 & 0.0140 & 0.0215 \\
+CommonsenseQA & Qwen & 84.2460 & 98.4525 & 3.4413 & 0.8020 & 0.0080 & 0.0215 \\
+SST-2 & Llama & 90.9975 & 96.5067 & 6.2070 & 3.7835 & 0.0230 & 0.0208 \\
+SST-2 & Qwen & 95.2420 & 99.1663 & 2.5762 & 0.7183 & 0.0090 & 0.0165 \\
+\bottomrule
+\end{tabular}
+}\caption{Matched tasks and models. MAP gains relative to noisy argmax (pp).}\end{table*}

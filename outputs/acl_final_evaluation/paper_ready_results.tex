@@ -1,6 +1,6 @@
 % Requires booktabs and graphicx
 \paragraph{Experimental setup} We use fixed demonstration groups in 128 complementary worlds. One world is sampled per 100-query session with a 0.0201355 nat budget. We use five batches of 400 sessions and 10,000 paired resamples. Query intervals condition on the frozen allocation. Margin analyses resample natural blocks.
-\paragraph{Results} Round 36 COMPLETED. Round 37 PENDING. Round 38 COMPLETED. Round 39 COMPLETED. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. On 3000 fresh queries, 108 low-margin queries contributed 5772 of 6234 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged. AG News accuracy gains ranged from 13.995 to 24.827 pp across recorded partitions.
+\paragraph{Results} Round 36 COMPLETED. Round 37 COMPLETED. Round 38 COMPLETED. Round 39 COMPLETED. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. Llama improved fidelity in 4 of 4 tasks, with a mean prior-only component of 11.367 pp. Qwen improved fidelity in 4 of 4 tasks, with a mean prior-only component of 4.882 pp. On 3000 fresh queries, 108 low-margin queries contributed 5772 of 6234 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged. AG News accuracy gains ranged from 13.995 to 24.827 pp across recorded partitions.
 \paragraph{Discussion} Membership protection concerns the registered groups and true mechanism prior. Prior-only recovery and observation gains are distinct. A higher fidelity score does not ensure higher accuracy. Failure to reject a difference does not establish equivalence.
 \begin{table*}\centering\small\resizebox{\textwidth}{!}{
 \begin{tabular}{llllrrrr}
@@ -96,6 +96,22 @@ SAMSum & rougeL & Optimized & Nonprivate & 0.0147 & -0.1472 & 0.1840 & 1.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Downstream utility, percentage or ROUGE points. Conditional query intervals.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrrrrrr}
+\toprule
+task & model & accuracy & fidelity & MAP\_gain & accuracy\_gain & over\_prior & VOI\_top3 \\
+\midrule
+AG News & Llama & 67.6870 & 81.6123 & 28.3710 & 19.1698 & 0.0262 & 0.0073 \\
+AG News & Qwen & 64.3715 & 92.7057 & 9.2822 & 3.2767 & 0.0275 & 0.0180 \\
+BANKING77-10 & Llama & 87.0000 & 96.1480 & 7.0375 & 2.3940 & 0.0000 & 0.0112 \\
+BANKING77-10 & Qwen & 91.0000 & 98.1008 & 4.2732 & 1.5172 & 0.0005 & 0.0250 \\
+CommonsenseQA & Llama & 73.2535 & 98.3325 & 3.9173 & -1.7095 & 0.0140 & 0.0215 \\
+CommonsenseQA & Qwen & 84.2460 & 98.4525 & 3.4413 & 0.8020 & 0.0080 & 0.0215 \\
+SST-2 & Llama & 90.9975 & 96.5067 & 6.2070 & 3.7835 & 0.0230 & 0.0208 \\
+SST-2 & Qwen & 95.2420 & 99.1663 & 2.5762 & 0.7183 & 0.0090 & 0.0165 \\
+\bottomrule
+\end{tabular}
+}\caption{Matched tasks and models. MAP gains relative to noisy argmax (pp).}\end{table*}
 \begin{table*}\centering\small\resizebox{\textwidth}{!}{
 \begin{tabular}{rrrrrrr}
 \toprule
