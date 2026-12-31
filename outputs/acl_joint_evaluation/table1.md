@@ -1,16 +1,16 @@
 | task          | method     |   utility |   macro_f1 |
 |:--------------|:-----------|----------:|-----------:|
-| AG News       | Entropy    |   63.0580 |    63.0008 |
-| AG News       | Inverse    |   63.0650 |    62.9866 |
-| AG News       | Nonprivate |   59.4570 |    58.8303 |
-| AG News       | Optimized  |   63.1230 |    63.0331 |
-| AG News       | Original   |   47.8225 |    47.8789 |
-| AG News       | Prior      |   63.0000 |    63.0593 |
-| AG News       | Public     |   64.0000 |    64.0802 |
-| AG News       | Top3       |   63.0560 |    62.9764 |
-| AG News       | Uniform    |   63.0740 |    63.0325 |
-| AG News       | Weighted   |   63.1005 |    63.0055 |
-| AG News       | Zero       |   40.0000 |    31.7033 |
+| AG News       | Entropy    |   67.6380 |    67.7142 |
+| AG News       | Inverse    |   67.6308 |    67.6988 |
+| AG News       | Nonprivate |   63.2032 |    62.9457 |
+| AG News       | Optimized  |   67.6570 |    67.7227 |
+| AG News       | Original   |   48.5173 |    48.6043 |
+| AG News       | Prior      |   67.5000 |    67.6699 |
+| AG News       | Public     |   69.5000 |    68.9606 |
+| AG News       | Top3       |   67.6088 |    67.6817 |
+| AG News       | Uniform    |   67.6870 |    67.7683 |
+| AG News       | Weighted   |   67.6700 |    67.7302 |
+| AG News       | Zero       |   44.0000 |    38.8257 |
 | CommonsenseQA | Entropy    |   68.0000 |   nan      |
 | CommonsenseQA | Inverse    |   68.0000 |   nan      |
 | CommonsenseQA | Nonprivate |   68.7620 |   nan      |
