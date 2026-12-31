@@ -8,6 +8,13 @@
       "queries": 100
     },
     {
+      "task": "SST-2",
+      "block": 2,
+      "bound": 60,
+      "seconds": 12.771660804748535,
+      "queries": 100
+    },
+    {
       "task": "AG News",
       "block": 1,
       "bound": 60,

@@ -10,6 +10,13 @@ SST-2 & 1 & 60 & Optimized & Prior & 0.0595 & 0.0290 & 0.0890 & 0.0000 & 0.1785 
 SST-2 & 1 & 60 & Optimized & Top3 & 0.0035 & -0.0240 & 0.0305 & -0.0010 & 0.0115 & 1.0000 & 1.0000 \\
 SST-2 & 1 & 60 & Optimized & Weighted & -0.0065 & -0.0100 & -0.0030 & -0.0195 & 0.0000 & 0.0014 & 1.0000 \\
 SST-2 & 1 & 60 & Optimized & Nonprivate & 1.2690 & 1.1705 & 1.3695 & -0.2695 & 2.7705 & 0.0014 & 0.6215 \\
+SST-2 & 2 & 60 & Uniform & Original & 6.4645 & 6.3370 & 6.5930 & 3.8775 & 9.3541 & 0.0014 & 0.0014 \\
+SST-2 & 2 & 60 & Uniform & Prior & 0.0350 & 0.0045 & 0.0650 & 0.0000 & 0.1050 & 0.0792 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Uniform & 0.0590 & 0.0260 & 0.0915 & 0.0000 & 0.1770 & 0.0016 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Prior & 0.0940 & 0.0630 & 0.1240 & 0.0000 & 0.2820 & 0.0014 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Top3 & 0.0380 & 0.0015 & 0.0750 & -0.0200 & 0.1440 & 0.0900 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Weighted & -0.0015 & -0.0035 & 0.0000 & -0.0045 & 0.0000 & 0.1086 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Nonprivate & -0.7590 & -0.8765 & -0.6395 & -2.7050 & 1.0275 & 0.0014 & 1.0000 \\
 AG News & 1 & 60 & Uniform & Original & 29.1890 & 28.8200 & 29.5575 & 25.4140 & 32.9120 & 0.0014 & 0.0014 \\
 AG News & 1 & 60 & Uniform & Prior & 0.0010 & -0.0595 & 0.0620 & -0.0370 & 0.0405 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Uniform & 0.1200 & 0.0505 & 0.1895 & -0.0005 & 0.2885 & 0.0056 & 0.2460 \\
@@ -18,13 +25,6 @@ AG News & 1 & 60 & Optimized & Top3 & 0.0045 & -0.0410 & 0.0500 & -0.0550 & 0.07
 AG News & 1 & 60 & Optimized & Weighted & -0.0120 & -0.0565 & 0.0320 & -0.0445 & 0.0170 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Nonprivate & 3.6660 & 3.4750 & 3.8540 & 0.0150 & 7.3415 & 0.0014 & 0.2460 \\
 CommonsenseQA & 1 & 60 & Uniform & Original & 3.9865 & 3.9065 & 4.0705 & 1.8300 & 6.4615 & 0.0014 & 0.0014 \\
-CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
-SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184 & 26.6588 & 0.0014 & 0.0014 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -33,6 +33,13 @@ SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184
 \toprule
 task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
 \midrule
+CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
+SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184 & 26.6588 & 0.0014 & 0.0014 \\
 SAMSum-dev & 1 & 60 & Uniform & Prior & -0.0045 & -0.0190 & 0.0100 & -0.0120 & 0.0000 & 0.5583 & 0.5339 \\
 SAMSum-dev & 1 & 60 & Optimized & Uniform & 0.0825 & 0.0430 & 0.1230 & 0.0000 & 0.2070 & 0.0030 & 0.5087 \\
 SAMSum-dev & 1 & 60 & Optimized & Prior & 0.0780 & 0.0395 & 0.1180 & 0.0000 & 0.1965 & 0.0030 & 0.5087 \\
@@ -48,13 +55,6 @@ SAMSum-dev & 1 & 55 & Optimized & Weighted & 0.0395 & 0.0130 & 0.0660 & 0.0000 &
 SAMSum-dev & 1 & 55 & Optimized & Nonprivate & -0.0593 & -0.0665 & -0.0522 & -0.2729 & 0.1364 & 0.0014 & 1.0000 \\
 SAMSum-dev & 1 & 65 & Uniform & Original & 21.9660 & 21.7590 & 22.1650 & 18.0639 & 26.0190 & 0.0014 & 0.0014 \\
 SAMSum-dev & 1 & 65 & Uniform & Prior & 0.0030 & -0.0195 & 0.0255 & -0.0030 & 0.0120 & 0.8199 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Uniform & 0.0840 & 0.0375 & 0.1315 & 0.0035 & 0.1910 & 0.0030 & 0.1932 \\
-SAMSum-dev & 1 & 65 & Optimized & Prior & 0.0870 & 0.0415 & 0.1330 & 0.0025 & 0.2000 & 0.0014 & 0.1932 \\
-SAMSum-dev & 1 & 65 & Optimized & Top3 & -0.0180 & -0.0555 & 0.0205 & -0.0990 & 0.0670 & 0.7171 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Weighted & -0.0370 & -0.0760 & 0.0025 & -0.1690 & 0.0620 & 0.1998 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Nonprivate & -0.0116 & -0.0191 & -0.0043 & -0.1720 & 0.1554 & 0.0128 & 1.0000 \\
-SAMSum-dev & 1 & 75 & Uniform & Original & 20.8895 & 20.6880 & 21.0855 & 17.1480 & 24.7392 & 0.0014 & 0.0014 \\
-SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.0200 & 1.0000 & 1.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -63,6 +63,13 @@ SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.
 \toprule
 task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
 \midrule
+SAMSum-dev & 1 & 65 & Optimized & Uniform & 0.0840 & 0.0375 & 0.1315 & 0.0035 & 0.1910 & 0.0030 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Prior & 0.0870 & 0.0415 & 0.1330 & 0.0025 & 0.2000 & 0.0014 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Top3 & -0.0180 & -0.0555 & 0.0205 & -0.0990 & 0.0670 & 0.7171 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Weighted & -0.0370 & -0.0760 & 0.0025 & -0.1690 & 0.0620 & 0.1998 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Nonprivate & -0.0116 & -0.0191 & -0.0043 & -0.1720 & 0.1554 & 0.0128 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Uniform & Original & 20.8895 & 20.6880 & 21.0855 & 17.1480 & 24.7392 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.0200 & 1.0000 & 1.0000 \\
 SAMSum-dev & 1 & 75 & Optimized & Uniform & 0.1995 & 0.1410 & 0.2570 & 0.0135 & 0.4475 & 0.0014 & 0.0444 \\
 SAMSum-dev & 1 & 75 & Optimized & Prior & 0.2030 & 0.1485 & 0.2575 & 0.0120 & 0.4575 & 0.0014 & 0.0580 \\
 SAMSum-dev & 1 & 75 & Optimized & Top3 & -0.0020 & -0.0440 & 0.0400 & -0.1680 & 0.2105 & 1.0000 & 1.0000 \\

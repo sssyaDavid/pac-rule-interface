@@ -36,17 +36,17 @@ CommonsenseQA & Zero & 72.0000 & -- \\
 \toprule
 task & method & utility & macro\_f1 \\
 \midrule
-SST-2 & Entropy & 91.5145 & 91.4665 \\
-SST-2 & Inverse & 91.5055 & 91.4575 \\
-SST-2 & Nonprivate & 90.2095 & 90.1443 \\
-SST-2 & Optimized & 91.4785 & 91.4307 \\
-SST-2 & Original & 86.7295 & 86.6690 \\
-SST-2 & Prior & 91.0000 & 90.9557 \\
-SST-2 & Public & 92.0000 & 91.7898 \\
-SST-2 & Top3 & 91.4850 & 91.4372 \\
-SST-2 & Uniform & 91.5100 & 91.4620 \\
-SST-2 & Weighted & 91.4800 & 91.4322 \\
-SST-2 & Zero & 86.0000 & 85.1443 \\
+SST-2 & Entropy & 91.0067 & 90.8940 \\
+SST-2 & Inverse & 91.0018 & 90.8891 \\
+SST-2 & Nonprivate & 90.7303 & 90.6172 \\
+SST-2 & Optimized & 90.9853 & 90.8725 \\
+SST-2 & Original & 87.2140 & 87.0788 \\
+SST-2 & Prior & 90.5000 & 90.3779 \\
+SST-2 & Public & 92.5000 & 92.3946 \\
+SST-2 & Top3 & 91.0385 & 90.9278 \\
+SST-2 & Uniform & 90.9975 & 90.8845 \\
+SST-2 & Weighted & 90.9863 & 90.8735 \\
+SST-2 & Zero & 84.0000 & 83.4407 \\
 \bottomrule
 \end{tabular}
 }\caption{Cross-task accuracy (percent)}\end{table*}
@@ -189,14 +189,14 @@ SAMSum-dev & 90 & Top3 & 87.4105 & 0.0588 \\
 SAMSum-dev & 90 & Top5 & 87.3765 & 0.0598 \\
 SAMSum-dev & 90 & Uniform & 87.0705 & 0.0575 \\
 SAMSum-dev & 90 & Weighted & 87.4855 & 0.0606 \\
-SST-2 & 60 & Entropy & 96.7780 & 0.0453 \\
-SST-2 & 60 & Inverse & 96.8040 & 0.0453 \\
+SST-2 & 60 & Entropy & 96.5230 & 0.0322 \\
+SST-2 & 60 & Inverse & 96.5440 & 0.0323 \\
 SST-2 & 60 & Nonprivate & 100.0000 & 0.0000 \\
-SST-2 & 60 & Optimized & 96.8090 & 0.0454 \\
-SST-2 & 60 & Original & 90.8110 & 0.0497 \\
-SST-2 & 60 & Prior & 96.7495 & 0.0463 \\
-SST-2 & 60 & Public & 91.8335 & 0.0770 \\
-SST-2 & 60 & Top3 & 96.8055 & 0.0453 \\
+SST-2 & 60 & Optimized & 96.5605 & 0.0322 \\
+SST-2 & 60 & Original & 90.2998 & 0.0355 \\
+SST-2 & 60 & Prior & 96.4838 & 0.0328 \\
+SST-2 & 60 & Public & 90.3473 & 0.0524 \\
+SST-2 & 60 & Top3 & 96.5397 & 0.0322 \\
 \bottomrule
 \end{tabular}
 }\caption{Decision fidelity (percent)}\end{table*}
@@ -205,9 +205,9 @@ SST-2 & 60 & Top3 & 96.8055 & 0.0453 \\
 \toprule
 task & bound & method & fidelity & mcse \\
 \midrule
-SST-2 & 60 & Uniform & 96.7605 & 0.0454 \\
-SST-2 & 60 & Weighted & 96.8155 & 0.0454 \\
-SST-2 & 60 & Zero & 83.8565 & 0.0780 \\
+SST-2 & 60 & Uniform & 96.5067 & 0.0322 \\
+SST-2 & 60 & Weighted & 96.5645 & 0.0322 \\
+SST-2 & 60 & Zero & 79.5847 & 0.0499 \\
 \bottomrule
 \end{tabular}
 }\caption{Decision fidelity (percent)}\end{table*}
@@ -223,6 +223,13 @@ SST-2 & 1 & 60 & Optimized & Prior & 0.0595 & 0.0290 & 0.0890 & 0.0000 & 0.1785 
 SST-2 & 1 & 60 & Optimized & Top3 & 0.0035 & -0.0240 & 0.0305 & -0.0010 & 0.0115 & 1.0000 & 1.0000 \\
 SST-2 & 1 & 60 & Optimized & Weighted & -0.0065 & -0.0100 & -0.0030 & -0.0195 & 0.0000 & 0.0014 & 1.0000 \\
 SST-2 & 1 & 60 & Optimized & Nonprivate & 1.2690 & 1.1705 & 1.3695 & -0.2695 & 2.7705 & 0.0014 & 0.6215 \\
+SST-2 & 2 & 60 & Uniform & Original & 6.4645 & 6.3370 & 6.5930 & 3.8775 & 9.3541 & 0.0014 & 0.0014 \\
+SST-2 & 2 & 60 & Uniform & Prior & 0.0350 & 0.0045 & 0.0650 & 0.0000 & 0.1050 & 0.0792 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Uniform & 0.0590 & 0.0260 & 0.0915 & 0.0000 & 0.1770 & 0.0016 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Prior & 0.0940 & 0.0630 & 0.1240 & 0.0000 & 0.2820 & 0.0014 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Top3 & 0.0380 & 0.0015 & 0.0750 & -0.0200 & 0.1440 & 0.0900 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Weighted & -0.0015 & -0.0035 & 0.0000 & -0.0045 & 0.0000 & 0.1086 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Nonprivate & -0.7590 & -0.8765 & -0.6395 & -2.7050 & 1.0275 & 0.0014 & 1.0000 \\
 AG News & 1 & 60 & Uniform & Original & 29.1890 & 28.8200 & 29.5575 & 25.4140 & 32.9120 & 0.0014 & 0.0014 \\
 AG News & 1 & 60 & Uniform & Prior & 0.0010 & -0.0595 & 0.0620 & -0.0370 & 0.0405 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Uniform & 0.1200 & 0.0505 & 0.1895 & -0.0005 & 0.2885 & 0.0056 & 0.2460 \\
@@ -231,13 +238,6 @@ AG News & 1 & 60 & Optimized & Top3 & 0.0045 & -0.0410 & 0.0500 & -0.0550 & 0.07
 AG News & 1 & 60 & Optimized & Weighted & -0.0120 & -0.0565 & 0.0320 & -0.0445 & 0.0170 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Nonprivate & 3.6660 & 3.4750 & 3.8540 & 0.0150 & 7.3415 & 0.0014 & 0.2460 \\
 CommonsenseQA & 1 & 60 & Uniform & Original & 3.9865 & 3.9065 & 4.0705 & 1.8300 & 6.4615 & 0.0014 & 0.0014 \\
-CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
-CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
-SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184 & 26.6588 & 0.0014 & 0.0014 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -246,6 +246,13 @@ SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184
 \toprule
 task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
 \midrule
+CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
+SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184 & 26.6588 & 0.0014 & 0.0014 \\
 SAMSum-dev & 1 & 60 & Uniform & Prior & -0.0045 & -0.0190 & 0.0100 & -0.0120 & 0.0000 & 0.5583 & 0.5339 \\
 SAMSum-dev & 1 & 60 & Optimized & Uniform & 0.0825 & 0.0430 & 0.1230 & 0.0000 & 0.2070 & 0.0030 & 0.5087 \\
 SAMSum-dev & 1 & 60 & Optimized & Prior & 0.0780 & 0.0395 & 0.1180 & 0.0000 & 0.1965 & 0.0030 & 0.5087 \\
@@ -261,13 +268,6 @@ SAMSum-dev & 1 & 55 & Optimized & Weighted & 0.0395 & 0.0130 & 0.0660 & 0.0000 &
 SAMSum-dev & 1 & 55 & Optimized & Nonprivate & -0.0593 & -0.0665 & -0.0522 & -0.2729 & 0.1364 & 0.0014 & 1.0000 \\
 SAMSum-dev & 1 & 65 & Uniform & Original & 21.9660 & 21.7590 & 22.1650 & 18.0639 & 26.0190 & 0.0014 & 0.0014 \\
 SAMSum-dev & 1 & 65 & Uniform & Prior & 0.0030 & -0.0195 & 0.0255 & -0.0030 & 0.0120 & 0.8199 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Uniform & 0.0840 & 0.0375 & 0.1315 & 0.0035 & 0.1910 & 0.0030 & 0.1932 \\
-SAMSum-dev & 1 & 65 & Optimized & Prior & 0.0870 & 0.0415 & 0.1330 & 0.0025 & 0.2000 & 0.0014 & 0.1932 \\
-SAMSum-dev & 1 & 65 & Optimized & Top3 & -0.0180 & -0.0555 & 0.0205 & -0.0990 & 0.0670 & 0.7171 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Weighted & -0.0370 & -0.0760 & 0.0025 & -0.1690 & 0.0620 & 0.1998 & 1.0000 \\
-SAMSum-dev & 1 & 65 & Optimized & Nonprivate & -0.0116 & -0.0191 & -0.0043 & -0.1720 & 0.1554 & 0.0128 & 1.0000 \\
-SAMSum-dev & 1 & 75 & Uniform & Original & 20.8895 & 20.6880 & 21.0855 & 17.1480 & 24.7392 & 0.0014 & 0.0014 \\
-SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.0200 & 1.0000 & 1.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -276,6 +276,13 @@ SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.
 \toprule
 task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
 \midrule
+SAMSum-dev & 1 & 65 & Optimized & Uniform & 0.0840 & 0.0375 & 0.1315 & 0.0035 & 0.1910 & 0.0030 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Prior & 0.0870 & 0.0415 & 0.1330 & 0.0025 & 0.2000 & 0.0014 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Top3 & -0.0180 & -0.0555 & 0.0205 & -0.0990 & 0.0670 & 0.7171 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Weighted & -0.0370 & -0.0760 & 0.0025 & -0.1690 & 0.0620 & 0.1998 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Nonprivate & -0.0116 & -0.0191 & -0.0043 & -0.1720 & 0.1554 & 0.0128 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Uniform & Original & 20.8895 & 20.6880 & 21.0855 & 17.1480 & 24.7392 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.0200 & 1.0000 & 1.0000 \\
 SAMSum-dev & 1 & 75 & Optimized & Uniform & 0.1995 & 0.1410 & 0.2570 & 0.0135 & 0.4475 & 0.0014 & 0.0444 \\
 SAMSum-dev & 1 & 75 & Optimized & Prior & 0.2030 & 0.1485 & 0.2575 & 0.0120 & 0.4575 & 0.0014 & 0.0580 \\
 SAMSum-dev & 1 & 75 & Optimized & Top3 & -0.0020 & -0.0440 & 0.0400 & -0.1680 & 0.2105 & 1.0000 & 1.0000 \\
@@ -430,11 +437,11 @@ SAMSum-dev & 90 & Top3 & 0.3681 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 90 & Top5 & 0.3681 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 90 & Uniform & 0.2282 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 90 & Weighted & 0.3681 & 5.0000 & 0.3776 & 0.8803 & 1.0000 \\
-SST-2 & 60 & Entropy & 0.0201 & 19.0000 & 0.0940 & 0.2675 & 0.4176 \\
-SST-2 & 60 & Inverse & 0.0201 & 19.0000 & 0.4319 & 0.5499 & 0.6263 \\
+SST-2 & 60 & Entropy & 0.0201 & 20.0000 & 0.0892 & 0.2575 & 0.4105 \\
+SST-2 & 60 & Inverse & 0.0201 & 20.0000 & 0.4016 & 0.5334 & 0.6219 \\
 SST-2 & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
-SST-2 & 60 & Optimized & 0.0160 & 1.0000 & 0.7950 & 0.7950 & 0.7950 \\
-SST-2 & 60 & Original & 0.0038 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Optimized & 0.0176 & 1.0000 & 0.8725 & 0.8725 & 0.8725 \\
+SST-2 & 60 & Original & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
 SST-2 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
 SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
@@ -446,7 +453,7 @@ SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 \toprule
 task & bound & method & charged & positive & top1 & top3 & top5 \\
 \midrule
-SST-2 & 60 & Uniform & 0.0038 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Uniform & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Weighted & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
 SST-2 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
 \bottomrule
@@ -458,6 +465,7 @@ SST-2 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
 task & block & bound & seconds & queries \\
 \midrule
 SST-2 & 1 & 60 & 11.5773 & 100 \\
+SST-2 & 2 & 60 & 12.7717 & 100 \\
 AG News & 1 & 60 & 37.6866 & 100 \\
 CommonsenseQA & 1 & 60 & 9.2415 & 100 \\
 SAMSum-dev & 1 & 60 & 124.5314 & 100 \\
@@ -480,8 +488,8 @@ SAMSum-dev & 60 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
 SAMSum-dev & 65 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
 SAMSum-dev & 75 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
 SAMSum-dev & 90 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
-SST-2 & 60 & 0.9684 & 0.0738 & 0.9367 & 1.1900 & 0.8100 \\
+SST-2 & 60 & 0.9654 & 0.0780 & 0.9307 & 1.2000 & 0.8000 \\
 \bottomrule
 \end{tabular}
 }\caption{Prior confidence and support}\end{table*}
-Round 32 PARTIAL; The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.; Round 33 COMPLETED; Round 34 PENDING. AG News (60\%) across 1 available block(s), uniform MAP changed fidelity by +29.1890 pp and downstream utility by +15.2515 points versus noisy argmax. Optimized VOI changed fidelity by +0.1210 pp versus prior and +0.0045 pp versus Top-3. CommonsenseQA (60\%) across 1 available block(s), uniform MAP changed fidelity by +3.9865 pp and downstream utility by -2.9085 points versus noisy argmax. Optimized VOI changed fidelity by +0.0110 pp versus prior and +0.0065 pp versus Top-3. SAMSum-dev (55\%) across 1 available block(s), uniform MAP changed fidelity by +22.9780 pp and downstream utility by +0.0801 points versus noisy argmax. Optimized VOI changed fidelity by +0.0345 pp versus prior and +0.0195 pp versus Top-3. SAMSum-dev (60\%) across 1 available block(s), uniform MAP changed fidelity by +22.5080 pp and downstream utility by +0.0900 points versus noisy argmax. Optimized VOI changed fidelity by +0.0780 pp versus prior and +0.0235 pp versus Top-3. SAMSum-dev (65\%) across 1 available block(s), uniform MAP changed fidelity by +21.9660 pp and downstream utility by +0.0980 points versus noisy argmax. Optimized VOI changed fidelity by +0.0870 pp versus prior and -0.0180 pp versus Top-3. SAMSum-dev (75\%) across 1 available block(s), uniform MAP changed fidelity by +20.8895 pp and downstream utility by +0.1149 points versus noisy argmax. Optimized VOI changed fidelity by +0.2030 pp versus prior and -0.0020 pp versus Top-3. SAMSum-dev (90\%) across 1 available block(s), uniform MAP changed fidelity by +19.1085 pp and downstream utility by +0.1245 points versus noisy argmax. Optimized VOI changed fidelity by +0.5030 pp versus prior and +0.1140 pp versus Top-3. SST-2 (60\%) across 1 available block(s), uniform MAP changed fidelity by +5.9495 pp and downstream utility by +4.7805 points versus noisy argmax. Optimized VOI changed fidelity by +0.0595 pp versus prior and +0.0035 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.
+Round 32 PARTIAL; The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.; Round 33 COMPLETED; Round 34 PENDING. AG News (60\%) across 1 available block(s), uniform MAP changed fidelity by +29.1890 pp and downstream utility by +15.2515 points versus noisy argmax. Optimized VOI changed fidelity by +0.1210 pp versus prior and +0.0045 pp versus Top-3. CommonsenseQA (60\%) across 1 available block(s), uniform MAP changed fidelity by +3.9865 pp and downstream utility by -2.9085 points versus noisy argmax. Optimized VOI changed fidelity by +0.0110 pp versus prior and +0.0065 pp versus Top-3. SAMSum-dev (55\%) across 1 available block(s), uniform MAP changed fidelity by +22.9780 pp and downstream utility by +0.0801 points versus noisy argmax. Optimized VOI changed fidelity by +0.0345 pp versus prior and +0.0195 pp versus Top-3. SAMSum-dev (60\%) across 1 available block(s), uniform MAP changed fidelity by +22.5080 pp and downstream utility by +0.0900 points versus noisy argmax. Optimized VOI changed fidelity by +0.0780 pp versus prior and +0.0235 pp versus Top-3. SAMSum-dev (65\%) across 1 available block(s), uniform MAP changed fidelity by +21.9660 pp and downstream utility by +0.0980 points versus noisy argmax. Optimized VOI changed fidelity by +0.0870 pp versus prior and -0.0180 pp versus Top-3. SAMSum-dev (75\%) across 1 available block(s), uniform MAP changed fidelity by +20.8895 pp and downstream utility by +0.1149 points versus noisy argmax. Optimized VOI changed fidelity by +0.2030 pp versus prior and -0.0020 pp versus Top-3. SAMSum-dev (90\%) across 1 available block(s), uniform MAP changed fidelity by +19.1085 pp and downstream utility by +0.1245 points versus noisy argmax. Optimized VOI changed fidelity by +0.5030 pp versus prior and +0.1140 pp versus Top-3. SST-2 (60\%) across 2 available block(s), uniform MAP changed fidelity by +6.2070 pp and downstream utility by +3.7835 points versus noisy argmax. Optimized VOI changed fidelity by +0.0767 pp versus prior and +0.0207 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.
