@@ -1,6 +1,6 @@
 # ACL投稿联合实验总结
 
-Round 32 PARTIAL，The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.，Round 33 COMPLETED，Round 34 PENDING。
+Round 32 COMPLETED，The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.，Round 33 COMPLETED，Round 34 PENDING。
 
 仅保护示范组参与状态。成员推断上界是理论平均上界，未测量攻击准确率。不同候选维度仅作描述性比较。
 
@@ -11,7 +11,7 @@ Uniform 相对 Original 的保真度变化 +28.3710 pp，效用变化 +19.1697 �
 
 ### BANKING77-10，上界 60%
 
-Uniform 相对 Original 的保真度变化 +6.5255 pp，效用变化 +3.1715 点。Prior 单独解释的保真度差值为 +6.5255 pp。Optimized 相对 Uniform、Prior 和 Top-3 分别为 +0.0335、+0.0335、+0.0215 pp，效用距非隐私基线 +0.7555 点。前三项预算占比 95.50%。
+Uniform 相对 Original 的保真度变化 +7.0375 pp，效用变化 +2.3940 点。Prior 单独解释的保真度差值为 +7.0375 pp。Optimized 相对 Uniform、Prior 和 Top-3 分别为 +0.0362、+0.0362、+0.0112 pp，效用距非隐私基线 +0.1535 点。前三项预算占比 96.00%。
 
 ### CommonsenseQA，上界 60%
 
@@ -93,6 +93,13 @@ Uniform 相对 Original 的保真度变化 +6.2070 pp，效用变化 +3.7835 点
 | BANKING77-10  |       1 |      60 | Optimized | Top3       |  0.02150 | -0.00250 |  0.04600 | -0.00300 |  0.06700 |  0.17038 |   1.00000 |
 | BANKING77-10  |       1 |      60 | Optimized | Weighted   |  0.03400 |  0.01199 |  0.05650 |  0.00000 |  0.10200 |  0.01400 |   1.00000 |
 | BANKING77-10  |       1 |      60 | Optimized | Nonprivate |  0.75550 |  0.69400 |  0.81650 | -0.53462 |  2.23256 |  0.00140 |   1.00000 |
+| BANKING77-10  |       2 |      60 | Uniform   | Original   |  7.54950 |  7.42199 |  7.67550 |  4.60145 | 10.70355 |  0.00140 |   0.00140 |
+| BANKING77-10  |       2 |      60 | Uniform   | Prior      |  0.00000 |  0.00000 |  0.00000 |  0.00000 |  0.00000 |  1.00000 |   1.00000 |
+| BANKING77-10  |       2 |      60 | Optimized | Uniform    |  0.03900 |  0.01200 |  0.06750 |  0.00000 |  0.10700 |  0.02900 |   0.58074 |
+| BANKING77-10  |       2 |      60 | Optimized | Prior      |  0.03900 |  0.01200 |  0.06750 |  0.00000 |  0.10700 |  0.02900 |   0.58074 |
+| BANKING77-10  |       2 |      60 | Optimized | Top3       |  0.00100 | -0.02100 |  0.02300 | -0.03350 |  0.04450 |  1.00000 |   1.00000 |
+| BANKING77-10  |       2 |      60 | Optimized | Weighted   |  0.03800 |  0.01099 |  0.06650 |  0.00000 |  0.10350 |  0.02900 |   0.58074 |
+| BANKING77-10  |       2 |      60 | Optimized | Nonprivate | -0.44850 | -0.52700 | -0.36600 | -2.26354 |  1.33952 |  0.00140 |   1.00000 |
 | SAMSum-dev    |       1 |      60 | Uniform   | Original   | 22.50800 | 22.30600 | 22.70201 | 18.51844 | 26.65877 |  0.00140 |   0.00140 |
 | SAMSum-dev    |       1 |      60 | Uniform   | Prior      | -0.00450 | -0.01900 |  0.01000 | -0.01200 |  0.00000 |  0.55834 |   0.53395 |
 | SAMSum-dev    |       1 |      60 | Optimized | Uniform    |  0.08250 |  0.04300 |  0.12300 |  0.00000 |  0.20700 |  0.00300 |   0.50875 |

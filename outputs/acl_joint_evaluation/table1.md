@@ -11,17 +11,17 @@
 | AG News       | Uniform    |   67.6870 |    67.7683 |
 | AG News       | Weighted   |   67.6700 |    67.7302 |
 | AG News       | Zero       |   44.0000 |    38.8257 |
-| BANKING77-10  | Entropy    |   89.0235 |    88.3842 |
-| BANKING77-10  | Inverse    |   89.0750 |    88.4266 |
-| BANKING77-10  | Nonprivate |   88.5040 |    87.6233 |
-| BANKING77-10  | Optimized  |   89.2595 |    88.5783 |
-| BANKING77-10  | Original   |   85.8285 |    84.7109 |
-| BANKING77-10  | Prior      |   89.0000 |    88.3649 |
-| BANKING77-10  | Public     |   82.0000 |    80.4390 |
-| BANKING77-10  | Top3       |   89.1335 |    88.4721 |
-| BANKING77-10  | Uniform    |   89.0000 |    88.3649 |
-| BANKING77-10  | Weighted   |   89.0085 |    88.3719 |
-| BANKING77-10  | Zero       |   84.0000 |    85.4486 |
+| BANKING77-10  | Entropy    |   87.0187 |    86.0114 |
+| BANKING77-10  | Inverse    |   87.0252 |    86.0113 |
+| BANKING77-10  | Nonprivate |   86.8640 |    85.7655 |
+| BANKING77-10  | Optimized  |   87.0175 |    85.9774 |
+| BANKING77-10  | Original   |   84.6060 |    83.5851 |
+| BANKING77-10  | Prior      |   87.0000 |    85.9935 |
+| BANKING77-10  | Public     |   83.5000 |    81.8088 |
+| BANKING77-10  | Top3       |   87.0375 |    86.0234 |
+| BANKING77-10  | Uniform    |   87.0000 |    85.9935 |
+| BANKING77-10  | Weighted   |   87.0042 |    85.9970 |
+| BANKING77-10  | Zero       |   83.5000 |    83.5113 |
 | CommonsenseQA | Entropy    |   73.2827 |   nan      |
 | CommonsenseQA | Inverse    |   73.2715 |   nan      |
 | CommonsenseQA | Nonprivate |   73.7285 |   nan      |
