@@ -44,6 +44,26 @@ CommonsenseQA & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 CommonsenseQA & 60 & Uniform & 0.0023 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 CommonsenseQA & 60 & Weighted & 0.0201 & 6.0000 & 0.5455 & 0.6364 & 0.7273 \\
 CommonsenseQA & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Centroid & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Entropy & 0.0201 & 67.0000 & 0.0418 & 0.1174 & 0.1881 \\
+SAMSum & 60 & Inverse & 0.0201 & 67.0000 & 0.0931 & 0.2266 & 0.3326 \\
+SAMSum & 60 & Mean & 0.0201 & -- & -- & -- & -- \\
+SAMSum & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Optimized & 0.0197 & 3.0000 & 0.4300 & 0.9800 & 0.9800 \\
+SAMSum & 60 & Original & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum & 60 & Uniform & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum & 60 & Weighted & 0.0201 & 2.0000 & 0.9342 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Active & 0.0050 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
 SAMSum-dev & 55 & Entropy & 0.0050 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 55 & Inverse & 0.0050 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
@@ -55,14 +75,6 @@ SAMSum-dev & 55 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 55 & Random3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 55 & Top1 & 0.0050 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 55 & Top10 & 0.0050 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 55 & Top3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Top5 & 0.0050 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
@@ -73,6 +85,14 @@ SAMSum-dev & 60 & Entropy & 0.0201 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 60 & Inverse & 0.0201 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 60 & Matched & 0.0125 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 60 & Optimized & 0.0198 & 3.0000 & 0.4850 & 0.9850 & 0.9850 \\
 SAMSum-dev & 60 & Original & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
@@ -85,14 +105,6 @@ SAMSum-dev & 60 & Top5 & 0.0201 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 60 & Uniform & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Weighted & 0.0201 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
 SAMSum-dev & 65 & Active & 0.0457 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 65 & Entropy & 0.0457 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 65 & Inverse & 0.0457 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 65 & Matched & 0.0283 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
@@ -103,6 +115,14 @@ SAMSum-dev & 65 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 65 & Random3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 65 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 65 & Top1 & 0.0457 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 65 & Top10 & 0.0457 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 65 & Top3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 65 & Top5 & 0.0457 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
@@ -115,14 +135,6 @@ SAMSum-dev & 75 & Matched & 0.0811 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 75 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 75 & Optimized & 0.1308 & 5.0000 & 0.5350 & 0.7950 & 1.0000 \\
 SAMSum-dev & 75 & Original & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 75 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 75 & Random3 & 0.1308 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 75 & Semantic & 0.0000 & -- & -- & -- & -- \\
@@ -133,6 +145,14 @@ SAMSum-dev & 75 & Top5 & 0.1308 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 75 & Uniform & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 75 & Weighted & 0.1308 & 3.0000 & 0.6034 & 1.0000 & 1.0000 \\
 SAMSum-dev & 90 & Active & 0.3681 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 90 & Entropy & 0.3681 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 90 & Inverse & 0.3681 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 90 & Matched & 0.2282 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
@@ -145,14 +165,6 @@ SAMSum-dev & 90 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 90 & Top1 & 0.3681 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
 SAMSum-dev & 90 & Top10 & 0.3681 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 90 & Top3 & 0.3681 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 90 & Top5 & 0.3681 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 90 & Uniform & 0.2282 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 90 & Weighted & 0.3681 & 5.0000 & 0.3776 & 0.8803 & 1.0000 \\
@@ -163,6 +175,14 @@ SST-2 & 60 & Optimized & 0.0176 & 1.0000 & 0.8725 & 0.8725 & 0.8725 \\
 SST-2 & 60 & Original & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
 SST-2 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SST-2 & 60 & Uniform & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Weighted & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\

@@ -107,6 +107,26 @@ CommonsenseQA & 60 & Top3 & 98.3528 & 0.0164 \\
 CommonsenseQA & 60 & Uniform & 98.3325 & 0.0162 \\
 CommonsenseQA & 60 & Weighted & 98.3618 & 0.0163 \\
 CommonsenseQA & 60 & Zero & 87.2290 & 0.0166 \\
+SAMSum & 60 & Centroid & 6.9705 & 0.0304 \\
+SAMSum & 60 & Entropy & 87.1690 & 0.0690 \\
+SAMSum & 60 & Inverse & 87.1580 & 0.0684 \\
+SAMSum & 60 & Mean & 1.6940 & 0.0281 \\
+SAMSum & 60 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum & 60 & Optimized & 87.2075 & 0.0685 \\
+SAMSum & 60 & Original & 62.3610 & 0.0874 \\
+SAMSum & 60 & Prior & 87.1285 & 0.0693 \\
+SAMSum & 60 & Semantic & 87.1285 & 0.0693 \\
+SAMSum & 60 & Top3 & 87.1930 & 0.0684 \\
+SAMSum & 60 & Uniform & 87.1480 & 0.0689 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SAMSum & 60 & Weighted & 87.2405 & 0.0692 \\
 SAMSum-dev & 55 & Active & 87.0165 & 0.0576 \\
 SAMSum-dev & 55 & Entropy & 87.0150 & 0.0574 \\
 SAMSum-dev & 55 & Inverse & 87.0340 & 0.0575 \\
@@ -118,14 +138,6 @@ SAMSum-dev & 55 & Prior & 87.0215 & 0.0576 \\
 SAMSum-dev & 55 & Random3 & 87.0205 & 0.0575 \\
 SAMSum-dev & 55 & Semantic & 87.0085 & 0.0578 \\
 SAMSum-dev & 55 & Top1 & 87.0555 & 0.0578 \\
-\bottomrule
-\end{tabular}
-}\caption{Decision fidelity (percent)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrr}
-\toprule
-task & bound & method & fidelity & mcse \\
-\midrule
 SAMSum-dev & 55 & Top10 & 87.0280 & 0.0577 \\
 SAMSum-dev & 55 & Top3 & 87.0365 & 0.0583 \\
 SAMSum-dev & 55 & Top5 & 87.0320 & 0.0578 \\
@@ -136,6 +148,14 @@ SAMSum-dev & 60 & Entropy & 87.0280 & 0.0575 \\
 SAMSum-dev & 60 & Inverse & 87.0155 & 0.0575 \\
 SAMSum-dev & 60 & Matched & 87.0150 & 0.0574 \\
 SAMSum-dev & 60 & Nonprivate & 100.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
 SAMSum-dev & 60 & Optimized & 87.0995 & 0.0583 \\
 SAMSum-dev & 60 & Original & 64.5090 & 0.0829 \\
 SAMSum-dev & 60 & Prior & 87.0215 & 0.0576 \\
@@ -148,14 +168,6 @@ SAMSum-dev & 60 & Top5 & 87.0785 & 0.0577 \\
 SAMSum-dev & 60 & Uniform & 87.0170 & 0.0575 \\
 SAMSum-dev & 60 & Weighted & 87.0140 & 0.0576 \\
 SAMSum-dev & 65 & Active & 87.0110 & 0.0575 \\
-\bottomrule
-\end{tabular}
-}\caption{Decision fidelity (percent)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrr}
-\toprule
-task & bound & method & fidelity & mcse \\
-\midrule
 SAMSum-dev & 65 & Entropy & 87.0240 & 0.0578 \\
 SAMSum-dev & 65 & Inverse & 87.0400 & 0.0577 \\
 SAMSum-dev & 65 & Matched & 87.0075 & 0.0575 \\
@@ -166,6 +178,14 @@ SAMSum-dev & 65 & Prior & 87.0215 & 0.0576 \\
 SAMSum-dev & 65 & Random3 & 87.0145 & 0.0580 \\
 SAMSum-dev & 65 & Semantic & 87.0085 & 0.0578 \\
 SAMSum-dev & 65 & Top1 & 87.1455 & 0.0584 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
 SAMSum-dev & 65 & Top10 & 87.0575 & 0.0590 \\
 SAMSum-dev & 65 & Top3 & 87.1265 & 0.0580 \\
 SAMSum-dev & 65 & Top5 & 87.0955 & 0.0586 \\
@@ -178,14 +198,6 @@ SAMSum-dev & 75 & Matched & 87.0250 & 0.0571 \\
 SAMSum-dev & 75 & Nonprivate & 100.0000 & 0.0000 \\
 SAMSum-dev & 75 & Optimized & 87.2245 & 0.0591 \\
 SAMSum-dev & 75 & Original & 66.1355 & 0.0844 \\
-\bottomrule
-\end{tabular}
-}\caption{Decision fidelity (percent)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrr}
-\toprule
-task & bound & method & fidelity & mcse \\
-\midrule
 SAMSum-dev & 75 & Prior & 87.0215 & 0.0576 \\
 SAMSum-dev & 75 & Random3 & 87.0590 & 0.0584 \\
 SAMSum-dev & 75 & Semantic & 87.0085 & 0.0578 \\
@@ -196,6 +208,14 @@ SAMSum-dev & 75 & Top5 & 87.2015 & 0.0590 \\
 SAMSum-dev & 75 & Uniform & 87.0250 & 0.0571 \\
 SAMSum-dev & 75 & Weighted & 87.2400 & 0.0584 \\
 SAMSum-dev & 90 & Active & 87.0925 & 0.0582 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
 SAMSum-dev & 90 & Entropy & 87.1260 & 0.0595 \\
 SAMSum-dev & 90 & Inverse & 87.1915 & 0.0594 \\
 SAMSum-dev & 90 & Matched & 87.0650 & 0.0579 \\
@@ -208,14 +228,6 @@ SAMSum-dev & 90 & Semantic & 87.0085 & 0.0578 \\
 SAMSum-dev & 90 & Top1 & 87.4440 & 0.0596 \\
 SAMSum-dev & 90 & Top10 & 87.4705 & 0.0621 \\
 SAMSum-dev & 90 & Top3 & 87.4105 & 0.0588 \\
-\bottomrule
-\end{tabular}
-}\caption{Decision fidelity (percent)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrr}
-\toprule
-task & bound & method & fidelity & mcse \\
-\midrule
 SAMSum-dev & 90 & Top5 & 87.3765 & 0.0598 \\
 SAMSum-dev & 90 & Uniform & 87.0705 & 0.0575 \\
 SAMSum-dev & 90 & Weighted & 87.4855 & 0.0606 \\
@@ -226,6 +238,14 @@ SST-2 & 60 & Optimized & 96.5605 & 0.0322 \\
 SST-2 & 60 & Original & 90.2998 & 0.0355 \\
 SST-2 & 60 & Prior & 96.4838 & 0.0328 \\
 SST-2 & 60 & Public & 90.3473 & 0.0524 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
 SST-2 & 60 & Top3 & 96.5397 & 0.0322 \\
 SST-2 & 60 & Uniform & 96.5067 & 0.0322 \\
 SST-2 & 60 & Weighted & 96.5645 & 0.0322 \\
@@ -361,6 +381,13 @@ task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm
 SAMSum-dev & 1 & 90 & Optimized & Top3 & 0.1140 & 0.0480 & 0.1790 & -0.1865 & 0.4175 & 0.0024 & 1.0000 \\
 SAMSum-dev & 1 & 90 & Optimized & Weighted & 0.0390 & -0.0200 & 0.0985 & -0.2575 & 0.3095 & 0.1936 & 1.0000 \\
 SAMSum-dev & 1 & 90 & Optimized & Nonprivate & 0.0247 & 0.0169 & 0.0322 & -0.1219 & 0.1848 & 0.0014 & 1.0000 \\
+SAMSum & 1 & 60 & Uniform & Original & 24.7870 & 24.5675 & 25.0010 & 20.5615 & 28.9430 & 0.0014 & 0.0014 \\
+SAMSum & 1 & 60 & Uniform & Prior & 0.0195 & -0.0075 & 0.0470 & -0.0050 & 0.0570 & 0.4914 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Uniform & 0.0595 & 0.0125 & 0.1050 & -0.0020 & 0.1620 & 0.0480 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Prior & 0.0790 & 0.0310 & 0.1255 & -0.0070 & 0.2190 & 0.0060 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Top3 & 0.0145 & -0.0350 & 0.0630 & -0.0275 & 0.0710 & 0.5835 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Weighted & -0.0330 & -0.0800 & 0.0135 & -0.0925 & 0.0000 & 0.4914 & 0.5591 \\
+SAMSum & 1 & 60 & Optimized & Nonprivate & 0.0147 & 0.0075 & 0.0219 & -0.1458 & 0.1800 & 0.0014 & 1.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -410,6 +437,26 @@ CommonsenseQA & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 CommonsenseQA & 60 & Uniform & 0.0023 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 CommonsenseQA & 60 & Weighted & 0.0201 & 6.0000 & 0.5455 & 0.6364 & 0.7273 \\
 CommonsenseQA & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Centroid & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Entropy & 0.0201 & 67.0000 & 0.0418 & 0.1174 & 0.1881 \\
+SAMSum & 60 & Inverse & 0.0201 & 67.0000 & 0.0931 & 0.2266 & 0.3326 \\
+SAMSum & 60 & Mean & 0.0201 & -- & -- & -- & -- \\
+SAMSum & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Optimized & 0.0197 & 3.0000 & 0.4300 & 0.9800 & 0.9800 \\
+SAMSum & 60 & Original & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum & 60 & Uniform & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum & 60 & Weighted & 0.0201 & 2.0000 & 0.9342 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Active & 0.0050 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
 SAMSum-dev & 55 & Entropy & 0.0050 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 55 & Inverse & 0.0050 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
@@ -421,14 +468,6 @@ SAMSum-dev & 55 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 55 & Random3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 55 & Top1 & 0.0050 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 55 & Top10 & 0.0050 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 55 & Top3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 55 & Top5 & 0.0050 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
@@ -439,6 +478,14 @@ SAMSum-dev & 60 & Entropy & 0.0201 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 60 & Inverse & 0.0201 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 60 & Matched & 0.0125 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 60 & Optimized & 0.0198 & 3.0000 & 0.4850 & 0.9850 & 0.9850 \\
 SAMSum-dev & 60 & Original & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
@@ -451,14 +498,6 @@ SAMSum-dev & 60 & Top5 & 0.0201 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 60 & Uniform & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 60 & Weighted & 0.0201 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
 SAMSum-dev & 65 & Active & 0.0457 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 65 & Entropy & 0.0457 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 65 & Inverse & 0.0457 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 65 & Matched & 0.0283 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
@@ -469,6 +508,14 @@ SAMSum-dev & 65 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 65 & Random3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 65 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 65 & Top1 & 0.0457 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 65 & Top10 & 0.0457 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 65 & Top3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 65 & Top5 & 0.0457 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
@@ -481,14 +528,6 @@ SAMSum-dev & 75 & Matched & 0.0811 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 75 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 75 & Optimized & 0.1308 & 5.0000 & 0.5350 & 0.7950 & 1.0000 \\
 SAMSum-dev & 75 & Original & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 75 & Prior & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 75 & Random3 & 0.1308 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SAMSum-dev & 75 & Semantic & 0.0000 & -- & -- & -- & -- \\
@@ -499,6 +538,14 @@ SAMSum-dev & 75 & Top5 & 0.1308 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 75 & Uniform & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 75 & Weighted & 0.1308 & 3.0000 & 0.6034 & 1.0000 & 1.0000 \\
 SAMSum-dev & 90 & Active & 0.3681 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SAMSum-dev & 90 & Entropy & 0.3681 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
 SAMSum-dev & 90 & Inverse & 0.3681 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
 SAMSum-dev & 90 & Matched & 0.2282 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
@@ -511,14 +558,6 @@ SAMSum-dev & 90 & Semantic & 0.0000 & -- & -- & -- & -- \\
 SAMSum-dev & 90 & Top1 & 0.3681 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
 SAMSum-dev & 90 & Top10 & 0.3681 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
 SAMSum-dev & 90 & Top3 & 0.3681 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
-\bottomrule
-\end{tabular}
-}\caption{Allocation and charged information (nats)}\end{table*}
-\begin{table*}\centering\small\resizebox{\textwidth}{!}{
-\begin{tabular}{lrlrrrrr}
-\toprule
-task & bound & method & charged & positive & top1 & top3 & top5 \\
-\midrule
 SAMSum-dev & 90 & Top5 & 0.3681 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
 SAMSum-dev & 90 & Uniform & 0.2282 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SAMSum-dev & 90 & Weighted & 0.3681 & 5.0000 & 0.3776 & 0.8803 & 1.0000 \\
@@ -529,6 +568,14 @@ SST-2 & 60 & Optimized & 0.0176 & 1.0000 & 0.8725 & 0.8725 & 0.8725 \\
 SST-2 & 60 & Original & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
 SST-2 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 SST-2 & 60 & Uniform & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 SST-2 & 60 & Weighted & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
@@ -536,6 +583,31 @@ SST-2 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
 \bottomrule
 \end{tabular}
 }\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & fidelity \\
+\midrule
+Round31 & Original & 29.6076 & 64.4860 \\
+Round31 & Prior & 29.6881 & 87.0215 \\
+Round31 & Uniform & 29.6993 & 87.0130 \\
+Round31 & Weighted & 29.7340 & 87.1005 \\
+Round31 & Optimized & 29.7451 & 87.1000 \\
+Round34 & Centroid & 28.0188 & 6.9705 \\
+Round34 & Entropy & 30.2763 & 87.1690 \\
+Round34 & Inverse & 30.2731 & 87.1580 \\
+Round34 & Mean & 27.7257 & 1.6940 \\
+Round34 & Nonprivate & 30.2536 & 100.0000 \\
+Round34 & Optimized & 30.2684 & 87.2075 \\
+Round34 & Original & 30.0910 & 62.3610 \\
+Round34 & Prior & 30.2573 & 87.1285 \\
+Round34 & Semantic & 30.2573 & 87.1285 \\
+Round34 & Top3 & 30.2874 & 87.1930 \\
+Round34 & Uniform & 30.2742 & 87.1480 \\
+Round34 & Weighted & 30.2813 & 87.2405 \\
+\bottomrule
+\end{tabular}
+}\caption{Independent SAMSum and historical reference}\end{table*}
 \begin{table*}\centering\small\resizebox{\textwidth}{!}{
 \begin{tabular}{lrrrr}
 \toprule
@@ -554,6 +626,7 @@ SAMSum-dev & 1 & 55 & 136.2194 & 100 \\
 SAMSum-dev & 1 & 65 & 115.7846 & 100 \\
 SAMSum-dev & 1 & 75 & 116.8182 & 100 \\
 SAMSum-dev & 1 & 90 & 117.9547 & 100 \\
+SAMSum & 1 & 60 & 199.7586 & 100 \\
 \bottomrule
 \end{tabular}
 }\caption{CPU evaluation time (seconds)}\end{table*}
@@ -565,6 +638,7 @@ task & bound & confidence & entropy & margin & support & unanimous \\
 AG News & 60 & 0.8173 & 0.4392 & 0.6711 & 2.4300 & 0.2000 \\
 BANKING77-10 & 60 & 0.9614 & 0.0886 & 0.9273 & 1.2950 & 0.7950 \\
 CommonsenseQA & 60 & 0.9831 & 0.0393 & 0.9662 & 1.1150 & 0.8850 \\
+SAMSum & 60 & 0.8709 & 0.3078 & 0.7660 & 2.1700 & 0.3300 \\
 SAMSum-dev & 55 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
 SAMSum-dev & 60 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
 SAMSum-dev & 65 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
@@ -574,4 +648,4 @@ SST-2 & 60 & 0.9654 & 0.0780 & 0.9307 & 1.2000 & 0.8000 \\
 \bottomrule
 \end{tabular}
 }\caption{Prior confidence and support}\end{table*}
-Round 32 COMPLETED; The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.; Round 33 COMPLETED; Round 34 PENDING. AG News (60\%) across 2 available block(s), uniform MAP changed fidelity by +28.3710 pp and downstream utility by +19.1697 points versus noisy argmax. Optimized VOI changed fidelity by +0.1217 pp versus prior and +0.0072 pp versus Top-3. BANKING77-10 (60\%) across 2 available block(s), uniform MAP changed fidelity by +7.0375 pp and downstream utility by +2.3940 points versus noisy argmax. Optimized VOI changed fidelity by +0.0362 pp versus prior and +0.0112 pp versus Top-3. CommonsenseQA (60\%) across 2 available block(s), uniform MAP changed fidelity by +3.9173 pp and downstream utility by -1.7095 points versus noisy argmax. Optimized VOI changed fidelity by +0.0558 pp versus prior and +0.0215 pp versus Top-3. SAMSum-dev (55\%) across 1 available block(s), uniform MAP changed fidelity by +22.9780 pp and downstream utility by +0.0801 points versus noisy argmax. Optimized VOI changed fidelity by +0.0345 pp versus prior and +0.0195 pp versus Top-3. SAMSum-dev (60\%) across 1 available block(s), uniform MAP changed fidelity by +22.5080 pp and downstream utility by +0.0900 points versus noisy argmax. Optimized VOI changed fidelity by +0.0780 pp versus prior and +0.0235 pp versus Top-3. SAMSum-dev (65\%) across 1 available block(s), uniform MAP changed fidelity by +21.9660 pp and downstream utility by +0.0980 points versus noisy argmax. Optimized VOI changed fidelity by +0.0870 pp versus prior and -0.0180 pp versus Top-3. SAMSum-dev (75\%) across 1 available block(s), uniform MAP changed fidelity by +20.8895 pp and downstream utility by +0.1149 points versus noisy argmax. Optimized VOI changed fidelity by +0.2030 pp versus prior and -0.0020 pp versus Top-3. SAMSum-dev (90\%) across 1 available block(s), uniform MAP changed fidelity by +19.1085 pp and downstream utility by +0.1245 points versus noisy argmax. Optimized VOI changed fidelity by +0.5030 pp versus prior and +0.1140 pp versus Top-3. SST-2 (60\%) across 2 available block(s), uniform MAP changed fidelity by +6.2070 pp and downstream utility by +3.7835 points versus noisy argmax. Optimized VOI changed fidelity by +0.0767 pp versus prior and +0.0207 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.
+Round 32 COMPLETED; The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.; Round 33 COMPLETED; Round 34 COMPLETED. AG News (60\%) across 2 available block(s), uniform MAP changed fidelity by +28.3710 pp and downstream utility by +19.1697 points versus noisy argmax. Optimized VOI changed fidelity by +0.1217 pp versus prior and +0.0072 pp versus Top-3. BANKING77-10 (60\%) across 2 available block(s), uniform MAP changed fidelity by +7.0375 pp and downstream utility by +2.3940 points versus noisy argmax. Optimized VOI changed fidelity by +0.0362 pp versus prior and +0.0112 pp versus Top-3. CommonsenseQA (60\%) across 2 available block(s), uniform MAP changed fidelity by +3.9173 pp and downstream utility by -1.7095 points versus noisy argmax. Optimized VOI changed fidelity by +0.0558 pp versus prior and +0.0215 pp versus Top-3. SAMSum (60\%) across 1 available block(s), uniform MAP changed fidelity by +24.7870 pp and downstream utility by +0.1832 points versus noisy argmax. Optimized VOI changed fidelity by +0.0790 pp versus prior and +0.0145 pp versus Top-3. SAMSum-dev (55\%) across 1 available block(s), uniform MAP changed fidelity by +22.9780 pp and downstream utility by +0.0801 points versus noisy argmax. Optimized VOI changed fidelity by +0.0345 pp versus prior and +0.0195 pp versus Top-3. SAMSum-dev (60\%) across 1 available block(s), uniform MAP changed fidelity by +22.5080 pp and downstream utility by +0.0900 points versus noisy argmax. Optimized VOI changed fidelity by +0.0780 pp versus prior and +0.0235 pp versus Top-3. SAMSum-dev (65\%) across 1 available block(s), uniform MAP changed fidelity by +21.9660 pp and downstream utility by +0.0980 points versus noisy argmax. Optimized VOI changed fidelity by +0.0870 pp versus prior and -0.0180 pp versus Top-3. SAMSum-dev (75\%) across 1 available block(s), uniform MAP changed fidelity by +20.8895 pp and downstream utility by +0.1149 points versus noisy argmax. Optimized VOI changed fidelity by +0.2030 pp versus prior and -0.0020 pp versus Top-3. SAMSum-dev (90\%) across 1 available block(s), uniform MAP changed fidelity by +19.1085 pp and downstream utility by +0.1245 points versus noisy argmax. Optimized VOI changed fidelity by +0.5030 pp versus prior and +0.1140 pp versus Top-3. SST-2 (60\%) across 2 available block(s), uniform MAP changed fidelity by +6.2070 pp and downstream utility by +3.7835 points versus noisy argmax. Optimized VOI changed fidelity by +0.0767 pp versus prior and +0.0207 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.

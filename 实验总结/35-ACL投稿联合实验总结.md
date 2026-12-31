@@ -1,6 +1,6 @@
 # ACL投稿联合实验总结
 
-Round 32 COMPLETED，The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.，Round 33 COMPLETED，Round 34 PENDING。
+Round 32 COMPLETED，The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.，Round 33 COMPLETED，Round 34 COMPLETED。
 
 仅保护示范组参与状态。成员推断上界是理论平均上界，未测量攻击准确率。不同候选维度仅作描述性比较。
 
@@ -16,6 +16,10 @@ Uniform 相对 Original 的保真度变化 +7.0375 pp，效用变化 +2.3940 点
 ### CommonsenseQA，上界 60%
 
 Uniform 相对 Original 的保真度变化 +3.9173 pp，效用变化 -1.7095 点。Prior 单独解释的保真度差值为 +3.9032 pp。Optimized 相对 Uniform、Prior 和 Top-3 分别为 +0.0417、+0.0558、+0.0215 pp，效用距非隐私基线 -0.4167 点。前三项预算占比 99.25%。
+
+### SAMSum，上界 60%
+
+Uniform 相对 Original 的保真度变化 +24.7870 pp，效用变化 +0.1832 点。Prior 单独解释的保真度差值为 +24.7675 pp。Optimized 相对 Uniform、Prior 和 Top-3 分别为 +0.0595、+0.0790、+0.0145 pp，效用距非隐私基线 +0.0147 点。前三项预算占比 98.00%。
 
 ### SAMSum-dev，上界 55%
 
@@ -135,6 +139,13 @@ Uniform 相对 Original 的保真度变化 +6.2070 pp，效用变化 +3.7835 点
 | SAMSum-dev    |       1 |      90 | Optimized | Top3       |  0.11400 |  0.04800 |  0.17900 | -0.18651 |  0.41750 |  0.00240 |   1.00000 |
 | SAMSum-dev    |       1 |      90 | Optimized | Weighted   |  0.03900 | -0.02001 |  0.09850 | -0.25750 |  0.30951 |  0.19358 |   1.00000 |
 | SAMSum-dev    |       1 |      90 | Optimized | Nonprivate |  0.02474 |  0.01693 |  0.03225 | -0.12192 |  0.18485 |  0.00140 |   1.00000 |
+| SAMSum        |       1 |      60 | Uniform   | Original   | 24.78700 | 24.56750 | 25.00101 | 20.56150 | 28.94304 |  0.00140 |   0.00140 |
+| SAMSum        |       1 |      60 | Uniform   | Prior      |  0.01950 | -0.00750 |  0.04700 | -0.00500 |  0.05700 |  0.49135 |   1.00000 |
+| SAMSum        |       1 |      60 | Optimized | Uniform    |  0.05950 |  0.01250 |  0.10500 | -0.00200 |  0.16200 |  0.04800 |   1.00000 |
+| SAMSum        |       1 |      60 | Optimized | Prior      |  0.07900 |  0.03100 |  0.12550 | -0.00700 |  0.21900 |  0.00600 |   1.00000 |
+| SAMSum        |       1 |      60 | Optimized | Top3       |  0.01450 | -0.03500 |  0.06300 | -0.02750 |  0.07100 |  0.58354 |   1.00000 |
+| SAMSum        |       1 |      60 | Optimized | Weighted   | -0.03300 | -0.08001 |  0.01350 | -0.09250 |  0.00000 |  0.49135 |   0.55914 |
+| SAMSum        |       1 |      60 | Optimized | Nonprivate |  0.01474 |  0.00751 |  0.02188 | -0.14582 |  0.17999 |  0.00140 |   1.00000 |
 
 ### 投稿建议
 

@@ -1,3 +1,11 @@
 {
-  "validated_blocks": []
+  "validated_blocks": [
+    {
+      "task": "SAMSum",
+      "block": 1,
+      "bound": 60,
+      "seconds": 199.7586350440979,
+      "queries": 100
+    }
+  ]
 }
