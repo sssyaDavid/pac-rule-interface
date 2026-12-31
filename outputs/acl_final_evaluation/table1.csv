@@ -1,0 +1,71 @@
+task,metric,a,b,effect,qlo,qhi,qp_holm
+AG News,Accuracy,Uniform,Original,19.16975,13.67422,24.57805,0.0014
+AG News,Accuracy,Uniform,Prior,0.187,-0.573,1.02751,1.0
+AG News,Accuracy,Uniform,Public,-1.813,-7.98834,4.36865,1.0
+AG News,Accuracy,Optimized,Original,19.13975,13.62757,24.54308,0.0014
+AG News,Accuracy,Optimized,Prior,0.157,-0.83102,1.22002,1.0
+AG News,Accuracy,Optimized,Top3,0.04825,-0.05176,0.16651,1.0
+AG News,Accuracy,Optimized,Nonprivate,4.45375,1.86298,7.11751,0.007
+AG News,Macro-F1,Uniform,Original,19.16815,13.83278,24.33384,0.0014
+AG News,Macro-F1,Uniform,Prior,0.13171,-0.58155,0.91982,1.0
+AG News,Macro-F1,Uniform,Public,-1.03419,-7.11304,5.09704,1.0
+AG News,Macro-F1,Optimized,Original,19.13673,13.78801,24.28466,0.0014
+AG News,Macro-F1,Optimized,Prior,0.1003,-0.84937,1.11295,1.0
+AG News,Macro-F1,Optimized,Top3,0.04627,-0.05285,0.16358,1.0
+AG News,Macro-F1,Optimized,Nonprivate,4.41606,1.84039,7.04783,0.007
+SST-2,Accuracy,Uniform,Original,3.7835,0.87911,6.79164,0.07839
+SST-2,Accuracy,Uniform,Prior,0.4975,0.0,1.25,1.0
+SST-2,Accuracy,Uniform,Public,-1.5025,-5.99,2.755,1.0
+SST-2,Accuracy,Optimized,Original,3.77125,0.85819,6.78603,0.07839
+SST-2,Accuracy,Optimized,Prior,0.48525,0.0,1.2165,1.0
+SST-2,Accuracy,Optimized,Top3,-0.05325,-0.1355,-0.00325,0.16198
+SST-2,Accuracy,Optimized,Nonprivate,0.255,-0.95025,1.42479,1.0
+SST-2,Macro-F1,Uniform,Original,3.78636,0.87004,6.83967,0.07979
+SST-2,Macro-F1,Uniform,Prior,0.50103,0.0,1.27568,1.0
+SST-2,Macro-F1,Uniform,Public,-1.4682,-5.88689,2.84967,1.0
+SST-2,Macro-F1,Optimized,Original,3.77404,0.86169,6.8305,0.07979
+SST-2,Macro-F1,Optimized,Prior,0.4887,0.0,1.24105,1.0
+SST-2,Macro-F1,Optimized,Top3,-0.05359,-0.13642,-0.00327,0.16198
+SST-2,Macro-F1,Optimized,Nonprivate,0.25096,-0.97572,1.43368,1.0
+CommonsenseQA,Accuracy,Uniform,Original,-1.7095,-3.6935,0.25276,0.63554
+CommonsenseQA,Accuracy,Uniform,Prior,-0.2465,-0.7395,0.0,1.0
+CommonsenseQA,Accuracy,Uniform,Public,-1.7465,-4.2465,0.507,0.87391
+CommonsenseQA,Accuracy,Optimized,Original,-1.65125,-3.61132,0.28451,0.63554
+CommonsenseQA,Accuracy,Optimized,Prior,-0.18825,-0.75825,0.1425,1.0
+CommonsenseQA,Accuracy,Optimized,Top3,-0.02125,-0.11075,0.058,1.0
+CommonsenseQA,Accuracy,Optimized,Nonprivate,-0.41675,-1.12553,0.23001,0.91431
+BANKING77-10,Accuracy,Uniform,Original,2.394,-0.32953,5.12951,0.50815
+BANKING77-10,Accuracy,Uniform,Prior,0.0,0.0,0.0,1.0
+BANKING77-10,Accuracy,Uniform,Public,3.5,-0.5,7.5,0.51895
+BANKING77-10,Accuracy,Optimized,Original,2.4115,-0.21086,5.09306,0.50815
+BANKING77-10,Accuracy,Optimized,Prior,0.0175,-0.38325,0.4125,1.0
+BANKING77-10,Accuracy,Optimized,Top3,-0.02,-0.17301,0.14725,1.0
+BANKING77-10,Accuracy,Optimized,Nonprivate,0.1535,-0.98426,1.30028,1.0
+BANKING77-10,Macro-F1,Uniform,Original,2.49564,-0.67134,5.62953,0.74333
+BANKING77-10,Macro-F1,Uniform,Prior,0.0,0.0,0.0,1.0
+BANKING77-10,Macro-F1,Uniform,Public,3.51375,-0.79316,7.9669,0.74333
+BANKING77-10,Macro-F1,Optimized,Original,2.50515,-0.5688,5.5544,0.74333
+BANKING77-10,Macro-F1,Optimized,Prior,0.00951,-0.34239,0.35858,1.0
+BANKING77-10,Macro-F1,Optimized,Top3,-0.02063,-0.17527,0.14588,1.0
+BANKING77-10,Macro-F1,Optimized,Nonprivate,0.22381,-1.14788,1.57498,1.0
+SAMSum,rouge1,Uniform,Original,0.25087,-0.28518,0.80121,1.0
+SAMSum,rouge1,Uniform,Prior,0.03177,-0.006,0.102,1.0
+SAMSum,rouge1,Uniform,Public centroid,1.86697,0.37413,3.35159,0.07559
+SAMSum,rouge1,Optimized,Original,0.26189,-0.27135,0.80987,1.0
+SAMSum,rouge1,Optimized,Prior,0.04278,-0.03085,0.17325,1.0
+SAMSum,rouge1,Optimized,Top3,-0.01406,-0.03605,0.00012,0.63234
+SAMSum,rouge1,Optimized,Nonprivate,0.10534,-0.07697,0.30308,1.0
+SAMSum,rouge2,Uniform,Original,0.37774,-0.12462,0.89315,0.76492
+SAMSum,rouge2,Uniform,Prior,0.0474,-0.00096,0.14307,1.0
+SAMSum,rouge2,Uniform,Public centroid,1.74265,0.38259,3.15972,0.08259
+SAMSum,rouge2,Optimized,Original,0.42886,-0.06378,0.93695,0.57954
+SAMSum,rouge2,Optimized,Prior,0.09852,-0.00336,0.28076,1.0
+SAMSum,rouge2,Optimized,Top3,0.01704,-0.00731,0.05945,1.0
+SAMSum,rouge2,Optimized,Nonprivate,0.01782,-0.19052,0.23613,1.0
+SAMSum,rougeL,Uniform,Original,0.18316,-0.27392,0.64458,1.0
+SAMSum,rougeL,Uniform,Prior,0.01688,-0.01667,0.068,1.0
+SAMSum,rougeL,Uniform,Public centroid,2.25542,0.88576,3.65349,0.0084
+SAMSum,rougeL,Optimized,Original,0.17732,-0.27576,0.63009,1.0
+SAMSum,rougeL,Optimized,Prior,0.01104,-0.06286,0.10756,1.0
+SAMSum,rougeL,Optimized,Top3,-0.01902,-0.04966,0.00052,1.0
+SAMSum,rougeL,Optimized,Nonprivate,0.01474,-0.1472,0.18395,1.0

@@ -1,0 +1,21 @@
+task,block,partition,a,b,metric,effect,mcse,seed_sd
+AG News,0,original,Uniform,Original,fidelity,24.452,0.16066503859680756,0.4725839872445957
+AG News,0,original,Uniform,Original,accuracy,21.321,0.08820640387660308,0.24851182064441085
+AG News,0,original,Uniform,Prior,fidelity,0.129,0.03621926859709972,0.07324189374941092
+AG News,0,original,Uniform,Prior,accuracy,0.0765,0.019824741743402263,0.0449513626044862
+AG News,0,original,Optimized,Top3,fidelity,-0.029,0.032926001287438326,0.08722456649362037
+AG News,0,original,Optimized,Top3,accuracy,0.207,0.02293116698316082,0.03461394227764297
+AG News,0,original,Optimized,Prior,fidelity,0.194,0.0428088577183458,0.10680882454179524
+AG News,0,original,Optimized,Prior,accuracy,0.053,0.025147797236595625,0.04098017813528877
+AG News,0,original,Optimized,Threshold,fidelity,0.0565,0.030184589275238736,0.0687749954561976
+AG News,0,original,Optimized,Threshold,accuracy,-0.1615,0.020794833193458703,0.02427704677262042
+AG News,1,original,Uniform,Original,fidelity,24.9425,0.1622783534763756,0.3527259913870834
+AG News,1,original,Uniform,Original,accuracy,20.118,0.09147525272405901,0.3621783055347189
+AG News,1,original,Uniform,Prior,fidelity,0.0465,0.02608656990799638,0.08144399916507047
+AG News,1,original,Uniform,Prior,accuracy,-1.0375,0.015335072781979686,0.028831406486677025
+AG News,1,original,Optimized,Top3,fidelity,-0.0235,0.03313642838996414,0.056141562144279525
+AG News,1,original,Optimized,Top3,accuracy,-0.137,0.0242880722830696,0.007582875444051542
+AG News,1,original,Optimized,Prior,fidelity,0.0985,0.029484462718029736,0.07590289849538026
+AG News,1,original,Optimized,Prior,accuracy,-1.2815,0.018105048229311426,0.01069462481810373
+AG News,1,original,Optimized,Threshold,fidelity,-0.0665,0.036513086390209046,0.09662427231291318
+AG News,1,original,Optimized,Threshold,accuracy,-0.0545,0.026231830463479523,0.0389470794797248
