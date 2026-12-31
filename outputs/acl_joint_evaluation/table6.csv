@@ -1,3 +1,4 @@
 task,block,bound,seconds,queries
 SST-2,1,60,11.577330589294434,100
 AG News,1,60,37.68659448623657,100
+CommonsenseQA,1,60,9.241527080535889,100

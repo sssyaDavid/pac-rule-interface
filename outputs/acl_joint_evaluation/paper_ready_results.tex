@@ -17,6 +17,25 @@ AG News & Top3 & 63.0560 & 62.9764 \\
 AG News & Uniform & 63.0740 & 63.0325 \\
 AG News & Weighted & 63.1005 & 63.0055 \\
 AG News & Zero & 40.0000 & 31.7033 \\
+CommonsenseQA & Entropy & 68.0000 & -- \\
+CommonsenseQA & Inverse & 68.0000 & -- \\
+CommonsenseQA & Nonprivate & 68.7620 & -- \\
+CommonsenseQA & Optimized & 68.0510 & -- \\
+CommonsenseQA & Original & 70.9085 & -- \\
+CommonsenseQA & Prior & 68.0000 & -- \\
+CommonsenseQA & Public & 72.0000 & -- \\
+CommonsenseQA & Top3 & 68.0050 & -- \\
+CommonsenseQA & Uniform & 68.0000 & -- \\
+CommonsenseQA & Weighted & 68.0000 & -- \\
+CommonsenseQA & Zero & 72.0000 & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Cross-task accuracy (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & macro\_f1 \\
+\midrule
 SST-2 & Entropy & 91.5145 & 91.4665 \\
 SST-2 & Inverse & 91.5055 & 91.4575 \\
 SST-2 & Nonprivate & 90.2095 & 90.1443 \\
@@ -47,6 +66,25 @@ AG News & 60 & Top3 & 81.8320 & 0.1692 \\
 AG News & 60 & Uniform & 81.7165 & 0.1675 \\
 AG News & 60 & Weighted & 81.8485 & 0.1678 \\
 AG News & 60 & Zero & 44.7140 & 0.2225 \\
+CommonsenseQA & 60 & Entropy & 98.6200 & 0.0206 \\
+CommonsenseQA & 60 & Inverse & 98.6200 & 0.0206 \\
+CommonsenseQA & 60 & Nonprivate & 100.0000 & 0.0000 \\
+CommonsenseQA & 60 & Optimized & 98.6310 & 0.0207 \\
+CommonsenseQA & 60 & Original & 94.6335 & 0.0369 \\
+CommonsenseQA & 60 & Prior & 98.6200 & 0.0206 \\
+CommonsenseQA & 60 & Public & 94.8720 & 0.0230 \\
+CommonsenseQA & 60 & Top3 & 98.6245 & 0.0206 \\
+CommonsenseQA & 60 & Uniform & 98.6200 & 0.0206 \\
+CommonsenseQA & 60 & Weighted & 98.6200 & 0.0206 \\
+CommonsenseQA & 60 & Zero & 83.1360 & 0.0224 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
 SST-2 & 60 & Entropy & 96.7780 & 0.0453 \\
 SST-2 & 60 & Inverse & 96.8040 & 0.0453 \\
 SST-2 & 60 & Nonprivate & 100.0000 & 0.0000 \\
@@ -80,6 +118,13 @@ AG News & 1 & 60 & Optimized & Prior & 0.1210 & 0.0525 & 0.1885 & 0.0120 & 0.291
 AG News & 1 & 60 & Optimized & Top3 & 0.0045 & -0.0410 & 0.0500 & -0.0550 & 0.0715 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Weighted & -0.0120 & -0.0565 & 0.0320 & -0.0445 & 0.0170 & 1.0000 & 1.0000 \\
 AG News & 1 & 60 & Optimized & Nonprivate & 3.6660 & 3.4750 & 3.8540 & 0.0150 & 7.3415 & 0.0014 & 0.2460 \\
+CommonsenseQA & 1 & 60 & Uniform & Original & 3.9865 & 3.9065 & 4.0705 & 1.8300 & 6.4615 & 0.0014 & 0.0014 \\
+CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
 \bottomrule
 \end{tabular}
 }\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
@@ -99,6 +144,25 @@ AG News & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
 AG News & 60 & Uniform & 0.0165 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
 AG News & 60 & Weighted & 0.0201 & 6.0000 & 0.2961 & 0.7925 & 0.9943 \\
 AG News & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Entropy & 0.0201 & 11.0000 & 0.1807 & 0.5128 & 0.7197 \\
+CommonsenseQA & 60 & Inverse & 0.0201 & 11.0000 & 0.1740 & 0.4494 & 0.6057 \\
+CommonsenseQA & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Optimized & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+CommonsenseQA & 60 & Original & 0.0022 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+CommonsenseQA & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+CommonsenseQA & 60 & Uniform & 0.0022 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+CommonsenseQA & 60 & Weighted & 0.0201 & 11.0000 & 0.0909 & 0.2727 & 0.4545 \\
+CommonsenseQA & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
 SST-2 & 60 & Entropy & 0.0201 & 19.0000 & 0.0940 & 0.2675 & 0.4176 \\
 SST-2 & 60 & Inverse & 0.0201 & 19.0000 & 0.4319 & 0.5499 & 0.6263 \\
 SST-2 & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
@@ -120,6 +184,7 @@ task & block & bound & seconds & queries \\
 \midrule
 SST-2 & 1 & 60 & 11.5773 & 100 \\
 AG News & 1 & 60 & 37.6866 & 100 \\
+CommonsenseQA & 1 & 60 & 9.2415 & 100 \\
 \bottomrule
 \end{tabular}
 }\caption{CPU evaluation time (seconds)}\end{table*}
@@ -129,8 +194,9 @@ AG News & 1 & 60 & 37.6866 & 100 \\
 task & bound & confidence & entropy & margin & support & unanimous \\
 \midrule
 AG News & 60 & 0.8189 & 0.4293 & 0.6696 & 2.4200 & 0.1800 \\
+CommonsenseQA & 60 & 0.9859 & 0.0356 & 0.9717 & 1.1100 & 0.8900 \\
 SST-2 & 60 & 0.9684 & 0.0738 & 0.9367 & 1.1900 & 0.8100 \\
 \bottomrule
 \end{tabular}
 }\caption{Prior confidence and support}\end{table*}
-Round 32 PARTIAL; Round 33 BLOCKED; Round 34 PENDING. AG News (60\%) across 1 available block(s), uniform MAP changed fidelity by +29.1890 pp and downstream utility by +15.2515 points versus noisy argmax. Optimized VOI changed fidelity by +0.1210 pp versus prior and +0.0045 pp versus Top-3. SST-2 (60\%) across 1 available block(s), uniform MAP changed fidelity by +5.9495 pp and downstream utility by +4.7805 points versus noisy argmax. Optimized VOI changed fidelity by +0.0595 pp versus prior and +0.0035 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.
+Round 32 PARTIAL; Round 33 BLOCKED; Round 34 PENDING. AG News (60\%) across 1 available block(s), uniform MAP changed fidelity by +29.1890 pp and downstream utility by +15.2515 points versus noisy argmax. Optimized VOI changed fidelity by +0.1210 pp versus prior and +0.0045 pp versus Top-3. CommonsenseQA (60\%) across 1 available block(s), uniform MAP changed fidelity by +3.9865 pp and downstream utility by -2.9085 points versus noisy argmax. Optimized VOI changed fidelity by +0.0110 pp versus prior and +0.0065 pp versus Top-3. SST-2 (60\%) across 1 available block(s), uniform MAP changed fidelity by +5.9495 pp and downstream utility by +4.7805 points versus noisy argmax. Optimized VOI changed fidelity by +0.0595 pp versus prior and +0.0035 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.

@@ -10,6 +10,17 @@ AG News,Top3,63.056,62.9763681819146
 AG News,Uniform,63.074,63.032468724778106
 AG News,Weighted,63.1005,63.0054874706429
 AG News,Zero,40.0,31.703304597701155
+CommonsenseQA,Entropy,68.0,
+CommonsenseQA,Inverse,68.0,
+CommonsenseQA,Nonprivate,68.762,
+CommonsenseQA,Optimized,68.051,
+CommonsenseQA,Original,70.9085,
+CommonsenseQA,Prior,68.0,
+CommonsenseQA,Public,72.0,
+CommonsenseQA,Top3,68.005,
+CommonsenseQA,Uniform,68.0,
+CommonsenseQA,Weighted,68.0,
+CommonsenseQA,Zero,72.0,
 SST-2,Entropy,91.5145,91.4664719444117
 SST-2,Inverse,91.5055,91.45753685814113
 SST-2,Nonprivate,90.2095,90.14432596069027
