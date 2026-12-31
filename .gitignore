@@ -27,3 +27,8 @@ outputs/samsum/round31*/*.npz
 outputs/samsum/round31*/run.lock
 outputs/samsum/round31_smoke/
 __pycache__/
+
+# ACL local artifacts
+/logs/
+/outputs/**/round3[234]/local/
+/outputs/acl_joint_evaluation/*.lock
