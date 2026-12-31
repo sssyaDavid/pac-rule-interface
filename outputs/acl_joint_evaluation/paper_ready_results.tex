@@ -1,4 +1,94 @@
 % Requires graphicx and booktabs
 \paragraph{Experimental setup} We use a finite prior over 128 complementary balanced worlds with fixed demonstration groups. A session draws one world and shares its information budget across 100 decisions. We use five batches of 400 sessions and 10,000 paired bootstrap draws. Query intervals condition on frozen allocations. The protection concerns group membership only.
 \paragraph{Results}
-Round 32 PENDING; Round 33 BLOCKED; Round 34 PENDING. \paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & macro\_f1 \\
+\midrule
+SST-2 & Entropy & 91.5145 & 91.4665 \\
+SST-2 & Inverse & 91.5055 & 91.4575 \\
+SST-2 & Nonprivate & 90.2095 & 90.1443 \\
+SST-2 & Optimized & 91.4785 & 91.4307 \\
+SST-2 & Original & 86.7295 & 86.6690 \\
+SST-2 & Prior & 91.0000 & 90.9557 \\
+SST-2 & Public & 92.0000 & 91.7898 \\
+SST-2 & Top3 & 91.4850 & 91.4372 \\
+SST-2 & Uniform & 91.5100 & 91.4620 \\
+SST-2 & Weighted & 91.4800 & 91.4322 \\
+SST-2 & Zero & 86.0000 & 85.1443 \\
+\bottomrule
+\end{tabular}
+}\caption{Cross-task accuracy (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SST-2 & 60 & Entropy & 96.7780 & 0.0453 \\
+SST-2 & 60 & Inverse & 96.8040 & 0.0453 \\
+SST-2 & 60 & Nonprivate & 100.0000 & 0.0000 \\
+SST-2 & 60 & Optimized & 96.8090 & 0.0454 \\
+SST-2 & 60 & Original & 90.8110 & 0.0497 \\
+SST-2 & 60 & Prior & 96.7495 & 0.0463 \\
+SST-2 & 60 & Public & 91.8335 & 0.0770 \\
+SST-2 & 60 & Top3 & 96.8055 & 0.0453 \\
+SST-2 & 60 & Uniform & 96.7605 & 0.0454 \\
+SST-2 & 60 & Weighted & 96.8155 & 0.0454 \\
+SST-2 & 60 & Zero & 83.8565 & 0.0780 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+SST-2 & 1 & 60 & Uniform & Original & 5.9495 & 5.8190 & 6.0810 & 3.4525 & 8.6566 & 0.0014 & 0.0014 \\
+SST-2 & 1 & 60 & Uniform & Prior & 0.0110 & -0.0195 & 0.0420 & 0.0000 & 0.0330 & 1.0000 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Uniform & 0.0485 & 0.0180 & 0.0785 & 0.0000 & 0.1455 & 0.0054 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Prior & 0.0595 & 0.0290 & 0.0890 & 0.0000 & 0.1785 & 0.0024 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Top3 & 0.0035 & -0.0240 & 0.0305 & -0.0010 & 0.0115 & 1.0000 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Weighted & -0.0065 & -0.0100 & -0.0030 & -0.0195 & 0.0000 & 0.0014 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Nonprivate & 1.2690 & 1.1705 & 1.3695 & -0.2695 & 2.7705 & 0.0014 & 0.6215 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SST-2 & 60 & Entropy & 0.0201 & 19.0000 & 0.0940 & 0.2675 & 0.4176 \\
+SST-2 & 60 & Inverse & 0.0201 & 19.0000 & 0.4319 & 0.5499 & 0.6263 \\
+SST-2 & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SST-2 & 60 & Optimized & 0.0160 & 1.0000 & 0.7950 & 0.7950 & 0.7950 \\
+SST-2 & 60 & Original & 0.0038 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SST-2 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SST-2 & 60 & Uniform & 0.0038 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Weighted & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SST-2 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrr}
+\toprule
+task & block & bound & seconds & queries \\
+\midrule
+SST-2 & 1 & 60 & 11.5773 & 100 \\
+\bottomrule
+\end{tabular}
+}\caption{CPU evaluation time (seconds)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrr}
+\toprule
+task & bound & confidence & entropy & margin & support & unanimous \\
+\midrule
+SST-2 & 60 & 0.9684 & 0.0738 & 0.9367 & 1.1900 & 0.8100 \\
+\bottomrule
+\end{tabular}
+}\caption{Prior confidence and support}\end{table*}
+Round 32 PARTIAL; Round 33 BLOCKED; Round 34 PENDING. SST-2 (60\%) across 1 available block(s), uniform MAP changed fidelity by +5.9495 pp and downstream utility by +4.7805 points versus noisy argmax. Optimized VOI changed fidelity by +0.0595 pp versus prior and +0.0035 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.

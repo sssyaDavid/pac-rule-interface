@@ -1,0 +1,2 @@
+task,bound,confidence,entropy,margin,support,unanimous
+SST-2,60,0.968359375,0.07376496782541529,0.93671875,1.19,0.81

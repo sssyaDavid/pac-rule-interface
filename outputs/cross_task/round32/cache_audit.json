@@ -1,3 +1,11 @@
 {
-  "validated_blocks": []
+  "validated_blocks": [
+    {
+      "task": "SST-2",
+      "block": 1,
+      "bound": 60,
+      "seconds": 11.577330589294434,
+      "queries": 100
+    }
+  ]
 }
