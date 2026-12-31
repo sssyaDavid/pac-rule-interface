@@ -1,0 +1,2 @@
+# Round 33
+Source 4527948b81dc566b8212d572e4f0cc01181d531b. Frozen config dc78aac0c66529be7afaa98b4807f695a84659171c11a2e3cc5794df6e6e8bd9. See config.json, world_audit.json and task manifests for exact inputs. Blockwise matched simulations, conditional query bootstrap and Holm within each seven-test workload. No selection on results. Group membership only. P0 first blocks, sweep and SAMSum before P1 second blocks, Banking and length. No resampling.

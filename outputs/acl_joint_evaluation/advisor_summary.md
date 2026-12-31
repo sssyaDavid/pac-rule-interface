@@ -1,0 +1,1 @@
+We test whether Bayesian decoding extends beyond summarization to SST-2, AG News, CommonsenseQA and BANKING77-10, with held-out SAMSum queries. We compare prior-only decisions, noisy argmax, posterior MAP and margin versus VOI allocation. Round 32 PENDING; Round 33 BLOCKED; Round 34 PENDING. 
