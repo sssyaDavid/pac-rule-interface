@@ -1,6 +1,6 @@
 % Requires booktabs and graphicx
 \paragraph{Experimental setup} We use fixed demonstration groups in 128 complementary worlds. One world is sampled per 100-query session with a 0.0201355 nat budget. We use five batches of 400 sessions and 10,000 paired resamples. Query intervals condition on the frozen allocation. Margin analyses resample natural blocks.
-\paragraph{Results} Round 36 PARTIAL. Round 37 PENDING. Round 38 COMPLETED. Round 39 PARTIAL. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. On 200 fresh queries, 12 low-margin queries contributed 584 of 585 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged.
+\paragraph{Results} Round 36 PARTIAL. Round 37 PENDING. Round 38 COMPLETED. Round 39 PARTIAL. AG News Accuracy changed by +19.170 points (conditional query 95 percent CI 13.674 to 24.578) for uniform MAP versus noisy argmax. SST-2 Accuracy changed by +3.784 points (conditional query 95 percent CI 0.879 to 6.792) for uniform MAP versus noisy argmax. CommonsenseQA Accuracy changed by -1.709 points (conditional query 95 percent CI -3.693 to 0.253) for uniform MAP versus noisy argmax. BANKING77-10 Accuracy changed by +2.394 points (conditional query 95 percent CI -0.330 to 5.130) for uniform MAP versus noisy argmax. SAMSum rougeL changed by +0.183 points (conditional query 95 percent CI -0.274 to 0.645) for uniform MAP versus noisy argmax. On 400 fresh queries, 22 low-margin queries contributed 1172 of 1179 net recoveries under optimized VOI. The smallest mean advantage over noisy argmax across tested shift cells was 3.902 pp. The mechanism prior was unchanged.
 \paragraph{Discussion} Membership protection concerns the registered groups and true mechanism prior. Prior-only recovery and observation gains are distinct. A higher fidelity score does not ensure higher accuracy. Failure to reject a difference does not establish equivalence.
 \begin{table*}\centering\small\resizebox{\textwidth}{!}{
 \begin{tabular}{llllrrrr}
@@ -101,13 +101,13 @@ SAMSum & rougeL & Optimized & Nonprivate & 0.0147 & -0.1472 & 0.1840 & 1.0000 \\
 \toprule
 group & n & net & positive & negative & gain & utility\_gain \\
 \midrule
-0 & 1 & 110 & 509 & 399 & 5.5000 & -49.6000 \\
-1 & 11 & 474 & 3757 & 3283 & 2.1545 & -7.7273 \\
-2 & 2 & 7 & 25 & 18 & 0.1750 & -0.4000 \\
-3 & 14 & -5 & 160 & 165 & -0.0179 & 0.9000 \\
-4 & 32 & -1 & 0 & 1 & -0.0016 & -0.0016 \\
-5 & 88 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
-6 & 52 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
+0 & 5 & 450 & 2629 & 2179 & 4.5000 & -10.2300 \\
+1 & 17 & 722 & 5288 & 4566 & 2.1235 & -12.3941 \\
+2 & 5 & 11 & 158 & 147 & 0.1100 & 1.4500 \\
+3 & 32 & -3 & 174 & 177 & -0.0047 & 0.3781 \\
+4 & 72 & -1 & 0 & 1 & -0.0007 & -0.0014 \\
+5 & 179 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
+6 & 90 & 0 & 0 & 0 & 0.0000 & 0.0000 \\
 \bottomrule
 \end{tabular}
 }\caption{Independent blocks by frozen margin group, optimized VOI.}\end{table*}
@@ -116,19 +116,19 @@ group & n & net & positive & negative & gain & utility\_gain \\
 \toprule
 method & fidelity & utility & fid\_over\_prior & charged & top3 & coverage \\
 \midrule
-Entropy & 81.8280 & 70.0065 & 0.1100 & 0.0201 & 0.0779 & 0.7400 \\
-Inverse & 81.8765 & 70.0270 & 0.1585 & 0.0201 & 0.2207 & 0.7400 \\
-Nonprivate & 100.0000 & 64.7643 & 18.2820 & -- & -- & -- \\
-Optimized & 81.8642 & 69.8858 & 0.1462 & 0.0201 & 0.8550 & 0.0500 \\
-Original & 57.1085 & 49.3000 & -24.6095 & 0.0149 & 0.0300 & 1.0000 \\
-Prior & 81.7180 & 70.5000 & -0.0000 & -- & -- & -- \\
-Public & 70.0945 & 69.5000 & -11.6235 & -- & -- & -- \\
-Random3 & 81.7643 & 70.2223 & 0.0462 & 0.0201 & 1.0000 & 0.0300 \\
-Threshold & 81.8692 & 69.9938 & 0.1512 & 0.0201 & 0.5143 & 0.0600 \\
-Top3 & 81.8905 & 69.8508 & 0.1725 & 0.0201 & 1.0000 & 0.0300 \\
-Uniform & 81.8058 & 70.0195 & 0.0877 & 0.0149 & 0.0300 & 1.0000 \\
-Weighted & 81.8708 & 69.9515 & 0.1527 & 0.0201 & 0.8689 & 0.0600 \\
-Zero & 48.5860 & 41.0000 & -33.1320 & -- & -- & -- \\
+Entropy & 80.9095 & 65.4627 & 0.0734 & 0.0201 & 0.0781 & 0.7750 \\
+Inverse & 80.9541 & 65.4459 & 0.1180 & 0.0201 & 0.2261 & 0.7750 \\
+Nonprivate & 100.0000 & 60.9431 & 19.1639 & -- & -- & -- \\
+Optimized & 80.9835 & 65.3935 & 0.1474 & 0.0201 & 0.8450 & 0.0475 \\
+Original & 55.4130 & 48.2629 & -25.4231 & 0.0156 & 0.0300 & 1.0000 \\
+Prior & 80.8361 & 66.0000 & -0.0000 & -- & -- & -- \\
+Public & 66.5886 & 67.0000 & -14.2475 & -- & -- & -- \\
+Random3 & 80.8882 & 65.6051 & 0.0521 & 0.0201 & 1.0000 & 0.0300 \\
+Threshold & 80.9919 & 65.3879 & 0.1557 & 0.0201 & 0.6143 & 0.0550 \\
+Top3 & 80.9954 & 65.4044 & 0.1593 & 0.0201 & 1.0000 & 0.0300 \\
+Uniform & 80.8904 & 65.5215 & 0.0542 & 0.0156 & 0.0300 & 1.0000 \\
+Weighted & 80.9783 & 65.4521 & 0.1421 & 0.0201 & 0.9316 & 0.0500 \\
+Zero & 44.9735 & 42.5000 & -35.8626 & -- & -- & -- \\
 \bottomrule
 \end{tabular}
 }\caption{Independent classification blocks, utility and fidelity in percent.}\end{table*}
@@ -277,17 +277,38 @@ SST-2 & paired & Uniform & 0.4742 & 0.0023 & 0.0006 & 0.0039 & 0.0207 \\
 \toprule
 task & block & kind & draws & fallback & fidelity & sd & L1 & overlap & utility \\
 \midrule
+AG News & 0 & grid & 48 & 0.0000 & 81.8319 & 0.0140 & 0.4940 & 0.4900 & 63.0508 \\
+AG News & 0 & grid & 128 & 0.0000 & 81.8300 & 0.0106 & 0.4140 & 0.5200 & 63.0714 \\
+AG News & 0 & grid & 256 & 0.0000 & 81.8424 & 0.0056 & 0.4070 & 0.4800 & 63.0512 \\
+AG News & 0 & ref & 48 & 0.0000 & 81.8486 & 0.0087 & 0.2720 & 0.6500 & 63.0772 \\
+AG News & 0 & ref & 128 & 0.0000 & 81.8495 & 0.0036 & 0.1441 & 0.6500 & 63.0640 \\
+AG News & 0 & ref & 256 & 0.0000 & 81.8485 & 0.0041 & 0.0935 & 0.7000 & 63.0712 \\
+AG News & 0 & ref & 512 & 0.0000 & 81.8479 & 0.0054 & 0.0885 & 1.0000 & 63.0714 \\
+AG News & 0 & ref & 1024 & 0.0000 & 81.8450 & 0.0032 & 0.0780 & 1.0000 & 63.0771 \\
+AG News & 1 & ref & 48 & 0.0000 & 81.5971 & 0.0018 & 0.1704 & 0.8667 & 72.2319 \\
+AG News & 1 & ref & 128 & 0.0000 & 81.5986 & 0.0022 & 0.1346 & 1.0000 & 72.2396 \\
+AG News & 1 & ref & 256 & 0.0000 & 81.5978 & 0.0010 & 0.0637 & 0.8667 & 72.2390 \\
+AG News & 1 & ref & 512 & 0.0000 & 81.5955 & 0.0018 & 0.0780 & 1.0000 & 72.2390 \\
+AG News & 1 & ref & 1024 & 0.0000 & 81.5971 & 0.0010 & 0.0392 & 1.0000 & 72.2405 \\
 SAMSum & 0 & ref & 48 & 0.0000 & 87.2493 & 0.0067 & 0.2691 & 1.0000 & 30.2778 \\
 SAMSum & 0 & ref & 128 & 0.0000 & 87.2449 & 0.0032 & 0.1140 & 1.0000 & 30.2788 \\
 SAMSum & 0 & ref & 256 & 0.0000 & 87.2476 & 0.0035 & 0.1648 & 1.0000 & 30.2777 \\
 SAMSum & 0 & ref & 512 & 0.0000 & 87.2472 & 0.0019 & 0.1198 & 1.0000 & 30.2776 \\
-SAMSum & 0 & ref & 1024 & 0.0000 & 87.2440 & -- & -- & -- & 30.2791 \\
+SAMSum & 0 & ref & 1024 & 0.0000 & 87.2415 & 0.0073 & 0.0969 & 0.8000 & 30.2788 \\
 SAMSum-dev & 0 & grid & 48 & 0.0000 & 87.0830 & 0.0166 & 1.0570 & 0.6750 & 29.7291 \\
 SAMSum-dev & 0 & grid & 128 & 0.0000 & 87.1021 & 0.0140 & 0.7570 & 0.8000 & 29.7382 \\
 SAMSum-dev & 0 & grid & 256 & 0.0000 & 87.0962 & 0.0049 & 0.4950 & 0.8667 & 29.7362 \\
 SAMSum-dev & 0 & ref & 48 & 0.2000 & 87.0838 & 0.0392 & 1.0194 & 0.4500 & 29.7237 \\
 SAMSum-dev & 0 & ref & 128 & 0.0000 & 87.0979 & 0.0079 & 0.3117 & 1.0000 & 29.7322 \\
 SAMSum-dev & 0 & ref & 256 & 0.0000 & 87.0948 & 0.0076 & 0.3050 & 1.0000 & 29.7317 \\
+\bottomrule
+\end{tabular}
+}\caption{VOI stability. SD across estimation seeds.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrrrr}
+\toprule
+task & block & kind & draws & fallback & fidelity & sd & L1 & overlap & utility \\
+\midrule
 SAMSum-dev & 0 & ref & 512 & 0.0000 & 87.0962 & 0.0075 & 0.3454 & 1.0000 & 29.7345 \\
 SAMSum-dev & 0 & ref & 1024 & 0.0000 & 87.0980 & 0.0035 & 0.0645 & 1.0000 & 29.7282 \\
 \bottomrule
