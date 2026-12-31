@@ -407,6 +407,13 @@ def evaluate(r, name, block, bound, nworkers):
             audit["differences"] = {
                 m: metrics[m]["fidelity"].mean() - v for m, v in expected.items()
             }
+            audit["status"] = (
+                "REPRODUCED"
+                if max(map(abs, audit["differences"].values())) < 0.00005
+                else "NUMERICAL_DIFFERENCE"
+            )
+            audit["historical_environment"] = read(old / "manifest.json")["packages"]
+            audit["current_numpy"] = np.__version__
             write(out / "reproduction_audit.json", audit)
         np.savez(out / "local" / f"curves{bound}.npz", values=values, refs=refs)
     print("validated", target)
@@ -429,10 +436,25 @@ if __name__ == "__main__":
         if r == 33 and read(out / "cache_audit.json")["missing"]:
             sys.exit("Missing Round 27 caches, see reproduction_audit.json")
         for bound in read(out / "config.json")["bounds"]:
+            if r == 33:
+                write(
+                    out / "progress.json",
+                    dict(
+                        stage="historical budget sweep",
+                        bound=bound,
+                        workers=int(os.environ.get("ACL33_WORKERS", 32)),
+                        completed=len(list(out.glob("existing_0_*.json"))),
+                        total=5,
+                    ),
+                )
             evaluate(
                 r,
                 sys.argv[2],
                 int(sys.argv[3]),
                 bound,
-                read(joint / "cpu_benchmark.json")["workers"],
+                int(
+                    os.environ.get(
+                        "ACL33_WORKERS", read(joint / "cpu_benchmark.json")["workers"]
+                    )
+                ),
             )

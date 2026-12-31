@@ -12,6 +12,17 @@ def length(bound, workers):
     with s.pool(workers) as pool:
         values = np.array([x[0] for x in pool.map(s.curve, range(100))])
         for T in [1, 5, 10, 25, 50, 100]:
+            write(
+                out / "progress.json",
+                dict(
+                    stage="session length",
+                    bound=bound,
+                    T=T,
+                    workers=workers,
+                    completed=len(list(out.glob("length_*.json"))),
+                    total=18,
+                ),
+            )
             path = out / f"length_{bound}_{T}.json"
             if path.exists():
                 continue
@@ -79,4 +90,11 @@ def simulate(task):
 
 if __name__ == "__main__":
     for b in [60, 75, 90]:
-        length(b, read(joint / "cpu_benchmark.json")["workers"])
+        length(
+            b,
+            int(
+                os.environ.get(
+                    "ACL33_WORKERS", read(joint / "cpu_benchmark.json")["workers"]
+                )
+            ),
+        )
