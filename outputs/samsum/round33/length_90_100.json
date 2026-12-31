@@ -1,0 +1,44 @@
+[
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Uniform",
+    "fidelity": 86.87,
+    "evaluations": 10000
+  },
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Top3",
+    "fidelity": 87.29,
+    "evaluations": 10000
+  },
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Weighted",
+    "fidelity": 87.26,
+    "evaluations": 10000
+  },
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Optimized",
+    "fidelity": 87.21,
+    "evaluations": 10000
+  },
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Prior",
+    "fidelity": 86.83,
+    "evaluations": 10000
+  },
+  {
+    "bound": 90,
+    "T": 100,
+    "method": "Original",
+    "fidelity": 68.47,
+    "evaluations": 10000
+  }
+]
