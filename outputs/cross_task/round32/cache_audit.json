@@ -41,6 +41,13 @@
       "bound": 60,
       "seconds": 9.264496564865112,
       "queries": 100
+    },
+    {
+      "task": "BANKING77-10",
+      "block": 1,
+      "bound": 60,
+      "seconds": 11.782105684280396,
+      "queries": 100
     }
   ]
 }

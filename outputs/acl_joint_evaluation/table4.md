@@ -11,6 +11,17 @@
 | AG News       |      60 | Uniform    |    0.0161 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
 | AG News       |      60 | Weighted   |    0.0201 |     4.5000 |   0.3940 |   0.8963 |   0.9972 |
 | AG News       |      60 | Zero       |    0.0000 |   nan      | nan      | nan      | nan      |
+| BANKING77-10  |      60 | Entropy    |    0.0201 |    18.0000 |   0.1386 |   0.3632 |   0.5253 |
+| BANKING77-10  |      60 | Inverse    |    0.0201 |    18.0000 |   0.1730 |   0.3740 |   0.5285 |
+| BANKING77-10  |      60 | Nonprivate |    0.0000 |   nan      | nan      | nan      | nan      |
+| BANKING77-10  |      60 | Optimized  |    0.0192 |     1.0000 |   0.9550 |   0.9550 |   0.9550 |
+| BANKING77-10  |      60 | Original   |    0.0036 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
+| BANKING77-10  |      60 | Prior      |    0.0000 |   nan      | nan      | nan      | nan      |
+| BANKING77-10  |      60 | Public     |    0.0000 |   nan      | nan      | nan      | nan      |
+| BANKING77-10  |      60 | Top3       |    0.0201 |     3.0000 |   0.3333 |   1.0000 |   1.0000 |
+| BANKING77-10  |      60 | Uniform    |    0.0036 |   100.0000 |   0.0100 |   0.0300 |   0.0500 |
+| BANKING77-10  |      60 | Weighted   |    0.0201 |    18.0000 |   0.0556 |   0.1667 |   0.2778 |
+| BANKING77-10  |      60 | Zero       |    0.0000 |   nan      | nan      | nan      | nan      |
 | CommonsenseQA |      60 | Entropy    |    0.0201 |    11.5000 |   0.1710 |   0.4849 |   0.7002 |
 | CommonsenseQA |      60 | Inverse    |    0.0201 |    11.5000 |   0.3489 |   0.5875 |   0.7046 |
 | CommonsenseQA |      60 | Nonprivate |    0.0000 |   nan      | nan      | nan      | nan      |

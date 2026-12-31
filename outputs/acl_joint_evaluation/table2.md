@@ -11,6 +11,17 @@
 | AG News       |      60 | Uniform    |    81.6122 | 0.1157 |
 | AG News       |      60 | Weighted   |    81.7182 | 0.1158 |
 | AG News       |      60 | Zero       |    47.2625 | 0.1409 |
+| BANKING77-10  |      60 | Entropy    |    96.7715 | 0.0329 |
+| BANKING77-10  |      60 | Inverse    |    96.7810 | 0.0332 |
+| BANKING77-10  |      60 | Nonprivate |   100.0000 | 0.0000 |
+| BANKING77-10  |      60 | Optimized  |    96.8055 | 0.0341 |
+| BANKING77-10  |      60 | Original   |    90.2465 | 0.0457 |
+| BANKING77-10  |      60 | Prior      |    96.7720 | 0.0328 |
+| BANKING77-10  |      60 | Public     |    86.5585 | 0.0247 |
+| BANKING77-10  |      60 | Top3       |    96.7840 | 0.0334 |
+| BANKING77-10  |      60 | Uniform    |    96.7720 | 0.0328 |
+| BANKING77-10  |      60 | Weighted   |    96.7715 | 0.0329 |
+| BANKING77-10  |      60 | Zero       |    83.3300 | 0.0298 |
 | CommonsenseQA |      60 | Entropy    |    98.3358 | 0.0163 |
 | CommonsenseQA |      60 | Inverse    |    98.3505 | 0.0162 |
 | CommonsenseQA |      60 | Nonprivate |   100.0000 | 0.0000 |
