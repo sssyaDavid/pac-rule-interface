@@ -1,0 +1,37 @@
+[
+  {
+    "task": "SAMSum-dev",
+    "block": 1,
+    "bound": 60,
+    "seconds": 124.53137397766113,
+    "queries": 100
+  },
+  {
+    "task": "SAMSum-dev",
+    "block": 1,
+    "bound": 55,
+    "seconds": 136.21937203407288,
+    "queries": 100
+  },
+  {
+    "task": "SAMSum-dev",
+    "block": 1,
+    "bound": 65,
+    "seconds": 115.7845892906189,
+    "queries": 100
+  },
+  {
+    "task": "SAMSum-dev",
+    "block": 1,
+    "bound": 75,
+    "seconds": 116.81819868087769,
+    "queries": 100
+  },
+  {
+    "task": "SAMSum-dev",
+    "block": 1,
+    "bound": 90,
+    "seconds": 117.95469999313354,
+    "queries": 100
+  }
+]

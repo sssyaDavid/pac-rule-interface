@@ -1,0 +1,101 @@
+task,kind,method,distance,loss,lo,hi,recovery
+AG News,joint,Optimized,0.0,0.0,0.0,0.0,0.12175
+AG News,joint,Optimized,0.06524,0.00732,0.00422,0.01028,0.13815
+AG News,joint,Optimized,0.1631,0.03278,0.0208,0.04668,0.15825
+AG News,joint,Optimized,0.32621,0.1135,0.07687,0.1603,0.1192
+AG News,joint,Optimized,0.48931,0.24648,0.16205,0.34225,0.0939
+AG News,joint,Uniform,0.0,0.0,0.0,0.0,0.02625
+AG News,joint,Uniform,0.06524,0.01298,0.00572,0.02145,0.037
+AG News,joint,Uniform,0.1631,0.04302,0.0264,0.05945,0.0525
+AG News,joint,Uniform,0.32621,0.106,0.06863,0.14348,0.0312
+AG News,joint,Uniform,0.48931,0.23662,0.14787,0.33955,0.00825
+AG News,paired,Optimized,0.0,0.0,0.0,0.0,0.12175
+AG News,paired,Optimized,0.06322,0.0002,-0.00168,0.00192,0.11778
+AG News,paired,Optimized,0.15806,-0.0018,-0.00502,0.00145,0.12048
+AG News,paired,Optimized,0.31612,0.004,0.00055,0.00715,0.13865
+AG News,paired,Optimized,0.47418,0.03162,0.0158,0.0494,0.12845
+AG News,paired,Uniform,0.0,0.0,0.0,0.0,0.02625
+AG News,paired,Uniform,0.06322,0.0019,-0.00152,0.00488,0.02058
+AG News,paired,Uniform,0.15806,0.00692,0.00258,0.0113,0.01625
+AG News,paired,Uniform,0.31612,0.0082,0.00265,0.0127,0.03895
+AG News,paired,Uniform,0.47418,0.03518,0.02875,0.04308,0.0294
+BANKING77-10,joint,Optimized,0.0,0.0,0.0,0.0,0.03625
+BANKING77-10,joint,Optimized,0.06524,0.001,-0.00015,0.00213,0.03525
+BANKING77-10,joint,Optimized,0.1631,0.00785,0.003,0.01375,0.03285
+BANKING77-10,joint,Optimized,0.32621,0.02502,0.00855,0.04532,0.04467
+BANKING77-10,joint,Optimized,0.48931,0.0488,0.01752,0.09273,0.05182
+BANKING77-10,joint,Uniform,0.0,0.0,0.0,0.0,0.0
+BANKING77-10,joint,Uniform,0.06524,-5e-05,-0.00012,0.0,5e-05
+BANKING77-10,joint,Uniform,0.1631,0.00572,-0.0001,0.0153,-0.00128
+BANKING77-10,joint,Uniform,0.32621,0.02982,0.00794,0.0558,0.00362
+BANKING77-10,joint,Uniform,0.48931,0.0603,0.02207,0.11068,0.00407
+BANKING77-10,paired,Optimized,0.0,0.0,0.0,0.0,0.03625
+BANKING77-10,paired,Optimized,0.06322,0.00188,0.00055,0.00318,0.03437
+BANKING77-10,paired,Optimized,0.15806,0.00492,0.00212,0.00775,0.03132
+BANKING77-10,paired,Optimized,0.31612,0.00962,0.00535,0.01387,0.03212
+BANKING77-10,paired,Optimized,0.47418,0.01642,0.00945,0.02495,0.03632
+BANKING77-10,paired,Uniform,0.0,0.0,0.0,0.0,0.0
+BANKING77-10,paired,Uniform,0.06322,0.0,0.0,0.0,0.0
+BANKING77-10,paired,Uniform,0.15806,0.00015,0.0,0.00045,-0.00015
+BANKING77-10,paired,Uniform,0.31612,0.0053,-5e-05,0.0136,0.0002
+BANKING77-10,paired,Uniform,0.47418,0.01222,-0.00062,0.02678,0.00427
+CommonsenseQA,joint,Optimized,0.0,0.0,0.0,0.0,0.05575
+CommonsenseQA,joint,Optimized,0.06524,0.00388,0.00282,0.00502,0.04738
+CommonsenseQA,joint,Optimized,0.1631,0.00952,0.0056,0.01508,0.04173
+CommonsenseQA,joint,Optimized,0.32621,0.01682,0.0079,0.02945,0.04108
+CommonsenseQA,joint,Optimized,0.48931,0.02638,0.0136,0.04455,0.03153
+CommonsenseQA,joint,Uniform,0.0,0.0,0.0,0.0,0.014
+CommonsenseQA,joint,Uniform,0.06524,0.00185,2e-05,0.00382,0.00765
+CommonsenseQA,joint,Uniform,0.1631,0.00528,0.00225,0.00843,0.00422
+CommonsenseQA,joint,Uniform,0.32621,0.0147,0.00572,0.03013,0.00145
+CommonsenseQA,joint,Uniform,0.48931,0.01532,0.0064,0.03075,0.00082
+CommonsenseQA,paired,Optimized,0.0,0.0,0.0,0.0,0.05575
+CommonsenseQA,paired,Optimized,0.06322,0.00215,0.00135,0.00308,0.0536
+CommonsenseQA,paired,Optimized,0.15806,0.00225,0.00142,0.00298,0.0535
+CommonsenseQA,paired,Optimized,0.31612,0.00238,0.00155,0.0032,0.05338
+CommonsenseQA,paired,Optimized,0.47418,0.00438,0.00322,0.00558,0.05138
+CommonsenseQA,paired,Uniform,0.0,0.0,0.0,0.0,0.014
+CommonsenseQA,paired,Uniform,0.06322,-0.0003,-0.00103,0.00042,0.0143
+CommonsenseQA,paired,Uniform,0.15806,-0.0006,-0.00172,0.0006,0.0146
+CommonsenseQA,paired,Uniform,0.31612,-0.00117,-0.00258,0.00022,0.01518
+CommonsenseQA,paired,Uniform,0.47418,-0.00105,-0.00242,0.0002,0.01505
+SAMSum,joint,Optimized,0.0,0.0,0.0,0.0,0.079
+SAMSum,joint,Optimized,0.06524,-0.0058,-0.01045,-0.0006,0.0914
+SAMSum,joint,Optimized,0.1631,0.0499,0.0197,0.0809,0.11835
+SAMSum,joint,Optimized,0.32621,0.1323,0.065,0.21235,0.0847
+SAMSum,joint,Optimized,0.48931,0.42265,0.2691,0.5867,0.08145
+SAMSum,joint,Uniform,0.0,0.0,0.0,0.0,0.0195
+SAMSum,joint,Uniform,0.06524,0.01545,0.0088,0.02245,0.01065
+SAMSum,joint,Uniform,0.1631,0.0868,0.0616,0.11145,0.02195
+SAMSum,joint,Uniform,0.32621,0.18975,0.12375,0.26805,-0.03225
+SAMSum,joint,Uniform,0.48931,0.41845,0.26975,0.57825,0.02615
+SAMSum,paired,Optimized,0.0,0.0,0.0,0.0,0.079
+SAMSum,paired,Optimized,0.06322,-0.0003,-0.00215,0.0015,0.0793
+SAMSum,paired,Optimized,0.15806,-0.00755,-0.01255,-0.00275,0.08655
+SAMSum,paired,Optimized,0.31612,-0.00275,-0.01785,0.02095,0.0925
+SAMSum,paired,Optimized,0.47418,0.0405,-0.003,0.0982,0.08655
+SAMSum,paired,Uniform,0.0,0.0,0.0,0.0,0.0195
+SAMSum,paired,Uniform,0.06322,0.0014,-0.0023,0.00465,0.0181
+SAMSum,paired,Uniform,0.15806,0.00985,0.00265,0.02065,0.00965
+SAMSum,paired,Uniform,0.31612,0.02515,0.0087,0.0484,0.0051
+SAMSum,paired,Uniform,0.47418,0.0678,0.0353,0.11495,-0.00025
+SST-2,joint,Optimized,0.0,0.0,0.0,0.0,0.07675
+SST-2,joint,Optimized,0.06524,0.00252,0.0019,0.00315,0.07403
+SST-2,joint,Optimized,0.1631,0.0045,0.0031,0.0057,0.07205
+SST-2,joint,Optimized,0.32621,0.01892,0.00833,0.03657,0.06693
+SST-2,joint,Optimized,0.48931,0.04265,0.02182,0.06747,0.0618
+SST-2,joint,Uniform,0.0,0.0,0.0,0.0,0.023
+SST-2,joint,Uniform,0.06524,0.01218,0.00945,0.01498,0.01062
+SST-2,joint,Uniform,0.1631,0.01778,0.0138,0.02127,0.00502
+SST-2,joint,Uniform,0.32621,0.02795,0.01897,0.03965,0.00415
+SST-2,joint,Uniform,0.48931,0.0447,0.0229,0.06995,0.006
+SST-2,paired,Optimized,0.0,0.0,0.0,0.0,0.07675
+SST-2,paired,Optimized,0.06322,0.0,0.0,0.0,0.07675
+SST-2,paired,Optimized,0.15806,0.0,0.0,0.0,0.07675
+SST-2,paired,Optimized,0.31612,0.0,0.0,0.0,0.07675
+SST-2,paired,Optimized,0.47418,0.0,0.0,0.0,0.07675
+SST-2,paired,Uniform,0.0,0.0,0.0,0.0,0.023
+SST-2,paired,Uniform,0.06322,0.00018,-0.00062,0.00095,0.02283
+SST-2,paired,Uniform,0.15806,-0.00062,-0.00185,0.00045,0.02363
+SST-2,paired,Uniform,0.31612,0.0,-0.00142,0.00145,0.023
+SST-2,paired,Uniform,0.47418,0.0023,0.00065,0.00392,0.0207

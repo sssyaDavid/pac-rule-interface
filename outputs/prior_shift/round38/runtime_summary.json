@@ -1,0 +1,8 @@
+{
+  "worker_wall_seconds": 71.09266376495361,
+  "workers": {
+    "shift": 24,
+    "robust": 20,
+    "new": 12
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/sssyaDavid/pac-rule-cache/releases/tag/round27-cache-v1",
+  "bytes": 74945788,
+  "verified_assets": 3,
+  "missing": [],
+  "verified_queries": 100,
+  "sha256": "069a3ead6c24f60497766ca1d04975527a24e58ebac032ecc522005c1f0036f9",
+  "source_commit": "5f193a703ea3def5d210d9bf809f49944f798c62",
+  "seeds": [
+    31001,
+    31002,
+    31003,
+    31004,
+    31005
+  ],
+  "numpy": "2.4.1",
+  "precision": "float64"
+}

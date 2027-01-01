@@ -1,0 +1,110 @@
+{
+  "round": 38,
+  "models": [
+    [
+      "unsloth/Meta-Llama-3.1-8B-Instruct",
+      "a2856192dd7c25b842431f39c179a6c2c2f627d1"
+    ],
+    [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "a09a35458c702b33eeacc393d103063234e8bc28"
+    ]
+  ],
+  "backend": "BF16 SDPA native chat, answer-only mean token log likelihood, lowest index",
+  "worlds": 128,
+  "T": 100,
+  "B": 0.02013551355068882,
+  "seed_batches": "31001..31005 + 100*block (zero based)",
+  "sessions": 400,
+  "bootstrap": [
+    31008,
+    10000
+  ],
+  "grid": [
+    200,
+    48
+  ],
+  "reference": 256,
+  "margin_epsilon": 0.05,
+  "margin_bins": [
+    "0",
+    "(0,.05)",
+    "[.05,.1)",
+    "[.1,.2)",
+    "[.2,.5)",
+    "[.5,1)",
+    "1"
+  ],
+  "threshold": 0.05,
+  "random3_seed": 33001,
+  "estimator_seeds": [
+    39101,
+    39102,
+    39103,
+    39104,
+    39105
+  ],
+  "draws": [
+    48,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "grid_sensitivity": [
+    48,
+    128,
+    256
+  ],
+  "shift_seeds": [
+    38001,
+    38002,
+    38003,
+    38004,
+    38005,
+    38006,
+    38007,
+    38008,
+    38009,
+    38010
+  ],
+  "concentration": 0.2,
+  "lambdas": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "contrasts": [
+    [
+      "Uniform",
+      "Original"
+    ],
+    [
+      "Uniform",
+      "Prior"
+    ],
+    [
+      "Uniform",
+      "Public"
+    ],
+    [
+      "Optimized",
+      "Original"
+    ],
+    [
+      "Optimized",
+      "Prior"
+    ],
+    [
+      "Optimized",
+      "Top3"
+    ],
+    [
+      "Optimized",
+      "Nonprivate"
+    ]
+  ],
+  "main": "Optimized minus Prior by margin; Uniform minus Original within model; decoder degradation at measured TV; downstream tests per task and metric, Holm within family"
+}

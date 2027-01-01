@@ -1,0 +1,651 @@
+% Requires graphicx and booktabs
+\paragraph{Experimental setup} We use a finite prior over 128 complementary balanced worlds with fixed demonstration groups. A session draws one world and shares its information budget across 100 decisions. We use five batches of 400 sessions and 10,000 paired bootstrap draws. Query intervals condition on frozen allocations. The protection concerns group membership only.
+\paragraph{Results}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & macro\_f1 \\
+\midrule
+AG News & Entropy & 67.6380 & 67.7142 \\
+AG News & Inverse & 67.6308 & 67.6988 \\
+AG News & Nonprivate & 63.2032 & 62.9457 \\
+AG News & Optimized & 67.6570 & 67.7227 \\
+AG News & Original & 48.5173 & 48.6043 \\
+AG News & Prior & 67.5000 & 67.6699 \\
+AG News & Public & 69.5000 & 68.9606 \\
+AG News & Top3 & 67.6088 & 67.6817 \\
+AG News & Uniform & 67.6870 & 67.7683 \\
+AG News & Weighted & 67.6700 & 67.7302 \\
+AG News & Zero & 44.0000 & 38.8257 \\
+BANKING77-10 & Entropy & 87.0187 & 86.0114 \\
+BANKING77-10 & Inverse & 87.0252 & 86.0113 \\
+BANKING77-10 & Nonprivate & 86.8640 & 85.7655 \\
+BANKING77-10 & Optimized & 87.0175 & 85.9774 \\
+BANKING77-10 & Original & 84.6060 & 83.5851 \\
+BANKING77-10 & Prior & 87.0000 & 85.9935 \\
+BANKING77-10 & Public & 83.5000 & 81.8088 \\
+BANKING77-10 & Top3 & 87.0375 & 86.0234 \\
+BANKING77-10 & Uniform & 87.0000 & 85.9935 \\
+BANKING77-10 & Weighted & 87.0042 & 85.9970 \\
+BANKING77-10 & Zero & 83.5000 & 83.5113 \\
+\bottomrule
+\end{tabular}
+}\caption{Cross-task accuracy (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & macro\_f1 \\
+\midrule
+CommonsenseQA & Entropy & 73.2827 & -- \\
+CommonsenseQA & Inverse & 73.2715 & -- \\
+CommonsenseQA & Nonprivate & 73.7285 & -- \\
+CommonsenseQA & Optimized & 73.3118 & -- \\
+CommonsenseQA & Original & 74.9630 & -- \\
+CommonsenseQA & Prior & 73.5000 & -- \\
+CommonsenseQA & Public & 75.0000 & -- \\
+CommonsenseQA & Top3 & 73.3330 & -- \\
+CommonsenseQA & Uniform & 73.2535 & -- \\
+CommonsenseQA & Weighted & 73.2493 & -- \\
+CommonsenseQA & Zero & 75.5000 & -- \\
+SST-2 & Entropy & 91.0067 & 90.8940 \\
+SST-2 & Inverse & 91.0018 & 90.8891 \\
+SST-2 & Nonprivate & 90.7303 & 90.6172 \\
+SST-2 & Optimized & 90.9853 & 90.8725 \\
+SST-2 & Original & 87.2140 & 87.0788 \\
+SST-2 & Prior & 90.5000 & 90.3779 \\
+SST-2 & Public & 92.5000 & 92.3946 \\
+SST-2 & Top3 & 91.0385 & 90.9278 \\
+SST-2 & Uniform & 90.9975 & 90.8845 \\
+SST-2 & Weighted & 90.9863 & 90.8735 \\
+SST-2 & Zero & 84.0000 & 83.4407 \\
+\bottomrule
+\end{tabular}
+}\caption{Cross-task accuracy (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+AG News & 60 & Entropy & 81.6062 & 0.1154 \\
+AG News & 60 & Inverse & 81.6543 & 0.1155 \\
+AG News & 60 & Nonprivate & 100.0000 & 0.0000 \\
+AG News & 60 & Optimized & 81.7078 & 0.1159 \\
+AG News & 60 & Original & 53.2413 & 0.0689 \\
+AG News & 60 & Prior & 81.5860 & 0.1176 \\
+AG News & 60 & Public & 67.8907 & 0.1250 \\
+AG News & 60 & Top3 & 81.7005 & 0.1164 \\
+AG News & 60 & Uniform & 81.6122 & 0.1157 \\
+AG News & 60 & Weighted & 81.7182 & 0.1158 \\
+AG News & 60 & Zero & 47.2625 & 0.1409 \\
+BANKING77-10 & 60 & Entropy & 96.1485 & 0.0243 \\
+BANKING77-10 & 60 & Inverse & 96.1598 & 0.0246 \\
+BANKING77-10 & 60 & Nonprivate & 100.0000 & 0.0000 \\
+BANKING77-10 & 60 & Optimized & 96.1842 & 0.0256 \\
+BANKING77-10 & 60 & Original & 89.1105 & 0.0355 \\
+BANKING77-10 & 60 & Prior & 96.1480 & 0.0243 \\
+BANKING77-10 & 60 & Public & 88.5340 & 0.0226 \\
+BANKING77-10 & 60 & Top3 & 96.1730 & 0.0251 \\
+BANKING77-10 & 60 & Uniform & 96.1480 & 0.0243 \\
+BANKING77-10 & 60 & Weighted & 96.1483 & 0.0243 \\
+BANKING77-10 & 60 & Zero & 83.9688 & 0.0250 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+CommonsenseQA & 60 & Entropy & 98.3358 & 0.0163 \\
+CommonsenseQA & 60 & Inverse & 98.3505 & 0.0162 \\
+CommonsenseQA & 60 & Nonprivate & 100.0000 & 0.0000 \\
+CommonsenseQA & 60 & Optimized & 98.3743 & 0.0164 \\
+CommonsenseQA & 60 & Original & 94.4153 & 0.0263 \\
+CommonsenseQA & 60 & Prior & 98.3185 & 0.0148 \\
+CommonsenseQA & 60 & Public & 95.6060 & 0.0176 \\
+CommonsenseQA & 60 & Top3 & 98.3528 & 0.0164 \\
+CommonsenseQA & 60 & Uniform & 98.3325 & 0.0162 \\
+CommonsenseQA & 60 & Weighted & 98.3618 & 0.0163 \\
+CommonsenseQA & 60 & Zero & 87.2290 & 0.0166 \\
+SAMSum & 60 & Centroid & 6.9705 & 0.0304 \\
+SAMSum & 60 & Entropy & 87.1690 & 0.0690 \\
+SAMSum & 60 & Inverse & 87.1580 & 0.0684 \\
+SAMSum & 60 & Mean & 1.6940 & 0.0281 \\
+SAMSum & 60 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum & 60 & Optimized & 87.2075 & 0.0685 \\
+SAMSum & 60 & Original & 62.3610 & 0.0874 \\
+SAMSum & 60 & Prior & 87.1285 & 0.0693 \\
+SAMSum & 60 & Semantic & 87.1285 & 0.0693 \\
+SAMSum & 60 & Top3 & 87.1930 & 0.0684 \\
+SAMSum & 60 & Uniform & 87.1480 & 0.0689 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SAMSum & 60 & Weighted & 87.2405 & 0.0692 \\
+SAMSum-dev & 55 & Active & 87.0165 & 0.0576 \\
+SAMSum-dev & 55 & Entropy & 87.0150 & 0.0574 \\
+SAMSum-dev & 55 & Inverse & 87.0340 & 0.0575 \\
+SAMSum-dev & 55 & Matched & 87.0215 & 0.0576 \\
+SAMSum-dev & 55 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum-dev & 55 & Optimized & 87.0560 & 0.0576 \\
+SAMSum-dev & 55 & Original & 64.0435 & 0.0832 \\
+SAMSum-dev & 55 & Prior & 87.0215 & 0.0576 \\
+SAMSum-dev & 55 & Random3 & 87.0205 & 0.0575 \\
+SAMSum-dev & 55 & Semantic & 87.0085 & 0.0578 \\
+SAMSum-dev & 55 & Top1 & 87.0555 & 0.0578 \\
+SAMSum-dev & 55 & Top10 & 87.0280 & 0.0577 \\
+SAMSum-dev & 55 & Top3 & 87.0365 & 0.0583 \\
+SAMSum-dev & 55 & Top5 & 87.0320 & 0.0578 \\
+SAMSum-dev & 55 & Uniform & 87.0215 & 0.0576 \\
+SAMSum-dev & 55 & Weighted & 87.0165 & 0.0576 \\
+SAMSum-dev & 60 & Active & 87.0140 & 0.0576 \\
+SAMSum-dev & 60 & Entropy & 87.0280 & 0.0575 \\
+SAMSum-dev & 60 & Inverse & 87.0155 & 0.0575 \\
+SAMSum-dev & 60 & Matched & 87.0150 & 0.0574 \\
+SAMSum-dev & 60 & Nonprivate & 100.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SAMSum-dev & 60 & Optimized & 87.0995 & 0.0583 \\
+SAMSum-dev & 60 & Original & 64.5090 & 0.0829 \\
+SAMSum-dev & 60 & Prior & 87.0215 & 0.0576 \\
+SAMSum-dev & 60 & Random3 & 87.0155 & 0.0575 \\
+SAMSum-dev & 60 & Semantic & 87.0085 & 0.0578 \\
+SAMSum-dev & 60 & Top1 & 87.0880 & 0.0579 \\
+SAMSum-dev & 60 & Top10 & 87.0575 & 0.0583 \\
+SAMSum-dev & 60 & Top3 & 87.0760 & 0.0581 \\
+SAMSum-dev & 60 & Top5 & 87.0785 & 0.0577 \\
+SAMSum-dev & 60 & Uniform & 87.0170 & 0.0575 \\
+SAMSum-dev & 60 & Weighted & 87.0140 & 0.0576 \\
+SAMSum-dev & 65 & Active & 87.0110 & 0.0575 \\
+SAMSum-dev & 65 & Entropy & 87.0240 & 0.0578 \\
+SAMSum-dev & 65 & Inverse & 87.0400 & 0.0577 \\
+SAMSum-dev & 65 & Matched & 87.0075 & 0.0575 \\
+SAMSum-dev & 65 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum-dev & 65 & Optimized & 87.1085 & 0.0586 \\
+SAMSum-dev & 65 & Original & 65.0585 & 0.0843 \\
+SAMSum-dev & 65 & Prior & 87.0215 & 0.0576 \\
+SAMSum-dev & 65 & Random3 & 87.0145 & 0.0580 \\
+SAMSum-dev & 65 & Semantic & 87.0085 & 0.0578 \\
+SAMSum-dev & 65 & Top1 & 87.1455 & 0.0584 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SAMSum-dev & 65 & Top10 & 87.0575 & 0.0590 \\
+SAMSum-dev & 65 & Top3 & 87.1265 & 0.0580 \\
+SAMSum-dev & 65 & Top5 & 87.0955 & 0.0586 \\
+SAMSum-dev & 65 & Uniform & 87.0245 & 0.0577 \\
+SAMSum-dev & 65 & Weighted & 87.1455 & 0.0584 \\
+SAMSum-dev & 75 & Active & 87.0205 & 0.0579 \\
+SAMSum-dev & 75 & Entropy & 87.0470 & 0.0577 \\
+SAMSum-dev & 75 & Inverse & 87.0875 & 0.0585 \\
+SAMSum-dev & 75 & Matched & 87.0250 & 0.0571 \\
+SAMSum-dev & 75 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum-dev & 75 & Optimized & 87.2245 & 0.0591 \\
+SAMSum-dev & 75 & Original & 66.1355 & 0.0844 \\
+SAMSum-dev & 75 & Prior & 87.0215 & 0.0576 \\
+SAMSum-dev & 75 & Random3 & 87.0590 & 0.0584 \\
+SAMSum-dev & 75 & Semantic & 87.0085 & 0.0578 \\
+SAMSum-dev & 75 & Top1 & 87.2375 & 0.0591 \\
+SAMSum-dev & 75 & Top10 & 87.2190 & 0.0601 \\
+SAMSum-dev & 75 & Top3 & 87.2265 & 0.0584 \\
+SAMSum-dev & 75 & Top5 & 87.2015 & 0.0590 \\
+SAMSum-dev & 75 & Uniform & 87.0250 & 0.0571 \\
+SAMSum-dev & 75 & Weighted & 87.2400 & 0.0584 \\
+SAMSum-dev & 90 & Active & 87.0925 & 0.0582 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SAMSum-dev & 90 & Entropy & 87.1260 & 0.0595 \\
+SAMSum-dev & 90 & Inverse & 87.1915 & 0.0594 \\
+SAMSum-dev & 90 & Matched & 87.0650 & 0.0579 \\
+SAMSum-dev & 90 & Nonprivate & 100.0000 & 0.0000 \\
+SAMSum-dev & 90 & Optimized & 87.5245 & 0.0615 \\
+SAMSum-dev & 90 & Original & 67.9620 & 0.0851 \\
+SAMSum-dev & 90 & Prior & 87.0215 & 0.0576 \\
+SAMSum-dev & 90 & Random3 & 87.2015 & 0.0594 \\
+SAMSum-dev & 90 & Semantic & 87.0085 & 0.0578 \\
+SAMSum-dev & 90 & Top1 & 87.4440 & 0.0596 \\
+SAMSum-dev & 90 & Top10 & 87.4705 & 0.0621 \\
+SAMSum-dev & 90 & Top3 & 87.4105 & 0.0588 \\
+SAMSum-dev & 90 & Top5 & 87.3765 & 0.0598 \\
+SAMSum-dev & 90 & Uniform & 87.0705 & 0.0575 \\
+SAMSum-dev & 90 & Weighted & 87.4855 & 0.0606 \\
+SST-2 & 60 & Entropy & 96.5230 & 0.0322 \\
+SST-2 & 60 & Inverse & 96.5440 & 0.0323 \\
+SST-2 & 60 & Nonprivate & 100.0000 & 0.0000 \\
+SST-2 & 60 & Optimized & 96.5605 & 0.0322 \\
+SST-2 & 60 & Original & 90.2998 & 0.0355 \\
+SST-2 & 60 & Prior & 96.4838 & 0.0328 \\
+SST-2 & 60 & Public & 90.3473 & 0.0524 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrr}
+\toprule
+task & bound & method & fidelity & mcse \\
+\midrule
+SST-2 & 60 & Top3 & 96.5397 & 0.0322 \\
+SST-2 & 60 & Uniform & 96.5067 & 0.0322 \\
+SST-2 & 60 & Weighted & 96.5645 & 0.0322 \\
+SST-2 & 60 & Zero & 79.5847 & 0.0499 \\
+\bottomrule
+\end{tabular}
+}\caption{Decision fidelity (percent)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+SST-2 & 1 & 60 & Uniform & Original & 5.9495 & 5.8190 & 6.0810 & 3.4525 & 8.6566 & 0.0014 & 0.0014 \\
+SST-2 & 1 & 60 & Uniform & Prior & 0.0110 & -0.0195 & 0.0420 & 0.0000 & 0.0330 & 1.0000 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Uniform & 0.0485 & 0.0180 & 0.0785 & 0.0000 & 0.1455 & 0.0054 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Prior & 0.0595 & 0.0290 & 0.0890 & 0.0000 & 0.1785 & 0.0024 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Top3 & 0.0035 & -0.0240 & 0.0305 & -0.0010 & 0.0115 & 1.0000 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Weighted & -0.0065 & -0.0100 & -0.0030 & -0.0195 & 0.0000 & 0.0014 & 1.0000 \\
+SST-2 & 1 & 60 & Optimized & Nonprivate & 1.2690 & 1.1705 & 1.3695 & -0.2695 & 2.7705 & 0.0014 & 0.6215 \\
+SST-2 & 2 & 60 & Uniform & Original & 6.4645 & 6.3370 & 6.5930 & 3.8775 & 9.3541 & 0.0014 & 0.0014 \\
+SST-2 & 2 & 60 & Uniform & Prior & 0.0350 & 0.0045 & 0.0650 & 0.0000 & 0.1050 & 0.0792 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Uniform & 0.0590 & 0.0260 & 0.0915 & 0.0000 & 0.1770 & 0.0016 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Prior & 0.0940 & 0.0630 & 0.1240 & 0.0000 & 0.2820 & 0.0014 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Top3 & 0.0380 & 0.0015 & 0.0750 & -0.0200 & 0.1440 & 0.0900 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Weighted & -0.0015 & -0.0035 & 0.0000 & -0.0045 & 0.0000 & 0.1086 & 1.0000 \\
+SST-2 & 2 & 60 & Optimized & Nonprivate & -0.7590 & -0.8765 & -0.6395 & -2.7050 & 1.0275 & 0.0014 & 1.0000 \\
+AG News & 1 & 60 & Uniform & Original & 29.1890 & 28.8200 & 29.5575 & 25.4140 & 32.9120 & 0.0014 & 0.0014 \\
+AG News & 1 & 60 & Uniform & Prior & 0.0010 & -0.0595 & 0.0620 & -0.0370 & 0.0405 & 1.0000 & 1.0000 \\
+AG News & 1 & 60 & Optimized & Uniform & 0.1200 & 0.0505 & 0.1895 & -0.0005 & 0.2885 & 0.0056 & 0.2460 \\
+AG News & 1 & 60 & Optimized & Prior & 0.1210 & 0.0525 & 0.1885 & 0.0120 & 0.2915 & 0.0030 & 0.0960 \\
+AG News & 1 & 60 & Optimized & Top3 & 0.0045 & -0.0410 & 0.0500 & -0.0550 & 0.0715 & 1.0000 & 1.0000 \\
+AG News & 1 & 60 & Optimized & Weighted & -0.0120 & -0.0565 & 0.0320 & -0.0445 & 0.0170 & 1.0000 & 1.0000 \\
+AG News & 1 & 60 & Optimized & Nonprivate & 3.6660 & 3.4750 & 3.8540 & 0.0150 & 7.3415 & 0.0014 & 0.2460 \\
+AG News & 2 & 60 & Uniform & Original & 27.5530 & 27.1955 & 27.8950 & 23.8985 & 31.1436 & 0.0014 & 0.0014 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+AG News & 2 & 60 & Uniform & Prior & 0.0515 & 0.0045 & 0.0985 & -0.0130 & 0.1480 & 0.1044 & 0.6497 \\
+AG News & 2 & 60 & Optimized & Uniform & 0.0710 & 0.0150 & 0.1260 & -0.0010 & 0.1645 & 0.0528 & 0.2776 \\
+AG News & 2 & 60 & Optimized & Prior & 0.1225 & 0.0735 & 0.1700 & 0.0005 & 0.2960 & 0.0014 & 0.1790 \\
+AG News & 2 & 60 & Optimized & Top3 & 0.0100 & -0.0040 & 0.0240 & -0.0020 & 0.0315 & 0.3332 & 0.7943 \\
+AG News & 2 & 60 & Optimized & Weighted & -0.0090 & -0.0235 & 0.0055 & -0.0290 & 0.0020 & 0.3332 & 0.7943 \\
+AG News & 2 & 60 & Optimized & Nonprivate & 5.2415 & 5.0280 & 5.4590 & 1.4534 & 8.9507 & 0.0014 & 0.0444 \\
+CommonsenseQA & 1 & 60 & Uniform & Original & 3.9865 & 3.9065 & 4.0705 & 1.8300 & 6.4615 & 0.0014 & 0.0014 \\
+CommonsenseQA & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Uniform & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Prior & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Top3 & 0.0065 & -0.0040 & 0.0170 & -0.0075 & 0.0270 & 0.5135 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Weighted & 0.0110 & 0.0010 & 0.0210 & 0.0000 & 0.0330 & 0.1490 & 1.0000 \\
+CommonsenseQA & 1 & 60 & Optimized & Nonprivate & -0.7110 & -0.7480 & -0.6730 & -1.5861 & -0.0010 & 0.0014 & 0.2976 \\
+CommonsenseQA & 2 & 60 & Uniform & Original & 3.8480 & 3.7650 & 3.9325 & 1.6864 & 6.3031 & 0.0014 & 0.0014 \\
+CommonsenseQA & 2 & 60 & Uniform & Prior & 0.0280 & -0.0020 & 0.0585 & 0.0000 & 0.0840 & 0.1602 & 1.0000 \\
+CommonsenseQA & 2 & 60 & Optimized & Uniform & 0.0725 & 0.0385 & 0.1060 & 0.0000 & 0.2155 & 0.0014 & 1.0000 \\
+CommonsenseQA & 2 & 60 & Optimized & Prior & 0.1005 & 0.0680 & 0.1330 & 0.0000 & 0.2995 & 0.0014 & 1.0000 \\
+CommonsenseQA & 2 & 60 & Optimized & Top3 & 0.0365 & 0.0000 & 0.0740 & 0.0000 & 0.1090 & 0.1602 & 1.0000 \\
+CommonsenseQA & 2 & 60 & Optimized & Weighted & 0.0140 & -0.0175 & 0.0445 & 0.0000 & 0.0400 & 0.3912 & 1.0000 \\
+CommonsenseQA & 2 & 60 & Optimized & Nonprivate & -0.1225 & -0.1795 & -0.0640 & -1.2355 & 0.9240 & 0.0014 & 1.0000 \\
+BANKING77-10 & 1 & 60 & Uniform & Original & 6.5255 & 6.4155 & 6.6360 & 3.7014 & 9.5986 & 0.0014 & 0.0014 \\
+BANKING77-10 & 1 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+BANKING77-10 & 1 & 60 & Optimized & Uniform & 0.0335 & 0.0115 & 0.0560 & 0.0000 & 0.1005 & 0.0140 & 1.0000 \\
+BANKING77-10 & 1 & 60 & Optimized & Prior & 0.0335 & 0.0115 & 0.0560 & 0.0000 & 0.1005 & 0.0140 & 1.0000 \\
+BANKING77-10 & 1 & 60 & Optimized & Top3 & 0.0215 & -0.0025 & 0.0460 & -0.0030 & 0.0670 & 0.1704 & 1.0000 \\
+BANKING77-10 & 1 & 60 & Optimized & Weighted & 0.0340 & 0.0120 & 0.0565 & 0.0000 & 0.1020 & 0.0140 & 1.0000 \\
+BANKING77-10 & 1 & 60 & Optimized & Nonprivate & 0.7555 & 0.6940 & 0.8165 & -0.5346 & 2.2326 & 0.0014 & 1.0000 \\
+BANKING77-10 & 2 & 60 & Uniform & Original & 7.5495 & 7.4220 & 7.6755 & 4.6014 & 10.7035 & 0.0014 & 0.0014 \\
+BANKING77-10 & 2 & 60 & Uniform & Prior & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+BANKING77-10 & 2 & 60 & Optimized & Uniform & 0.0390 & 0.0120 & 0.0675 & 0.0000 & 0.1070 & 0.0290 & 0.5807 \\
+BANKING77-10 & 2 & 60 & Optimized & Prior & 0.0390 & 0.0120 & 0.0675 & 0.0000 & 0.1070 & 0.0290 & 0.5807 \\
+BANKING77-10 & 2 & 60 & Optimized & Top3 & 0.0010 & -0.0210 & 0.0230 & -0.0335 & 0.0445 & 1.0000 & 1.0000 \\
+BANKING77-10 & 2 & 60 & Optimized & Weighted & 0.0380 & 0.0110 & 0.0665 & 0.0000 & 0.1035 & 0.0290 & 0.5807 \\
+BANKING77-10 & 2 & 60 & Optimized & Nonprivate & -0.4485 & -0.5270 & -0.3660 & -2.2635 & 1.3395 & 0.0014 & 1.0000 \\
+SAMSum-dev & 1 & 60 & Uniform & Original & 22.5080 & 22.3060 & 22.7020 & 18.5184 & 26.6588 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 60 & Uniform & Prior & -0.0045 & -0.0190 & 0.0100 & -0.0120 & 0.0000 & 0.5583 & 0.5339 \\
+SAMSum-dev & 1 & 60 & Optimized & Uniform & 0.0825 & 0.0430 & 0.1230 & 0.0000 & 0.2070 & 0.0030 & 0.5087 \\
+SAMSum-dev & 1 & 60 & Optimized & Prior & 0.0780 & 0.0395 & 0.1180 & 0.0000 & 0.1965 & 0.0030 & 0.5087 \\
+SAMSum-dev & 1 & 60 & Optimized & Top3 & 0.0235 & -0.0010 & 0.0485 & 0.0000 & 0.0550 & 0.1300 & 0.5087 \\
+SAMSum-dev & 1 & 60 & Optimized & Weighted & 0.0855 & 0.0455 & 0.1280 & 0.0000 & 0.2115 & 0.0024 & 0.5087 \\
+SAMSum-dev & 1 & 60 & Optimized & Nonprivate & -0.0128 & -0.0206 & -0.0052 & -0.1736 & 0.1542 & 0.0030 & 0.8339 \\
+SAMSum-dev & 1 & 55 & Uniform & Original & 22.9780 & 22.7725 & 23.1785 & 18.8965 & 27.1976 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 55 & Uniform & Prior & 0.0000 & -0.0015 & 0.0015 & 0.0000 & 0.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 1 & 55 & Optimized & Uniform & 0.0345 & 0.0080 & 0.0610 & 0.0000 & 0.1015 & 0.0496 & 0.5087 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+SAMSum-dev & 1 & 55 & Optimized & Prior & 0.0345 & 0.0080 & 0.0610 & 0.0000 & 0.1015 & 0.0496 & 0.5087 \\
+SAMSum-dev & 1 & 55 & Optimized & Top3 & 0.0195 & -0.0055 & 0.0435 & 0.0000 & 0.0465 & 0.2476 & 0.5087 \\
+SAMSum-dev & 1 & 55 & Optimized & Weighted & 0.0395 & 0.0130 & 0.0660 & 0.0000 & 0.1145 & 0.0270 & 0.5087 \\
+SAMSum-dev & 1 & 55 & Optimized & Nonprivate & -0.0593 & -0.0665 & -0.0522 & -0.2729 & 0.1364 & 0.0014 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Uniform & Original & 21.9660 & 21.7590 & 22.1650 & 18.0639 & 26.0190 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 65 & Uniform & Prior & 0.0030 & -0.0195 & 0.0255 & -0.0030 & 0.0120 & 0.8199 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Uniform & 0.0840 & 0.0375 & 0.1315 & 0.0035 & 0.1910 & 0.0030 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Prior & 0.0870 & 0.0415 & 0.1330 & 0.0025 & 0.2000 & 0.0014 & 0.1932 \\
+SAMSum-dev & 1 & 65 & Optimized & Top3 & -0.0180 & -0.0555 & 0.0205 & -0.0990 & 0.0670 & 0.7171 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Weighted & -0.0370 & -0.0760 & 0.0025 & -0.1690 & 0.0620 & 0.1998 & 1.0000 \\
+SAMSum-dev & 1 & 65 & Optimized & Nonprivate & -0.0116 & -0.0191 & -0.0043 & -0.1720 & 0.1554 & 0.0128 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Uniform & Original & 20.8895 & 20.6880 & 21.0855 & 17.1480 & 24.7392 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 75 & Uniform & Prior & 0.0035 & -0.0310 & 0.0365 & -0.0065 & 0.0200 & 1.0000 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Optimized & Uniform & 0.1995 & 0.1410 & 0.2570 & 0.0135 & 0.4475 & 0.0014 & 0.0444 \\
+SAMSum-dev & 1 & 75 & Optimized & Prior & 0.2030 & 0.1485 & 0.2575 & 0.0120 & 0.4575 & 0.0014 & 0.0580 \\
+SAMSum-dev & 1 & 75 & Optimized & Top3 & -0.0020 & -0.0440 & 0.0400 & -0.1680 & 0.2105 & 1.0000 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Optimized & Weighted & -0.0155 & -0.0560 & 0.0255 & -0.1865 & 0.1730 & 1.0000 & 1.0000 \\
+SAMSum-dev & 1 & 75 & Optimized & Nonprivate & -0.0022 & -0.0098 & 0.0052 & -0.1595 & 0.1642 & 1.0000 & 1.0000 \\
+SAMSum-dev & 1 & 90 & Uniform & Original & 19.1085 & 18.9105 & 19.3055 & 15.6355 & 22.6605 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 90 & Uniform & Prior & 0.0490 & 0.0045 & 0.0930 & 0.0035 & 0.1145 & 0.0648 & 0.0720 \\
+SAMSum-dev & 1 & 90 & Optimized & Uniform & 0.4540 & 0.3820 & 0.5250 & 0.1745 & 0.7880 & 0.0014 & 0.0014 \\
+SAMSum-dev & 1 & 90 & Optimized & Prior & 0.5030 & 0.4345 & 0.5710 & 0.1890 & 0.8745 & 0.0014 & 0.0020 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrllrrrrrrr}
+\toprule
+task & block & bound & a & b & effect & lo & hi & qlo & qhi & p\_holm & qp\_holm \\
+\midrule
+SAMSum-dev & 1 & 90 & Optimized & Top3 & 0.1140 & 0.0480 & 0.1790 & -0.1865 & 0.4175 & 0.0024 & 1.0000 \\
+SAMSum-dev & 1 & 90 & Optimized & Weighted & 0.0390 & -0.0200 & 0.0985 & -0.2575 & 0.3095 & 0.1936 & 1.0000 \\
+SAMSum-dev & 1 & 90 & Optimized & Nonprivate & 0.0247 & 0.0169 & 0.0322 & -0.1219 & 0.1848 & 0.0014 & 1.0000 \\
+SAMSum & 1 & 60 & Uniform & Original & 24.7870 & 24.5675 & 25.0010 & 20.5615 & 28.9430 & 0.0014 & 0.0014 \\
+SAMSum & 1 & 60 & Uniform & Prior & 0.0195 & -0.0075 & 0.0470 & -0.0050 & 0.0570 & 0.4914 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Uniform & 0.0595 & 0.0125 & 0.1050 & -0.0020 & 0.1620 & 0.0480 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Prior & 0.0790 & 0.0310 & 0.1255 & -0.0070 & 0.2190 & 0.0060 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Top3 & 0.0145 & -0.0350 & 0.0630 & -0.0275 & 0.0710 & 0.5835 & 1.0000 \\
+SAMSum & 1 & 60 & Optimized & Weighted & -0.0330 & -0.0800 & 0.0135 & -0.0925 & 0.0000 & 0.4914 & 0.5591 \\
+SAMSum & 1 & 60 & Optimized & Nonprivate & 0.0147 & 0.0075 & 0.0219 & -0.1458 & 0.1800 & 0.0014 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Bayesian contrasts (percentage or ROUGE points). Fixed-session and conditional query intervals are separate.}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+AG News & 60 & Entropy & 0.0201 & 80.0000 & 0.0304 & 0.0810 & 0.1265 \\
+AG News & 60 & Inverse & 0.0201 & 80.0000 & 0.0861 & 0.2324 & 0.3304 \\
+AG News & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+AG News & 60 & Optimized & 0.0200 & 4.0000 & 0.4325 & 0.8925 & 0.9925 \\
+AG News & 60 & Original & 0.0161 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+AG News & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+AG News & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+AG News & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+AG News & 60 & Uniform & 0.0161 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+AG News & 60 & Weighted & 0.0201 & 4.5000 & 0.3940 & 0.8963 & 0.9972 \\
+AG News & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+BANKING77-10 & 60 & Entropy & 0.0201 & 20.5000 & 0.1233 & 0.3238 & 0.4808 \\
+BANKING77-10 & 60 & Inverse & 0.0201 & 20.5000 & 0.1487 & 0.3675 & 0.5302 \\
+BANKING77-10 & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+BANKING77-10 & 60 & Optimized & 0.0193 & 1.5000 & 0.8600 & 0.9600 & 0.9600 \\
+BANKING77-10 & 60 & Original & 0.0041 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+BANKING77-10 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+BANKING77-10 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+BANKING77-10 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+BANKING77-10 & 60 & Uniform & 0.0041 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+BANKING77-10 & 60 & Weighted & 0.0201 & 20.5000 & 0.0495 & 0.1486 & 0.2476 \\
+BANKING77-10 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+CommonsenseQA & 60 & Entropy & 0.0201 & 11.5000 & 0.1710 & 0.4849 & 0.7002 \\
+CommonsenseQA & 60 & Inverse & 0.0201 & 11.5000 & 0.3489 & 0.5875 & 0.7046 \\
+CommonsenseQA & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Optimized & 0.0200 & 1.5000 & 0.9025 & 0.9925 & 0.9925 \\
+CommonsenseQA & 60 & Original & 0.0023 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+CommonsenseQA & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+CommonsenseQA & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+CommonsenseQA & 60 & Uniform & 0.0023 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+CommonsenseQA & 60 & Weighted & 0.0201 & 6.0000 & 0.5455 & 0.6364 & 0.7273 \\
+CommonsenseQA & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Centroid & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Entropy & 0.0201 & 67.0000 & 0.0418 & 0.1174 & 0.1881 \\
+SAMSum & 60 & Inverse & 0.0201 & 67.0000 & 0.0931 & 0.2266 & 0.3326 \\
+SAMSum & 60 & Mean & 0.0201 & -- & -- & -- & -- \\
+SAMSum & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Optimized & 0.0197 & 3.0000 & 0.4300 & 0.9800 & 0.9800 \\
+SAMSum & 60 & Original & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum & 60 & Uniform & 0.0135 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum & 60 & Weighted & 0.0201 & 2.0000 & 0.9342 & 1.0000 & 1.0000 \\
+SAMSum-dev & 55 & Active & 0.0050 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 55 & Entropy & 0.0050 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
+SAMSum-dev & 55 & Inverse & 0.0050 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
+SAMSum-dev & 55 & Matched & 0.0031 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 55 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 55 & Optimized & 0.0049 & 2.0000 & 0.9650 & 0.9850 & 0.9850 \\
+SAMSum-dev & 55 & Original & 0.0031 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 55 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 55 & Random3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 55 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 55 & Top1 & 0.0050 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 55 & Top10 & 0.0050 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
+SAMSum-dev & 55 & Top3 & 0.0050 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 55 & Top5 & 0.0050 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
+SAMSum-dev & 55 & Uniform & 0.0031 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 55 & Weighted & 0.0050 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 60 & Active & 0.0201 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 60 & Entropy & 0.0201 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
+SAMSum-dev & 60 & Inverse & 0.0201 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
+SAMSum-dev & 60 & Matched & 0.0125 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum-dev & 60 & Optimized & 0.0198 & 3.0000 & 0.4850 & 0.9850 & 0.9850 \\
+SAMSum-dev & 60 & Original & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 60 & Random3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 60 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 60 & Top1 & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 60 & Top10 & 0.0201 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
+SAMSum-dev & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 60 & Top5 & 0.0201 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
+SAMSum-dev & 60 & Uniform & 0.0125 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 60 & Weighted & 0.0201 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 65 & Active & 0.0457 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 65 & Entropy & 0.0457 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
+SAMSum-dev & 65 & Inverse & 0.0457 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
+SAMSum-dev & 65 & Matched & 0.0283 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 65 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 65 & Optimized & 0.0457 & 4.0000 & 0.6550 & 0.9150 & 1.0000 \\
+SAMSum-dev & 65 & Original & 0.0283 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 65 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 65 & Random3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 65 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 65 & Top1 & 0.0457 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum-dev & 65 & Top10 & 0.0457 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
+SAMSum-dev & 65 & Top3 & 0.0457 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 65 & Top5 & 0.0457 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
+SAMSum-dev & 65 & Uniform & 0.0283 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 65 & Weighted & 0.0457 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 75 & Active & 0.1308 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+SAMSum-dev & 75 & Entropy & 0.1308 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
+SAMSum-dev & 75 & Inverse & 0.1308 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
+SAMSum-dev & 75 & Matched & 0.0811 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 75 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 75 & Optimized & 0.1308 & 5.0000 & 0.5350 & 0.7950 & 1.0000 \\
+SAMSum-dev & 75 & Original & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 75 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 75 & Random3 & 0.1308 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 75 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 75 & Top1 & 0.1308 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 75 & Top10 & 0.1308 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
+SAMSum-dev & 75 & Top3 & 0.1308 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 75 & Top5 & 0.1308 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
+SAMSum-dev & 75 & Uniform & 0.0811 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 75 & Weighted & 0.1308 & 3.0000 & 0.6034 & 1.0000 & 1.0000 \\
+SAMSum-dev & 90 & Active & 0.3681 & 62.0000 & 0.0161 & 0.0484 & 0.0806 \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SAMSum-dev & 90 & Entropy & 0.3681 & 62.0000 & 0.0480 & 0.1353 & 0.2016 \\
+SAMSum-dev & 90 & Inverse & 0.3681 & 62.0000 & 0.0946 & 0.2469 & 0.3197 \\
+SAMSum-dev & 90 & Matched & 0.2282 & 62.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 90 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 90 & Optimized & 0.3681 & 8.0000 & 0.1700 & 0.4650 & 0.7100 \\
+SAMSum-dev & 90 & Original & 0.2282 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 90 & Prior & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 90 & Random3 & 0.3681 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 90 & Semantic & 0.0000 & -- & -- & -- & -- \\
+SAMSum-dev & 90 & Top1 & 0.3681 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SAMSum-dev & 90 & Top10 & 0.3681 & 10.0000 & 0.1000 & 0.3000 & 0.5000 \\
+SAMSum-dev & 90 & Top3 & 0.3681 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SAMSum-dev & 90 & Top5 & 0.3681 & 5.0000 & 0.2000 & 0.6000 & 1.0000 \\
+SAMSum-dev & 90 & Uniform & 0.2282 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SAMSum-dev & 90 & Weighted & 0.3681 & 5.0000 & 0.3776 & 0.8803 & 1.0000 \\
+SST-2 & 60 & Entropy & 0.0201 & 20.0000 & 0.0892 & 0.2575 & 0.4105 \\
+SST-2 & 60 & Inverse & 0.0201 & 20.0000 & 0.4016 & 0.5334 & 0.6219 \\
+SST-2 & 60 & Nonprivate & 0.0000 & -- & -- & -- & -- \\
+SST-2 & 60 & Optimized & 0.0176 & 1.0000 & 0.8725 & 0.8725 & 0.8725 \\
+SST-2 & 60 & Original & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Prior & 0.0000 & -- & -- & -- & -- \\
+SST-2 & 60 & Public & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrlrrrrr}
+\toprule
+task & bound & method & charged & positive & top1 & top3 & top5 \\
+\midrule
+SST-2 & 60 & Top3 & 0.0201 & 3.0000 & 0.3333 & 1.0000 & 1.0000 \\
+SST-2 & 60 & Uniform & 0.0040 & 100.0000 & 0.0100 & 0.0300 & 0.0500 \\
+SST-2 & 60 & Weighted & 0.0201 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+SST-2 & 60 & Zero & 0.0000 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+}\caption{Allocation and charged information (nats)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{llrr}
+\toprule
+task & method & utility & fidelity \\
+\midrule
+Round31 & Original & 29.6076 & 64.4860 \\
+Round31 & Prior & 29.6881 & 87.0215 \\
+Round31 & Uniform & 29.6993 & 87.0130 \\
+Round31 & Weighted & 29.7340 & 87.1005 \\
+Round31 & Optimized & 29.7451 & 87.1000 \\
+Round34 & Centroid & 28.0188 & 6.9705 \\
+Round34 & Entropy & 30.2763 & 87.1690 \\
+Round34 & Inverse & 30.2731 & 87.1580 \\
+Round34 & Mean & 27.7257 & 1.6940 \\
+Round34 & Nonprivate & 30.2536 & 100.0000 \\
+Round34 & Optimized & 30.2684 & 87.2075 \\
+Round34 & Original & 30.0910 & 62.3610 \\
+Round34 & Prior & 30.2573 & 87.1285 \\
+Round34 & Semantic & 30.2573 & 87.1285 \\
+Round34 & Top3 & 30.2874 & 87.1930 \\
+Round34 & Uniform & 30.2742 & 87.1480 \\
+Round34 & Weighted & 30.2813 & 87.2405 \\
+\bottomrule
+\end{tabular}
+}\caption{Independent SAMSum and historical reference}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrr}
+\toprule
+task & block & bound & seconds & queries \\
+\midrule
+SST-2 & 1 & 60 & 11.5773 & 100 \\
+SST-2 & 2 & 60 & 12.7717 & 100 \\
+AG News & 1 & 60 & 37.6866 & 100 \\
+AG News & 2 & 60 & 35.4911 & 100 \\
+CommonsenseQA & 1 & 60 & 9.2415 & 100 \\
+CommonsenseQA & 2 & 60 & 9.2645 & 100 \\
+BANKING77-10 & 1 & 60 & 11.7821 & 100 \\
+BANKING77-10 & 2 & 60 & 14.2255 & 100 \\
+SAMSum-dev & 1 & 60 & 124.5314 & 100 \\
+SAMSum-dev & 1 & 55 & 136.2194 & 100 \\
+SAMSum-dev & 1 & 65 & 115.7846 & 100 \\
+SAMSum-dev & 1 & 75 & 116.8182 & 100 \\
+SAMSum-dev & 1 & 90 & 117.9547 & 100 \\
+SAMSum & 1 & 60 & 199.7586 & 100 \\
+\bottomrule
+\end{tabular}
+}\caption{CPU evaluation time (seconds)}\end{table*}
+\begin{table*}\centering\small\resizebox{\textwidth}{!}{
+\begin{tabular}{lrrrrrr}
+\toprule
+task & bound & confidence & entropy & margin & support & unanimous \\
+\midrule
+AG News & 60 & 0.8173 & 0.4392 & 0.6711 & 2.4300 & 0.2000 \\
+BANKING77-10 & 60 & 0.9614 & 0.0886 & 0.9273 & 1.2950 & 0.7950 \\
+CommonsenseQA & 60 & 0.9831 & 0.0393 & 0.9662 & 1.1150 & 0.8850 \\
+SAMSum & 60 & 0.8709 & 0.3078 & 0.7660 & 2.1700 & 0.3300 \\
+SAMSum-dev & 55 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
+SAMSum-dev & 60 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
+SAMSum-dev & 65 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
+SAMSum-dev & 75 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
+SAMSum-dev & 90 & 0.8705 & 0.3194 & 0.7649 & 2.2300 & 0.3800 \\
+SST-2 & 60 & 0.9654 & 0.0780 & 0.9307 & 1.2000 & 0.8000 \\
+\bottomrule
+\end{tabular}
+}\caption{Prior confidence and support}\end{table*}
+Round 32 COMPLETED; The 60 percent sweep used 48 reference draws and fell back to equal active weights. Published Round 31 used 256 reference draws. See the separate replay audit.; Round 33 COMPLETED; Round 34 COMPLETED. AG News (60\%) across 2 available block(s), uniform MAP changed fidelity by +28.3710 pp and downstream utility by +19.1697 points versus noisy argmax. Optimized VOI changed fidelity by +0.1217 pp versus prior and +0.0072 pp versus Top-3. BANKING77-10 (60\%) across 2 available block(s), uniform MAP changed fidelity by +7.0375 pp and downstream utility by +2.3940 points versus noisy argmax. Optimized VOI changed fidelity by +0.0362 pp versus prior and +0.0112 pp versus Top-3. CommonsenseQA (60\%) across 2 available block(s), uniform MAP changed fidelity by +3.9173 pp and downstream utility by -1.7095 points versus noisy argmax. Optimized VOI changed fidelity by +0.0558 pp versus prior and +0.0215 pp versus Top-3. SAMSum (60\%) across 1 available block(s), uniform MAP changed fidelity by +24.7870 pp and downstream utility by +0.1832 points versus noisy argmax. Optimized VOI changed fidelity by +0.0790 pp versus prior and +0.0145 pp versus Top-3. SAMSum-dev (55\%) across 1 available block(s), uniform MAP changed fidelity by +22.9780 pp and downstream utility by +0.0801 points versus noisy argmax. Optimized VOI changed fidelity by +0.0345 pp versus prior and +0.0195 pp versus Top-3. SAMSum-dev (60\%) across 1 available block(s), uniform MAP changed fidelity by +22.5080 pp and downstream utility by +0.0900 points versus noisy argmax. Optimized VOI changed fidelity by +0.0780 pp versus prior and +0.0235 pp versus Top-3. SAMSum-dev (65\%) across 1 available block(s), uniform MAP changed fidelity by +21.9660 pp and downstream utility by +0.0980 points versus noisy argmax. Optimized VOI changed fidelity by +0.0870 pp versus prior and -0.0180 pp versus Top-3. SAMSum-dev (75\%) across 1 available block(s), uniform MAP changed fidelity by +20.8895 pp and downstream utility by +0.1149 points versus noisy argmax. Optimized VOI changed fidelity by +0.2030 pp versus prior and -0.0020 pp versus Top-3. SAMSum-dev (90\%) across 1 available block(s), uniform MAP changed fidelity by +19.1085 pp and downstream utility by +0.1245 points versus noisy argmax. Optimized VOI changed fidelity by +0.5030 pp versus prior and +0.1140 pp versus Top-3. SST-2 (60\%) across 2 available block(s), uniform MAP changed fidelity by +6.2070 pp and downstream utility by +3.7835 points versus noisy argmax. Optimized VOI changed fidelity by +0.0767 pp versus prior and +0.0207 pp versus Top-3.\paragraph{Discussion} Fidelity measures recovery of a non-private decision. Downstream accuracy and ROUGE use external references. Candidate counts vary with tasks and do not identify causal effects.

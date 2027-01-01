@@ -1,0 +1,58 @@
+[
+  {
+    "task": "SST-2",
+    "block": 1,
+    "bound": 60,
+    "seconds": 11.577330589294434,
+    "queries": 100
+  },
+  {
+    "task": "SST-2",
+    "block": 2,
+    "bound": 60,
+    "seconds": 12.771660804748535,
+    "queries": 100
+  },
+  {
+    "task": "AG News",
+    "block": 1,
+    "bound": 60,
+    "seconds": 37.68659448623657,
+    "queries": 100
+  },
+  {
+    "task": "AG News",
+    "block": 2,
+    "bound": 60,
+    "seconds": 35.49105095863342,
+    "queries": 100
+  },
+  {
+    "task": "CommonsenseQA",
+    "block": 1,
+    "bound": 60,
+    "seconds": 9.241527080535889,
+    "queries": 100
+  },
+  {
+    "task": "CommonsenseQA",
+    "block": 2,
+    "bound": 60,
+    "seconds": 9.264496564865112,
+    "queries": 100
+  },
+  {
+    "task": "BANKING77-10",
+    "block": 1,
+    "bound": 60,
+    "seconds": 11.782105684280396,
+    "queries": 100
+  },
+  {
+    "task": "BANKING77-10",
+    "block": 2,
+    "bound": 60,
+    "seconds": 14.225515127182007,
+    "queries": 100
+  }
+]

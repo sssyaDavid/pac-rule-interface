@@ -27,3 +27,16 @@ outputs/samsum/round31*/*.npz
 outputs/samsum/round31*/run.lock
 outputs/samsum/round31_smoke/
 __pycache__/
+
+# ACL local artifacts
+/logs/
+/outputs/**/round3[234]/local/
+/outputs/acl_joint_evaluation/*.lock
+/outputs/acl_joint_evaluation/progress.json
+/outputs/acl_joint_evaluation/hardware_manifest.json
+/outputs/**/round3[234]/environment.json
+/outputs/**/round3[234]/progress.json
+/outputs/acl_final_evaluation/local/
+/outputs/acl_final_evaluation/progress.json
+/outputs/acl_final_evaluation/hardware_manifest.json
+/outputs/**/round3[6789]/progress.json

@@ -1,0 +1,61 @@
+{
+  "source": "https://github.com/sssyaDavid/pac-rule-cache/releases/tag/round27-cache-v1",
+  "bytes": 74945788,
+  "verified_assets": 3,
+  "missing": [],
+  "verified_queries": 100,
+  "sha256": "069a3ead6c24f60497766ca1d04975527a24e58ebac032ecc522005c1f0036f9",
+  "source_commit": "5f193a703ea3def5d210d9bf809f49944f798c62",
+  "seeds": [
+    31001,
+    31002,
+    31003,
+    31004,
+    31005
+  ],
+  "numpy": "2.4.1",
+  "precision": "float64",
+  "status": "NUMERICAL_DIFFERENCE",
+  "differences": {
+    "Original": 0.022999999999996135,
+    "Uniform": 0.003999999999990678,
+    "Prior": 0.0,
+    "Weighted": -0.08650000000000091,
+    "Optimized": -0.0004999999999881766
+  },
+  "historical_environment": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "sentence-transformers": "6.2.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "rouge-score": "0.1.2",
+    "prv-accountant": "0.2.0",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "evaluate": "0.4.6"
+  },
+  "current_numpy": "2.4.1",
+  "published_schedule_replay": {
+    "scores": {
+      "Uniform": 87.016,
+      "Weighted": 87.1065,
+      "Optimized": 87.089,
+      "Original": 64.4975,
+      "Prior": 87.0215
+    },
+    "delta_pp": {
+      "Original": 0.011499999999998067,
+      "Uniform": 0.0030000000000001137,
+      "Prior": 0.0,
+      "Weighted": 0.006000000000000227,
+      "Optimized": -0.01099999999999568
+    },
+    "reference_draws": 256,
+    "schedule_sha256": "67269e1e581b15a0ec8dad4b48bf85da4be21349b35163a81be857845d9316dd",
+    "budget": 0.02013551355068882,
+    "sessions": 2000
+  },
+  "note": "The registered 48-draw B/T reference produced zero weights and active-uniform fallback. Round 31 published P4 used 256 reference draws. Separate replay uses published schedules. Residual differences are unresolved across numerical environments."
+}

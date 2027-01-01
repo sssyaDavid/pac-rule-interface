@@ -1,0 +1,78 @@
+{
+  "round": 34,
+  "seeds": [
+    31001,
+    31002,
+    31003,
+    31004,
+    31005
+  ],
+  "sessions": 400,
+  "T": 100,
+  "worlds": 128,
+  "bounds": [
+    60
+  ],
+  "methods": [
+    "Original",
+    "Uniform",
+    "Prior",
+    "Nonprivate",
+    "Entropy",
+    "Inverse",
+    "Weighted",
+    "Optimized",
+    "Top3",
+    "Semantic",
+    "Centroid",
+    "Mean"
+  ],
+  "bootstrap": 10000,
+  "bootstrap_seed": 31008,
+  "voi": [
+    31099,
+    200,
+    48
+  ],
+  "epsilon": 0.05,
+  "comparisons": [
+    [
+      "Uniform",
+      "Original"
+    ],
+    [
+      "Uniform",
+      "Prior"
+    ],
+    [
+      "Optimized",
+      "Uniform"
+    ],
+    [
+      "Optimized",
+      "Prior"
+    ],
+    [
+      "Optimized",
+      "Top3"
+    ],
+    [
+      "Optimized",
+      "Weighted"
+    ],
+    [
+      "Optimized",
+      "Nonprivate"
+    ]
+  ],
+  "scoring": "mean log p(answer tokens), A-J, lowest index",
+  "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "revision": "a2856192dd7c25b842431f39c179a6c2c2f627d1",
+  "history": "held out",
+  "generation": {
+    "teachers": "greedy",
+    "candidate_0": "greedy",
+    "candidates_1_99": "temperature 0.7, top_p 0.95",
+    "max_new_tokens": 96
+  }
+}
